@@ -46,7 +46,7 @@ Rules: `protocol/PERBED_PROTOCOL.md`.
 
 ## 4. Development run (low-background simulated stream)
 ```
-for s in split inject windows select train evaluate; do python run_dev.py --stage $s; done
+for s in split inject windows background select train evaluate; do python run_dev.py --stage $s; done
 ```
 Rules: `protocol/PROTOCOL.md`. This run and the Replay and Flood timing of the testbed attacks read the simulated
 stream in `baseline_data/interleaved/` (about 685 MB), which is not included in the repository.

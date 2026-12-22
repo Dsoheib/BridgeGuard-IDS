@@ -1,0 +1,7 @@
+{
+ "file": "baseline_data/interleaved/normal_interleaved.csv",
+ "sha256": "164b89fd22e8e1e08f364ecf263b53dc3867df60d4a59c03ecfeea6db0cc8f1e",
+ "windows_with_traffic": 5350,
+ "emergencies": 2201,
+ "mean_alerts_per_window_hour": 2.468
+}

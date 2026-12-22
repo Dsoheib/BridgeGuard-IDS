@@ -169,6 +169,7 @@ def main():
     n += macro("BedRateSD", f"{b_['sd']:.1f}") + macro("BedRateP", f"{b_['p95']:.0f}")
     bgd = dev["seeds"]["0"]["BridgeGuard (IF rank)"]
     n += macro("DevFA", bgd["clean"]["false_alarms"]) + macro("DevHours", bgd["clean"]["hours"])
+    n += macro("DevRate", f'{load("results/dev/background_rate.json")["mean_alerts_per_window_hour"]:.2f}')
     for a in ATTACKS:
         n += macro("Dev" + a.replace("-", "").replace("5", "five").replace("2", "two"),  # TeX names: letters only
                    bgd["copies"][f"{a}_copy0"]["episodes_detected"])

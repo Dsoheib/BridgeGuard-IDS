@@ -13,7 +13,7 @@ import yaml
 from bridgeguard import inject
 from bridgeguard.lockbox import git_commit, load_zone, sha256, write_zones
 
-STAGES = ("split", "inject", "windows", "rates", "select", "train", "calibrate", "evaluate")
+STAGES = ("split", "inject", "windows", "rates", "background", "select", "train", "calibrate", "evaluate")
 
 
 def stage_split(cfg):
@@ -107,6 +107,29 @@ def stage_rates(cfg, zone_c=None):
         ep = episodes[(episodes["attack"] == attack) & (episodes["copy"] == int(k))]
         rates.append(W.merged_alerts_per_episode(zone_c, pd.read_csv(f), ep))
     pd.concat(rates).to_csv(Path(cfg["data"]["out_dir"]) / "windows" / "episode_rates.csv", index=False)
+
+
+def stage_background(cfg, out_dir="results/dev"):
+    """Alert rate of the whole development stream on the windowing grid; writes <out_dir>/background_rate.json.
+
+    Mean emergencies per 60-min window over windows that carry any traffic (gaps in the stream are skipped).
+    """
+    import numpy as np
+    w = cfg["windowing"]
+    d = pd.read_csv(cfg["data"]["background"], usecols=[cfg["data"]["time_col"], "type"])
+    ts = pd.to_datetime(d[cfg["data"]["time_col"]]).values.astype("datetime64[s]").astype("int64")
+    allt = np.sort(ts)
+    emg = np.sort(ts[d["type"].values == "emergency"])
+    win, stride = 60 * w["window_minutes"], 60 * w["stride_minutes"]
+    starts = np.arange(allt[0], allt[-1] - win, stride)
+    n_emg = np.searchsorted(emg, starts + win) - np.searchsorted(emg, starts)
+    busy = (np.searchsorted(allt, starts + win) - np.searchsorted(allt, starts)) > 0
+    out = Path(out_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "background_rate.json").write_text(json.dumps({
+        "file": cfg["data"]["background"], "sha256": sha256(cfg["data"]["background"]),
+        "windows_with_traffic": int(busy.sum()), "emergencies": int(len(emg)),
+        "mean_alerts_per_window_hour": round(float(n_emg[busy].mean()), 3)}, indent=1) + "\n")
 
 
 def stage_select(cfg, windows_csv=None, out_dir="results/dev"):
@@ -294,6 +317,8 @@ def main():
         stage_windows(cfg)
     elif args.stage == "rates":
         stage_rates(cfg)
+    elif args.stage == "background":
+        stage_background(cfg)
     elif args.stage == "select":
         stage_select(cfg)
     elif args.stage == "train":
