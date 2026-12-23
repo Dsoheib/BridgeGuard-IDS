@@ -4,7 +4,7 @@
  "power": 0.8,
  "studies": {
   "MIMIC ward (Zone C)": {
-   "median_chance": 2.87,
+   "median_chance": 2.8679,
    "k_needed": 10,
    "rate_for_80pct_power": 0.393
   },
@@ -14,7 +14,7 @@
    "rate_for_80pct_power": 0.214
   },
   "VitalDB ward (V-C)": {
-   "median_chance": 3.92,
+   "median_chance": 3.92055,
    "k_needed": 11,
    "rate_for_80pct_power": 0.427
   },

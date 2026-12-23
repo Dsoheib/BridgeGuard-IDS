@@ -7,7 +7,7 @@
      "scorer": "BridgeGuard (IF rank)",
      "attack": "A5-S",
      "detected": 2,
-     "chance": 3.0,
+     "chance": 3.0005,
      "p": 0.8163834756490532,
      "holm_p": 1.0,
      "above_chance": false
@@ -16,7 +16,7 @@
      "scorer": "BridgeGuard (IF rank)",
      "attack": "A5-R",
      "detected": 9,
-     "chance": 2.8,
+     "chance": 2.7968,
      "p": 0.0012319696002502988,
      "holm_p": 0.05543863201126344,
      "above_chance": false
@@ -25,7 +25,7 @@
      "scorer": "BridgeGuard (IF rank)",
      "attack": "A5-P",
      "detected": 2,
-     "chance": 2.8,
+     "chance": 2.7968,
      "p": 0.7831873925648699,
      "holm_p": 1.0,
      "above_chance": false
@@ -34,7 +34,7 @@
      "scorer": "BridgeGuard (IF rank)",
      "attack": "A5-M",
      "detected": 3,
-     "chance": 2.8,
+     "chance": 2.7968,
      "p": 0.5391061901484493,
      "holm_p": 1.0,
      "above_chance": false
@@ -43,7 +43,7 @@
      "scorer": "BridgeGuard (IF rank)",
      "attack": "A5-U",
      "detected": 2,
-     "chance": 2.8,
+     "chance": 2.7968,
      "p": 0.7831873925648699,
      "holm_p": 1.0,
      "above_chance": false
@@ -52,7 +52,7 @@
      "scorer": "IF (raw, default)",
      "attack": "A5-S",
      "detected": 2,
-     "chance": 3.15,
+     "chance": 3.1523,
      "p": 0.8382113574039864,
      "holm_p": 1.0,
      "above_chance": false
@@ -61,7 +61,7 @@
      "scorer": "IF (raw, default)",
      "attack": "A5-R",
      "detected": 11,
-     "chance": 2.94,
+     "chance": 2.939,
      "p": 7.383347609092463e-05,
      "holm_p": 0.0036178403284553066,
      "above_chance": true
@@ -70,7 +70,7 @@
      "scorer": "IF (raw, default)",
      "attack": "A5-P",
      "detected": 2,
-     "chance": 2.94,
+     "chance": 2.939,
      "p": 0.8068425289820802,
      "holm_p": 1.0,
      "above_chance": false
@@ -79,7 +79,7 @@
      "scorer": "IF (raw, default)",
      "attack": "A5-M",
      "detected": 4,
-     "chance": 2.94,
+     "chance": 2.939,
      "p": 0.3381734714493769,
      "holm_p": 1.0,
      "above_chance": false
@@ -88,7 +88,7 @@
      "scorer": "IF (raw, default)",
      "attack": "A5-U",
      "detected": 3,
-     "chance": 2.94,
+     "chance": 2.939,
      "p": 0.574096659555772,
      "holm_p": 1.0,
      "above_chance": false
@@ -97,7 +97,7 @@
      "scorer": "OCSVM",
      "attack": "A5-S",
      "detected": 8,
-     "chance": 5.07,
+     "chance": 5.0709,
      "p": 0.12098415712447161,
      "holm_p": 1.0,
      "above_chance": false
@@ -106,7 +106,7 @@
      "scorer": "OCSVM",
      "attack": "A5-R",
      "detected": 13,
-     "chance": 4.74,
+     "chance": 4.7424,
      "p": 0.0003174053566424714,
      "holm_p": 0.014918051762196155,
      "above_chance": true
@@ -115,7 +115,7 @@
      "scorer": "OCSVM",
      "attack": "A5-P",
      "detected": 7,
-     "chance": 4.74,
+     "chance": 4.7424,
      "p": 0.1853886387056023,
      "holm_p": 1.0,
      "above_chance": false
@@ -124,7 +124,7 @@
      "scorer": "OCSVM",
      "attack": "A5-M",
      "detected": 5,
-     "chance": 4.74,
+     "chance": 4.7424,
      "p": 0.5249990590071684,
      "holm_p": 1.0,
      "above_chance": false
@@ -133,7 +133,7 @@
      "scorer": "OCSVM",
      "attack": "A5-U",
      "detected": 4,
-     "chance": 4.74,
+     "chance": 4.7424,
      "p": 0.7201526495550792,
      "holm_p": 1.0,
      "above_chance": false
@@ -142,7 +142,7 @@
      "scorer": "LOF",
      "attack": "A5-S",
      "detected": 11,
-     "chance": 5.78,
+     "chance": 5.7824,
      "p": 0.01977266284231269,
      "holm_p": 0.8304518393771331,
      "above_chance": false
@@ -151,7 +151,7 @@
      "scorer": "LOF",
      "attack": "A5-R",
      "detected": 15,
-     "chance": 5.41,
+     "chance": 5.4141,
      "p": 6.877456730759686e-05,
      "holm_p": 0.003438728365379843,
      "above_chance": true
@@ -160,7 +160,7 @@
      "scorer": "LOF",
      "attack": "A5-P",
      "detected": 4,
-     "chance": 5.41,
+     "chance": 5.4141,
      "p": 0.8160887294673751,
      "holm_p": 1.0,
      "above_chance": false
@@ -169,7 +169,7 @@
      "scorer": "LOF",
      "attack": "A5-M",
      "detected": 4,
-     "chance": 5.41,
+     "chance": 5.4141,
      "p": 0.8160887294673751,
      "holm_p": 1.0,
      "above_chance": false
@@ -178,7 +178,7 @@
      "scorer": "LOF",
      "attack": "A5-U",
      "detected": 7,
-     "chance": 5.41,
+     "chance": 5.4141,
      "p": 0.2904199480458277,
      "holm_p": 1.0,
      "above_chance": false
@@ -187,7 +187,7 @@
      "scorer": "kNN (k=5)",
      "attack": "A5-S",
      "detected": 4,
-     "chance": 3.6,
+     "chance": 3.604,
      "p": 0.4938284988109279,
      "holm_p": 1.0,
      "above_chance": false
@@ -196,7 +196,7 @@
      "scorer": "kNN (k=5)",
      "attack": "A5-R",
      "detected": 11,
-     "chance": 3.36,
+     "chance": 3.3625,
      "p": 0.00024844592719581017,
      "holm_p": 0.011925404505398888,
      "above_chance": true
@@ -205,7 +205,7 @@
      "scorer": "kNN (k=5)",
      "attack": "A5-P",
      "detected": 3,
-     "chance": 3.36,
+     "chance": 3.3625,
      "p": 0.6688478088819528,
      "holm_p": 1.0,
      "above_chance": false
@@ -214,7 +214,7 @@
      "scorer": "kNN (k=5)",
      "attack": "A5-M",
      "detected": 4,
-     "chance": 3.36,
+     "chance": 3.3625,
      "p": 0.4380684016005001,
      "holm_p": 1.0,
      "above_chance": false
@@ -223,7 +223,7 @@
      "scorer": "kNN (k=5)",
      "attack": "A5-U",
      "detected": 2,
-     "chance": 3.36,
+     "chance": 3.3625,
      "p": 0.8647262897232427,
      "holm_p": 1.0,
      "above_chance": false
@@ -232,7 +232,7 @@
      "scorer": "ECOD",
      "attack": "A5-S",
      "detected": 7,
-     "chance": 3.0,
+     "chance": 3.0005,
      "p": 0.025848573306314605,
      "holm_p": 1.0,
      "above_chance": false
@@ -241,7 +241,7 @@
      "scorer": "ECOD",
      "attack": "A5-R",
      "detected": 9,
-     "chance": 2.8,
+     "chance": 2.7968,
      "p": 0.0012319696002502988,
      "holm_p": 0.05543863201126344,
      "above_chance": false
@@ -250,7 +250,7 @@
      "scorer": "ECOD",
      "attack": "A5-P",
      "detected": 3,
-     "chance": 2.8,
+     "chance": 2.7968,
      "p": 0.5391061901484493,
      "holm_p": 1.0,
      "above_chance": false
@@ -259,7 +259,7 @@
      "scorer": "ECOD",
      "attack": "A5-M",
      "detected": 6,
-     "chance": 2.8,
+     "chance": 2.7968,
      "p": 0.055456897283348724,
      "holm_p": 1.0,
      "above_chance": false
@@ -268,7 +268,7 @@
      "scorer": "ECOD",
      "attack": "A5-U",
      "detected": 2,
-     "chance": 2.8,
+     "chance": 2.7968,
      "p": 0.7831873925648699,
      "holm_p": 1.0,
      "above_chance": false
@@ -277,7 +277,7 @@
      "scorer": "Rate threshold",
      "attack": "A5-S",
      "detected": 7,
-     "chance": 3.0,
+     "chance": 3.0005,
      "p": 0.025848573306314605,
      "holm_p": 1.0,
      "above_chance": false
@@ -286,7 +286,7 @@
      "scorer": "Rate threshold",
      "attack": "A5-R",
      "detected": 8,
-     "chance": 2.8,
+     "chance": 2.7968,
      "p": 0.00511049063950439,
      "holm_p": 0.21975109749868876,
      "above_chance": false
@@ -295,7 +295,7 @@
      "scorer": "Rate threshold",
      "attack": "A5-P",
      "detected": 2,
-     "chance": 2.8,
+     "chance": 2.7968,
      "p": 0.7831873925648699,
      "holm_p": 1.0,
      "above_chance": false
@@ -304,7 +304,7 @@
      "scorer": "Rate threshold",
      "attack": "A5-M",
      "detected": 3,
-     "chance": 2.8,
+     "chance": 2.7968,
      "p": 0.5391061901484493,
      "holm_p": 1.0,
      "above_chance": false
@@ -313,7 +313,7 @@
      "scorer": "Rate threshold",
      "attack": "A5-U",
      "detected": 0,
-     "chance": 2.8,
+     "chance": 2.7968,
      "p": 1.0,
      "holm_p": 1.0,
      "above_chance": false
@@ -367,7 +367,7 @@
      "scorer": "KitNET",
      "attack": "A5-S",
      "detected": 4,
-     "chance": 5.36,
+     "chance": 5.3573,
      "p": 0.8090779394114396,
      "holm_p": 1.0,
      "above_chance": false
@@ -376,7 +376,7 @@
      "scorer": "KitNET",
      "attack": "A5-R",
      "detected": 13,
-     "chance": 5.01,
+     "chance": 5.0126,
      "p": 0.0005535151148560862,
      "holm_p": 0.025461695283379965,
      "above_chance": true
@@ -385,7 +385,7 @@
      "scorer": "KitNET",
      "attack": "A5-P",
      "detected": 7,
-     "chance": 5.01,
+     "chance": 5.0126,
      "p": 0.22539695518121208,
      "holm_p": 1.0,
      "above_chance": false
@@ -394,7 +394,7 @@
      "scorer": "KitNET",
      "attack": "A5-M",
      "detected": 5,
-     "chance": 5.01,
+     "chance": 5.0126,
      "p": 0.5780714413810442,
      "holm_p": 1.0,
      "above_chance": false
@@ -403,7 +403,7 @@
      "scorer": "KitNET",
      "attack": "A5-U",
      "detected": 2,
-     "chance": 5.01,
+     "chance": 5.0126,
      "p": 0.9708771776739836,
      "holm_p": 1.0,
      "above_chance": false
@@ -412,7 +412,7 @@
      "scorer": "LSTM-AE",
      "attack": "A5-S",
      "detected": 4,
-     "chance": 2.85,
+     "chance": 2.8481,
      "p": 0.3168594201239314,
      "holm_p": 1.0,
      "above_chance": false
@@ -421,7 +421,7 @@
      "scorer": "LSTM-AE",
      "attack": "A5-R",
      "detected": 6,
-     "chance": 2.65,
+     "chance": 2.6541,
      "p": 0.04479254955149445,
      "holm_p": 1.0,
      "above_chance": false
@@ -430,7 +430,7 @@
      "scorer": "LSTM-AE",
      "attack": "A5-P",
      "detected": 3,
-     "chance": 2.65,
+     "chance": 2.6541,
      "p": 0.5025807352024658,
      "holm_p": 1.0,
      "above_chance": false
@@ -439,7 +439,7 @@
      "scorer": "LSTM-AE",
      "attack": "A5-M",
      "detected": 4,
-     "chance": 2.65,
+     "chance": 2.6541,
      "p": 0.27204841847547023,
      "holm_p": 1.0,
      "above_chance": false
@@ -448,7 +448,7 @@
      "scorer": "LSTM-AE",
      "attack": "A5-U",
      "detected": 3,
-     "chance": 2.65,
+     "chance": 2.6541,
      "p": 0.5025807352024658,
      "holm_p": 1.0,
      "above_chance": false
@@ -459,35 +459,35 @@
      "IF (raw, default)",
      "A5-R",
      11,
-     2.94,
+     2.939,
      0.0036
     ],
     [
      "OCSVM",
      "A5-R",
      13,
-     4.74,
+     4.7424,
      0.0149
     ],
     [
      "LOF",
      "A5-R",
      15,
-     5.41,
+     5.4141,
      0.0034
     ],
     [
      "kNN (k=5)",
      "A5-R",
      11,
-     3.36,
+     3.3625,
      0.0119
     ],
     [
      "KitNET",
      "A5-R",
      13,
-     5.01,
+     5.0126,
      0.0255
     ]
    ]
@@ -1010,7 +1010,7 @@
      "scorer": "BridgeGuard (IF rank)",
      "attack": "A5-S",
      "detected": 0,
-     "chance": 4.35,
+     "chance": 4.3537,
      "p": 1.0,
      "holm_p": 1.0,
      "above_chance": false
@@ -1019,7 +1019,7 @@
      "scorer": "BridgeGuard (IF rank)",
      "attack": "A5-R",
      "detected": 12,
-     "chance": 3.99,
+     "chance": 3.9911,
      "p": 0.0002563751695058513,
      "holm_p": 0.010255006780234052,
      "above_chance": true
@@ -1028,7 +1028,7 @@
      "scorer": "BridgeGuard (IF rank)",
      "attack": "A5-P",
      "detected": 3,
-     "chance": 3.99,
+     "chance": 3.9911,
      "p": 0.7812432218631036,
      "holm_p": 1.0,
      "above_chance": false
@@ -1037,7 +1037,7 @@
      "scorer": "BridgeGuard (IF rank)",
      "attack": "A5-M",
      "detected": 0,
-     "chance": 3.99,
+     "chance": 3.9911,
      "p": 1.0,
      "holm_p": 1.0,
      "above_chance": false
@@ -1046,7 +1046,7 @@
      "scorer": "BridgeGuard (IF rank)",
      "attack": "A5-U",
      "detected": 3,
-     "chance": 3.99,
+     "chance": 3.9911,
      "p": 0.7812432218631036,
      "holm_p": 1.0,
      "above_chance": false
@@ -1055,7 +1055,7 @@
      "scorer": "IF (raw, default)",
      "attack": "A5-S",
      "detected": 1,
-     "chance": 4.81,
+     "chance": 4.8077,
      "p": 0.9946986207534068,
      "holm_p": 1.0,
      "above_chance": false
@@ -1064,7 +1064,7 @@
      "scorer": "IF (raw, default)",
      "attack": "A5-R",
      "detected": 13,
-     "chance": 4.41,
+     "chance": 4.4113,
      "p": 0.0001512014504023301,
      "holm_p": 0.006199259466495534,
      "above_chance": true
@@ -1073,7 +1073,7 @@
      "scorer": "IF (raw, default)",
      "attack": "A5-P",
      "detected": 3,
-     "chance": 4.41,
+     "chance": 4.4113,
      "p": 0.8382579668234168,
      "holm_p": 1.0,
      "above_chance": false
@@ -1082,7 +1082,7 @@
      "scorer": "IF (raw, default)",
      "attack": "A5-M",
      "detected": 0,
-     "chance": 4.41,
+     "chance": 4.4113,
      "p": 1.0,
      "holm_p": 1.0,
      "above_chance": false
@@ -1091,7 +1091,7 @@
      "scorer": "IF (raw, default)",
      "attack": "A5-U",
      "detected": 4,
-     "chance": 4.41,
+     "chance": 4.4113,
      "p": 0.6621071225070133,
      "holm_p": 1.0,
      "above_chance": false
@@ -1100,7 +1100,7 @@
      "scorer": "OCSVM",
      "attack": "A5-S",
      "detected": 3,
-     "chance": 5.4,
+     "chance": 5.4041,
      "p": 0.9261291862685053,
      "holm_p": 1.0,
      "above_chance": false
@@ -1109,7 +1109,7 @@
      "scorer": "OCSVM",
      "attack": "A5-R",
      "detected": 17,
-     "chance": 4.96,
+     "chance": 4.9646,
      "p": 6.943677588084468e-07,
      "holm_p": 3.194091690518855e-05,
      "above_chance": true
@@ -1118,7 +1118,7 @@
      "scorer": "OCSVM",
      "attack": "A5-P",
      "detected": 7,
-     "chance": 4.96,
+     "chance": 4.9646,
      "p": 0.21804691363486095,
      "holm_p": 1.0,
      "above_chance": false
@@ -1127,7 +1127,7 @@
      "scorer": "OCSVM",
      "attack": "A5-M",
      "detected": 3,
-     "chance": 4.96,
+     "chance": 4.9646,
      "p": 0.8942667260411807,
      "holm_p": 1.0,
      "above_chance": false
@@ -1136,7 +1136,7 @@
      "scorer": "OCSVM",
      "attack": "A5-U",
      "detected": 2,
-     "chance": 4.96,
+     "chance": 4.9646,
      "p": 0.9694554163549974,
      "holm_p": 1.0,
      "above_chance": false
@@ -1145,7 +1145,7 @@
      "scorer": "LOF",
      "attack": "A5-S",
      "detected": 1,
-     "chance": 4.35,
+     "chance": 4.3537,
      "p": 0.9909404295571285,
      "holm_p": 1.0,
      "above_chance": false
@@ -1154,7 +1154,7 @@
      "scorer": "LOF",
      "attack": "A5-R",
      "detected": 15,
-     "chance": 3.99,
+     "chance": 3.9911,
      "p": 1.5356109871057947e-06,
      "holm_p": 6.910249441976076e-05,
      "above_chance": true
@@ -1163,7 +1163,7 @@
      "scorer": "LOF",
      "attack": "A5-P",
      "detected": 6,
-     "chance": 3.99,
+     "chance": 3.9911,
      "p": 0.20157956571916386,
      "holm_p": 1.0,
      "above_chance": false
@@ -1172,7 +1172,7 @@
      "scorer": "LOF",
      "attack": "A5-M",
      "detected": 3,
-     "chance": 3.99,
+     "chance": 3.9911,
      "p": 0.7812432218631036,
      "holm_p": 1.0,
      "above_chance": false
@@ -1181,7 +1181,7 @@
      "scorer": "LOF",
      "attack": "A5-U",
      "detected": 1,
-     "chance": 3.99,
+     "chance": 3.9911,
      "p": 0.9861953019923428,
      "holm_p": 1.0,
      "above_chance": false
@@ -1190,7 +1190,7 @@
      "scorer": "kNN (k=5)",
      "attack": "A5-S",
      "detected": 2,
-     "chance": 3.27,
+     "chance": 3.2716,
      "p": 0.8537610721473257,
      "holm_p": 1.0,
      "above_chance": false
@@ -1199,7 +1199,7 @@
      "scorer": "kNN (k=5)",
      "attack": "A5-R",
      "detected": 19,
-     "chance": 2.99,
+     "chance": 2.9927,
      "p": 1.7469925906384263e-12,
      "holm_p": 8.560263694128289e-11,
      "above_chance": true
@@ -1208,7 +1208,7 @@
      "scorer": "kNN (k=5)",
      "attack": "A5-P",
      "detected": 4,
-     "chance": 2.99,
+     "chance": 2.9927,
      "p": 0.35083362285050274,
      "holm_p": 1.0,
      "above_chance": false
@@ -1217,7 +1217,7 @@
      "scorer": "kNN (k=5)",
      "attack": "A5-M",
      "detected": 3,
-     "chance": 2.99,
+     "chance": 2.9927,
      "p": 0.5869192110310162,
      "holm_p": 1.0,
      "above_chance": false
@@ -1226,7 +1226,7 @@
      "scorer": "kNN (k=5)",
      "attack": "A5-U",
      "detected": 1,
-     "chance": 2.99,
+     "chance": 2.9927,
      "p": 0.9572628459848441,
      "holm_p": 1.0,
      "above_chance": false
@@ -1235,7 +1235,7 @@
      "scorer": "ECOD",
      "attack": "A5-S",
      "detected": 3,
-     "chance": 4.2,
+     "chance": 4.2011,
      "p": 0.8114351914601454,
      "holm_p": 1.0,
      "above_chance": false
@@ -1280,7 +1280,7 @@
      "scorer": "Rate threshold",
      "attack": "A5-S",
      "detected": 12,
-     "chance": 2.8,
+     "chance": 2.798,
      "p": 7.475623781896099e-06,
      "holm_p": 0.00032145182262153225,
      "above_chance": true
@@ -1289,7 +1289,7 @@
      "scorer": "Rate threshold",
      "attack": "A5-R",
      "detected": 20,
-     "chance": 2.56,
+     "chance": 2.5571,
      "p": 5.283671939160387e-15,
      "holm_p": 2.641835969580193e-13,
      "above_chance": true
@@ -1298,7 +1298,7 @@
      "scorer": "Rate threshold",
      "attack": "A5-P",
      "detected": 5,
-     "chance": 2.56,
+     "chance": 2.5571,
      "p": 0.10748957855099722,
      "holm_p": 1.0,
      "above_chance": false
@@ -1307,7 +1307,7 @@
      "scorer": "Rate threshold",
      "attack": "A5-M",
      "detected": 6,
-     "chance": 2.56,
+     "chance": 2.5571,
      "p": 0.038357537858969296,
      "holm_p": 1.0,
      "above_chance": false
@@ -1316,7 +1316,7 @@
      "scorer": "Rate threshold",
      "attack": "A5-U",
      "detected": 2,
-     "chance": 2.56,
+     "chance": 2.5571,
      "p": 0.7378680982851366,
      "holm_p": 1.0,
      "above_chance": false
@@ -1325,7 +1325,7 @@
      "scorer": "CUSUM (alert rate)",
      "attack": "A5-S",
      "detected": 7,
-     "chance": 2.64,
+     "chance": 2.6388,
      "p": 0.013556139065042327,
      "holm_p": 0.5286894235366508,
      "above_chance": false
@@ -1334,7 +1334,7 @@
      "scorer": "CUSUM (alert rate)",
      "attack": "A5-R",
      "detected": 17,
-     "chance": 2.41,
+     "chance": 2.4109,
      "p": 1.045338379416789e-11,
      "holm_p": 5.017624221200587e-10,
      "above_chance": true
@@ -1343,7 +1343,7 @@
      "scorer": "CUSUM (alert rate)",
      "attack": "A5-P",
      "detected": 2,
-     "chance": 2.41,
+     "chance": 2.4109,
      "p": 0.7066403929843041,
      "holm_p": 1.0,
      "above_chance": false
@@ -1352,7 +1352,7 @@
      "scorer": "CUSUM (alert rate)",
      "attack": "A5-M",
      "detected": 1,
-     "chance": 2.41,
+     "chance": 2.4109,
      "p": 0.918995641206519,
      "holm_p": 1.0,
      "above_chance": false
@@ -1361,7 +1361,7 @@
      "scorer": "CUSUM (alert rate)",
      "attack": "A5-U",
      "detected": 1,
-     "chance": 2.41,
+     "chance": 2.4109,
      "p": 0.918995641206519,
      "holm_p": 1.0,
      "above_chance": false
@@ -1370,7 +1370,7 @@
      "scorer": "KitNET",
      "attack": "A5-S",
      "detected": 1,
-     "chance": 2.96,
+     "chance": 2.9565,
      "p": 0.9555119666412815,
      "holm_p": 1.0,
      "above_chance": false
@@ -1379,7 +1379,7 @@
      "scorer": "KitNET",
      "attack": "A5-R",
      "detected": 12,
-     "chance": 2.7,
+     "chance": 2.7028,
      "p": 5.224104666684766e-06,
      "holm_p": 0.00022986060533412972,
      "above_chance": true
@@ -1388,7 +1388,7 @@
      "scorer": "KitNET",
      "attack": "A5-P",
      "detected": 2,
-     "chance": 2.7,
+     "chance": 2.7028,
      "p": 0.7662562699603539,
      "holm_p": 1.0,
      "above_chance": false
@@ -1397,7 +1397,7 @@
      "scorer": "KitNET",
      "attack": "A5-M",
      "detected": 0,
-     "chance": 2.7,
+     "chance": 2.7028,
      "p": 1.0,
      "holm_p": 1.0,
      "above_chance": false
@@ -1406,7 +1406,7 @@
      "scorer": "KitNET",
      "attack": "A5-U",
      "detected": 3,
-     "chance": 2.7,
+     "chance": 2.7028,
      "p": 0.5151914748376814,
      "holm_p": 1.0,
      "above_chance": false
@@ -1415,7 +1415,7 @@
      "scorer": "LSTM-AE",
      "attack": "A5-S",
      "detected": 4,
-     "chance": 5.55,
+     "chance": 5.5516,
      "p": 0.8322223751136559,
      "holm_p": 1.0,
      "above_chance": false
@@ -1424,7 +1424,7 @@
      "scorer": "LSTM-AE",
      "attack": "A5-R",
      "detected": 15,
-     "chance": 5.1,
+     "chance": 5.1016,
      "p": 3.3506905937125624e-05,
      "holm_p": 0.0014072900493592763,
      "above_chance": true
@@ -1433,7 +1433,7 @@
      "scorer": "LSTM-AE",
      "attack": "A5-P",
      "detected": 5,
-     "chance": 5.1,
+     "chance": 5.1016,
      "p": 0.5949828235839884,
      "holm_p": 1.0,
      "above_chance": false
@@ -1442,7 +1442,7 @@
      "scorer": "LSTM-AE",
      "attack": "A5-M",
      "detected": 3,
-     "chance": 5.1,
+     "chance": 5.1016,
      "p": 0.9052703211927071,
      "holm_p": 1.0,
      "above_chance": false
@@ -1451,7 +1451,7 @@
      "scorer": "LSTM-AE",
      "attack": "A5-U",
      "detected": 2,
-     "chance": 5.1,
+     "chance": 5.1016,
      "p": 0.9733555350891612,
      "holm_p": 1.0,
      "above_chance": false
@@ -1462,35 +1462,35 @@
      "BridgeGuard (IF rank)",
      "A5-R",
      12,
-     3.99,
+     3.9911,
      0.0103
     ],
     [
      "IF (raw, default)",
      "A5-R",
      13,
-     4.41,
+     4.4113,
      0.0062
     ],
     [
      "OCSVM",
      "A5-R",
      17,
-     4.96,
+     4.9646,
      0.0
     ],
     [
      "LOF",
      "A5-R",
      15,
-     3.99,
+     3.9911,
      0.0001
     ],
     [
      "kNN (k=5)",
      "A5-R",
      19,
-     2.99,
+     2.9927,
      0.0
     ],
     [
@@ -1504,35 +1504,35 @@
      "Rate threshold",
      "A5-S",
      12,
-     2.8,
+     2.798,
      0.0003
     ],
     [
      "Rate threshold",
      "A5-R",
      20,
-     2.56,
+     2.5571,
      0.0
     ],
     [
      "CUSUM (alert rate)",
      "A5-R",
      17,
-     2.41,
+     2.4109,
      0.0
     ],
     [
      "KitNET",
      "A5-R",
      12,
-     2.7,
+     2.7028,
      0.0002
     ],
     [
      "LSTM-AE",
      "A5-R",
      15,
-     5.1,
+     5.1016,
      0.0014
     ]
    ]

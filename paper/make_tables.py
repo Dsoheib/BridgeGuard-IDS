@@ -29,18 +29,25 @@ def pct(x, nd=1):
     return f"{100 * x:.{nd}f}\\%"
 
 
-def ward_table(ev, sup=None, mark=""):
+def exact_chance(study):
+    cells = json.loads(Path("results/audit/above_chance.json").read_text())["studies"][study]["cells"]
+    return {(c["scorer"], c["attack"]): c["chance"] for c in cells}
+
+
+def ward_table(ev, sup=None, mark="", exact=None):
+    """exact: per-episode chance levels {(scorer, attack): chance} from results/audit/above_chance.json, used where present;
+    other cells (floods, the forest) use the mean episode overlap."""
     s0 = ev["seeds"]["0"]
     rows = []
     for m in SCORERS + ([SUP] if sup else []):
         v = (sup["seeds"]["0"] if m == SUP else s0)[m]
         if m == SUP:
             rows.append("\\midrule")
-        f = v["clean"]["fpr"]
+        f = v["clean"]["false_alarms"] / v["clean"]["hours"]
         cells = []
         for a in ATTACKS:
             c = v["copies"][f"{a}_copy0"]
-            chance = 30 * (1 - (1 - f) ** (c["attack_hours"] / 30))
+            chance = (exact or {}).get((m, a), 30 * (1 - (1 - f) ** (c["attack_hours"] / 30)))
             cells.append(f"{c['episodes_detected']} ({chance:.1f})")
         rows.append(f"{SHORT.get(m, m)}{mark if m == SUP else ''} & {v['min_attainable_p']:.4f} & {v['clean']['false_alarms']} & "
                     + " & ".join(cells) + r" \\")
@@ -129,7 +136,9 @@ def features_table(ward_f, bed_f):
 
 def best_label_free(ev, a, level):
     s0 = ev["seeds"]["0"]
-    return max((s0[m]["copies"][f"{a}_copy0"]["episodes_detected"], SHORT.get(m, m)) for m in SCORERS)
+    v = {SHORT.get(m, m): s0[m]["copies"][f"{a}_copy0"]["episodes_detected"] for m in SCORERS}
+    k = max(v.values())
+    return k, ", ".join(sorted(w for w, x in v.items() if x == k))         # every scorer that ties for best
 
 
 def prediction_table(design, vw, vb):
@@ -183,9 +192,9 @@ def main():
     svw, svb = load("results/vitaldb/supervised_ward.json"), load("results/vitaldb/supervised_bed.json")
     design = load("results/vitaldb/design.json")
     vman, vz = load("lockbox/vitaldb_manifest.json"), load("lockbox/vitaldb_zones.json")["zones"]
-    (OUT / "tables" / "ward.tex").write_text(ward_table(ward, smw, "$^\\dagger$"))
+    (OUT / "tables" / "ward.tex").write_text(ward_table(ward, smw, "$^\\dagger$", exact_chance("MIMIC ward (Zone C)")))
     (OUT / "tables" / "bed.tex").write_text(bed_table(bed, smb, "$^\\dagger$"))
-    (OUT / "tables" / "vdbward.tex").write_text(ward_table(vw, svw))
+    (OUT / "tables" / "vdbward.tex").write_text(ward_table(vw, svw, exact=exact_chance("VitalDB ward (V-C)")))
     (OUT / "tables" / "vdbbed.tex").write_text(bed_table(vb, svb))
     (OUT / "tables" / "prediction.tex").write_text(prediction_table(design["vitaldb_VA"], vw, vb))
     (OUT / "tables" / "zones.tex").write_text(zones_table(man, man_d, zd, zones, vman, vz))
@@ -199,7 +208,7 @@ def main():
     n = ""
     bgw = ward["seeds"]["0"]["BridgeGuard (IF rank)"]
     n += macro("WardFA", bgw["clean"]["false_alarms"]) + macro("WardHours", ward["clean_hours"])
-    n += macro("WardFPR", pct(bgw["clean"]["fpr"])) + macro("WardFPRlo", pct(bgw["clean"]["fpr_ci"][0]))
+    n += macro("WardFPR", pct(bgw["clean"]["false_alarms"] / bgw["clean"]["hours"])) + macro("WardFPRlo", pct(bgw["clean"]["fpr_ci"][0]))
     n += macro("WardFPRhi", pct(bgw["clean"]["fpr_ci"][1]))
     n += macro("WardTail", f"{ward['G2_amended']['calibration_test']['tail_p']:.3f}")
     n += macro("WardReject", ward["G2_amended"]["calibration_test"]["reject_at_or_above"])
@@ -240,7 +249,7 @@ def main():
     bv = vw["seeds"]["0"]["BridgeGuard (IF rank)"]
     ct = vw["G2_amended"]["calibration_test"]
     n += macro("VdbWardFA", bv["clean"]["false_alarms"]) + macro("VdbWardHours", vw["clean_hours"])
-    n += macro("VdbWardFPR", pct(bv["clean"]["fpr"])) + macro("VdbWardFPRlo", pct(bv["clean"]["fpr_ci"][0]))
+    n += macro("VdbWardFPR", pct(bv["clean"]["false_alarms"] / bv["clean"]["hours"])) + macro("VdbWardFPRlo", pct(bv["clean"]["fpr_ci"][0]))
     n += macro("VdbWardFPRhi", pct(bv["clean"]["fpr_ci"][1])) + macro("VdbWardTail", f"{ct['tail_p']:.3f}")
     n += macro("VdbWardReject", ct["reject_at_or_above"])
     n += macro("VdbWardS", vw["G2"]["A5-S_recall"]) + macro("VdbWardR", vw["G2"]["A5-R_recall"])
@@ -303,7 +312,7 @@ def main():
     s0 = lambda ev, m, a, k=0: ev["seeds"]["0"][m]["copies"][f"{a}_copy{k}"]
     n += macro("WardLOFFA", ward["seeds"]["0"]["LOF"]["clean"]["false_alarms"])
     n += macro("BedKitNETFA", bed["seeds"]["0"]["KitNET"]["clean"]["ward_alarms"])
-    wr = max((s0(ward, m, "A5-R")["episodes_detected"], SHORT.get(m, m)) for m in SCORERS)
+    wr = best_label_free(ward, "A5-R", "ward")
     n += macro("WardBestR", wr[0]) + macro("WardBestRWho", wr[1])
     n += macro("BedKitNETP", s0(bed, "KitNET", "A5-P")["episodes_detected"])
     n += macro("BedKitNETPChance", f"{s0(bed, 'KitNET', 'A5-P')['chance_episodes']:.1f}")
@@ -391,6 +400,8 @@ def main():
     n += macro("SupVdbBedSRange", rng(fa_all["VitalDB bed (V-C)"]["cells_seed0_copy0"]["A5-S"]["all_runs"]))
     n += macro("SupMimBedSRange", rng(fa_all["MIMIC bed (Zone D)"]["cells_seed0_copy0"]["A5-S"]["all_runs"]))
     n += macro("PilotRepairs", len(p2["steps"]) - 1)
+    n += macro("VdbBedSteadyMaxAll", max(allc(vb, "A5-S")))
+    n += macro("SupVdbBedRRange", rng(fa_all["VitalDB bed (V-C)"]["cells_seed0_copy0"]["A5-R"]["all_runs"]))
     mp = load("results/audit/mimic_power.json")["studies"].values()
     n += macro("MimPowLo", f"{100 * min(x['rate_for_80pct_power'] for x in mp):.0f}")
     n += macro("MimPowHi", f"{100 * max(x['rate_for_80pct_power'] for x in mp):.0f}")

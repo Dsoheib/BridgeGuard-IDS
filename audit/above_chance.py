@@ -67,7 +67,7 @@ def main():
                     chance = c["chance_episodes"]
                 k = c["episodes_detected"]
                 p = float(binom.sf(k - 1, 30, min(chance / 30, 1.0))) if k > 0 else 1.0
-                cells.append({"scorer": m, "attack": a, "detected": k, "chance": round(chance, 2), "p": p})
+                cells.append({"scorer": m, "attack": a, "detected": k, "chance": round(chance, 4), "p": p})
         adj = holm(np.array([c["p"] for c in cells]))
         for c, q in zip(cells, adj):
             c["holm_p"] = float(q)
