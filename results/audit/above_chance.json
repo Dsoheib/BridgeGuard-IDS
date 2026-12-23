@@ -1,0 +1,2067 @@
+{
+ "status": "added after the looks; approximate (chance level estimated)",
+ "studies": {
+  "MIMIC ward (Zone C)": {
+   "cells": [
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-S",
+     "detected": 2,
+     "chance": 3.0,
+     "p": 0.8163834756490532,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-R",
+     "detected": 9,
+     "chance": 2.8,
+     "p": 0.0012319696002502988,
+     "holm_p": 0.05543863201126344,
+     "above_chance": false
+    },
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-P",
+     "detected": 2,
+     "chance": 2.8,
+     "p": 0.7831873925648699,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-M",
+     "detected": 3,
+     "chance": 2.8,
+     "p": 0.5391061901484493,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-U",
+     "detected": 2,
+     "chance": 2.8,
+     "p": 0.7831873925648699,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-S",
+     "detected": 2,
+     "chance": 3.15,
+     "p": 0.8382113574039864,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-R",
+     "detected": 11,
+     "chance": 2.94,
+     "p": 7.383347609092463e-05,
+     "holm_p": 0.0036178403284553066,
+     "above_chance": true
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-P",
+     "detected": 2,
+     "chance": 2.94,
+     "p": 0.8068425289820802,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-M",
+     "detected": 4,
+     "chance": 2.94,
+     "p": 0.3381734714493769,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-U",
+     "detected": 3,
+     "chance": 2.94,
+     "p": 0.574096659555772,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-S",
+     "detected": 8,
+     "chance": 5.07,
+     "p": 0.12098415712447161,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-R",
+     "detected": 13,
+     "chance": 4.74,
+     "p": 0.0003174053566424714,
+     "holm_p": 0.014918051762196155,
+     "above_chance": true
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-P",
+     "detected": 7,
+     "chance": 4.74,
+     "p": 0.1853886387056023,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-M",
+     "detected": 5,
+     "chance": 4.74,
+     "p": 0.5249990590071684,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-U",
+     "detected": 4,
+     "chance": 4.74,
+     "p": 0.7201526495550792,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-S",
+     "detected": 11,
+     "chance": 5.78,
+     "p": 0.01977266284231269,
+     "holm_p": 0.8304518393771331,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-R",
+     "detected": 15,
+     "chance": 5.41,
+     "p": 6.877456730759686e-05,
+     "holm_p": 0.003438728365379843,
+     "above_chance": true
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-P",
+     "detected": 4,
+     "chance": 5.41,
+     "p": 0.8160887294673751,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-M",
+     "detected": 4,
+     "chance": 5.41,
+     "p": 0.8160887294673751,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-U",
+     "detected": 7,
+     "chance": 5.41,
+     "p": 0.2904199480458277,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-S",
+     "detected": 4,
+     "chance": 3.6,
+     "p": 0.4938284988109279,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-R",
+     "detected": 11,
+     "chance": 3.36,
+     "p": 0.00024844592719581017,
+     "holm_p": 0.011925404505398888,
+     "above_chance": true
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-P",
+     "detected": 3,
+     "chance": 3.36,
+     "p": 0.6688478088819528,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-M",
+     "detected": 4,
+     "chance": 3.36,
+     "p": 0.4380684016005001,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-U",
+     "detected": 2,
+     "chance": 3.36,
+     "p": 0.8647262897232427,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-S",
+     "detected": 7,
+     "chance": 3.0,
+     "p": 0.025848573306314605,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-R",
+     "detected": 9,
+     "chance": 2.8,
+     "p": 0.0012319696002502988,
+     "holm_p": 0.05543863201126344,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-P",
+     "detected": 3,
+     "chance": 2.8,
+     "p": 0.5391061901484493,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-M",
+     "detected": 6,
+     "chance": 2.8,
+     "p": 0.055456897283348724,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-U",
+     "detected": 2,
+     "chance": 2.8,
+     "p": 0.7831873925648699,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-S",
+     "detected": 7,
+     "chance": 3.0,
+     "p": 0.025848573306314605,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-R",
+     "detected": 8,
+     "chance": 2.8,
+     "p": 0.00511049063950439,
+     "holm_p": 0.21975109749868876,
+     "above_chance": false
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-P",
+     "detected": 2,
+     "chance": 2.8,
+     "p": 0.7831873925648699,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-M",
+     "detected": 3,
+     "chance": 2.8,
+     "p": 0.5391061901484493,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-U",
+     "detected": 0,
+     "chance": 2.8,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-S",
+     "detected": 0,
+     "chance": 0.0,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-R",
+     "detected": 0,
+     "chance": 0.0,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-P",
+     "detected": 0,
+     "chance": 0.0,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-M",
+     "detected": 0,
+     "chance": 0.0,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-U",
+     "detected": 0,
+     "chance": 0.0,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-S",
+     "detected": 4,
+     "chance": 5.36,
+     "p": 0.8090779394114396,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-R",
+     "detected": 13,
+     "chance": 5.01,
+     "p": 0.0005535151148560862,
+     "holm_p": 0.025461695283379965,
+     "above_chance": true
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-P",
+     "detected": 7,
+     "chance": 5.01,
+     "p": 0.22539695518121208,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-M",
+     "detected": 5,
+     "chance": 5.01,
+     "p": 0.5780714413810442,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-U",
+     "detected": 2,
+     "chance": 5.01,
+     "p": 0.9708771776739836,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-S",
+     "detected": 4,
+     "chance": 2.85,
+     "p": 0.3168594201239314,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-R",
+     "detected": 6,
+     "chance": 2.65,
+     "p": 0.04479254955149445,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-P",
+     "detected": 3,
+     "chance": 2.65,
+     "p": 0.5025807352024658,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-M",
+     "detected": 4,
+     "chance": 2.65,
+     "p": 0.27204841847547023,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-U",
+     "detected": 3,
+     "chance": 2.65,
+     "p": 0.5025807352024658,
+     "holm_p": 1.0,
+     "above_chance": false
+    }
+   ],
+   "above": [
+    [
+     "IF (raw, default)",
+     "A5-R",
+     11,
+     2.94,
+     0.0036
+    ],
+    [
+     "OCSVM",
+     "A5-R",
+     13,
+     4.74,
+     0.0149
+    ],
+    [
+     "LOF",
+     "A5-R",
+     15,
+     5.41,
+     0.0034
+    ],
+    [
+     "kNN (k=5)",
+     "A5-R",
+     11,
+     3.36,
+     0.0119
+    ],
+    [
+     "KitNET",
+     "A5-R",
+     13,
+     5.01,
+     0.0255
+    ]
+   ]
+  },
+  "MIMIC bed (Zone D)": {
+   "cells": [
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-S",
+     "detected": 0,
+     "chance": 0.89,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-R",
+     "detected": 10,
+     "chance": 0.79,
+     "p": 2.970220372707102e-09,
+     "holm_p": 1.3365991677181958e-07,
+     "above_chance": true
+    },
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-P",
+     "detected": 1,
+     "chance": 0.78,
+     "p": 0.5463000761652621,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-M",
+     "detected": 1,
+     "chance": 0.78,
+     "p": 0.5463000761652621,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-U",
+     "detected": 1,
+     "chance": 0.76,
+     "p": 0.5368908017802833,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-S",
+     "detected": 0,
+     "chance": 0.89,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-R",
+     "detected": 11,
+     "chance": 0.79,
+     "p": 1.4510078717235713e-10,
+     "holm_p": 6.674636209928428e-09,
+     "above_chance": true
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-P",
+     "detected": 1,
+     "chance": 0.78,
+     "p": 0.5463000761652621,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-M",
+     "detected": 2,
+     "chance": 0.78,
+     "p": 0.18296748828939385,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-U",
+     "detected": 1,
+     "chance": 0.76,
+     "p": 0.5368908017802833,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-S",
+     "detected": 1,
+     "chance": 0.85,
+     "p": 0.5777991228370878,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-R",
+     "detected": 14,
+     "chance": 0.76,
+     "p": 4.448268843598385e-15,
+     "holm_p": 2.0906863564912412e-13,
+     "above_chance": true
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-P",
+     "detected": 2,
+     "chance": 0.74,
+     "p": 0.16864316407010976,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-M",
+     "detected": 2,
+     "chance": 0.74,
+     "p": 0.16864316407010976,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-U",
+     "detected": 2,
+     "chance": 0.72,
+     "p": 0.16156275888463142,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-S",
+     "detected": 0,
+     "chance": 1.06,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-R",
+     "detected": 1,
+     "chance": 0.94,
+     "p": 0.6152039039339531,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-P",
+     "detected": 0,
+     "chance": 0.92,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-M",
+     "detected": 0,
+     "chance": 0.92,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-U",
+     "detected": 0,
+     "chance": 0.9,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-S",
+     "detected": 0,
+     "chance": 0.53,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-R",
+     "detected": 17,
+     "chance": 0.47,
+     "p": 2.0359904762644273e-23,
+     "holm_p": 1.0179952381322136e-21,
+     "above_chance": true
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-P",
+     "detected": 2,
+     "chance": 0.46,
+     "p": 0.07709817731874985,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-M",
+     "detected": 2,
+     "chance": 0.46,
+     "p": 0.07709817731874985,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-U",
+     "detected": 0,
+     "chance": 0.45,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-S",
+     "detected": 0,
+     "chance": 0.12,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-R",
+     "detected": 11,
+     "chance": 0.11,
+     "p": 8.25315781101803e-20,
+     "holm_p": 4.044047327398835e-18,
+     "above_chance": true
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-P",
+     "detected": 0,
+     "chance": 0.1,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-M",
+     "detected": 0,
+     "chance": 0.1,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-U",
+     "detected": 0,
+     "chance": 0.1,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-S",
+     "detected": 0,
+     "chance": 0.29,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-R",
+     "detected": 7,
+     "chance": 0.25,
+     "p": 4.802414840560582e-09,
+     "holm_p": 2.113062529846656e-07,
+     "above_chance": true
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-P",
+     "detected": 0,
+     "chance": 0.25,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-M",
+     "detected": 0,
+     "chance": 0.25,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-U",
+     "detected": 0,
+     "chance": 0.24,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-S",
+     "detected": 0,
+     "chance": 0.0,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-R",
+     "detected": 0,
+     "chance": 0.0,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-P",
+     "detected": 0,
+     "chance": 0.0,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-M",
+     "detected": 0,
+     "chance": 0.0,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-U",
+     "detected": 0,
+     "chance": 0.0,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-S",
+     "detected": 0,
+     "chance": 1.65,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-R",
+     "detected": 18,
+     "chance": 1.47,
+     "p": 1.2971280407836967e-16,
+     "holm_p": 6.2262145957617444e-15,
+     "above_chance": true
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-P",
+     "detected": 3,
+     "chance": 1.44,
+     "p": 0.17275885809795474,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-M",
+     "detected": 3,
+     "chance": 1.44,
+     "p": 0.17275885809795474,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-U",
+     "detected": 1,
+     "chance": 1.41,
+     "p": 0.7640679076961323,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-S",
+     "detected": 0,
+     "chance": 1.06,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-R",
+     "detected": 10,
+     "chance": 0.94,
+     "p": 1.5396986500977016e-08,
+     "holm_p": 6.620704195420117e-07,
+     "above_chance": true
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-P",
+     "detected": 1,
+     "chance": 0.92,
+     "p": 0.6071792468077893,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-M",
+     "detected": 1,
+     "chance": 0.92,
+     "p": 0.6071792468077893,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-U",
+     "detected": 2,
+     "chance": 0.9,
+     "p": 0.22692451734463373,
+     "holm_p": 1.0,
+     "above_chance": false
+    }
+   ],
+   "above": [
+    [
+     "BridgeGuard (IF rank)",
+     "A5-R",
+     10,
+     0.79,
+     0.0
+    ],
+    [
+     "IF (raw, default)",
+     "A5-R",
+     11,
+     0.79,
+     0.0
+    ],
+    [
+     "OCSVM",
+     "A5-R",
+     14,
+     0.76,
+     0.0
+    ],
+    [
+     "kNN (k=5)",
+     "A5-R",
+     17,
+     0.47,
+     0.0
+    ],
+    [
+     "ECOD",
+     "A5-R",
+     11,
+     0.11,
+     0.0
+    ],
+    [
+     "Rate threshold",
+     "A5-R",
+     7,
+     0.25,
+     0.0
+    ],
+    [
+     "KitNET",
+     "A5-R",
+     18,
+     1.47,
+     0.0
+    ],
+    [
+     "LSTM-AE",
+     "A5-R",
+     10,
+     0.94,
+     0.0
+    ]
+   ]
+  },
+  "VitalDB ward (V-C)": {
+   "cells": [
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-S",
+     "detected": 0,
+     "chance": 4.35,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-R",
+     "detected": 12,
+     "chance": 3.99,
+     "p": 0.0002563751695058513,
+     "holm_p": 0.010255006780234052,
+     "above_chance": true
+    },
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-P",
+     "detected": 3,
+     "chance": 3.99,
+     "p": 0.7812432218631036,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-M",
+     "detected": 0,
+     "chance": 3.99,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-U",
+     "detected": 3,
+     "chance": 3.99,
+     "p": 0.7812432218631036,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-S",
+     "detected": 1,
+     "chance": 4.81,
+     "p": 0.9946986207534068,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-R",
+     "detected": 13,
+     "chance": 4.41,
+     "p": 0.0001512014504023301,
+     "holm_p": 0.006199259466495534,
+     "above_chance": true
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-P",
+     "detected": 3,
+     "chance": 4.41,
+     "p": 0.8382579668234168,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-M",
+     "detected": 0,
+     "chance": 4.41,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-U",
+     "detected": 4,
+     "chance": 4.41,
+     "p": 0.6621071225070133,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-S",
+     "detected": 3,
+     "chance": 5.4,
+     "p": 0.9261291862685053,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-R",
+     "detected": 17,
+     "chance": 4.96,
+     "p": 6.943677588084468e-07,
+     "holm_p": 3.194091690518855e-05,
+     "above_chance": true
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-P",
+     "detected": 7,
+     "chance": 4.96,
+     "p": 0.21804691363486095,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-M",
+     "detected": 3,
+     "chance": 4.96,
+     "p": 0.8942667260411807,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-U",
+     "detected": 2,
+     "chance": 4.96,
+     "p": 0.9694554163549974,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-S",
+     "detected": 1,
+     "chance": 4.35,
+     "p": 0.9909404295571285,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-R",
+     "detected": 15,
+     "chance": 3.99,
+     "p": 1.5356109871057947e-06,
+     "holm_p": 6.910249441976076e-05,
+     "above_chance": true
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-P",
+     "detected": 6,
+     "chance": 3.99,
+     "p": 0.20157956571916386,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-M",
+     "detected": 3,
+     "chance": 3.99,
+     "p": 0.7812432218631036,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-U",
+     "detected": 1,
+     "chance": 3.99,
+     "p": 0.9861953019923428,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-S",
+     "detected": 2,
+     "chance": 3.27,
+     "p": 0.8537610721473257,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-R",
+     "detected": 19,
+     "chance": 2.99,
+     "p": 1.7469925906384263e-12,
+     "holm_p": 8.560263694128289e-11,
+     "above_chance": true
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-P",
+     "detected": 4,
+     "chance": 2.99,
+     "p": 0.35083362285050274,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-M",
+     "detected": 3,
+     "chance": 2.99,
+     "p": 0.5869192110310162,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-U",
+     "detected": 1,
+     "chance": 2.99,
+     "p": 0.9572628459848441,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-S",
+     "detected": 3,
+     "chance": 4.2,
+     "p": 0.8114351914601454,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-R",
+     "detected": 16,
+     "chance": 3.85,
+     "p": 1.3065431543660954e-07,
+     "holm_p": 6.140752825520648e-06,
+     "above_chance": true
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-P",
+     "detected": 2,
+     "chance": 3.85,
+     "p": 0.9120449602807414,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-M",
+     "detected": 1,
+     "chance": 3.85,
+     "p": 0.9837625971406747,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-U",
+     "detected": 4,
+     "chance": 3.85,
+     "p": 0.5485612571385332,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-S",
+     "detected": 12,
+     "chance": 2.8,
+     "p": 7.475623781896099e-06,
+     "holm_p": 0.00032145182262153225,
+     "above_chance": true
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-R",
+     "detected": 20,
+     "chance": 2.56,
+     "p": 5.283671939160387e-15,
+     "holm_p": 2.641835969580193e-13,
+     "above_chance": true
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-P",
+     "detected": 5,
+     "chance": 2.56,
+     "p": 0.10748957855099722,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-M",
+     "detected": 6,
+     "chance": 2.56,
+     "p": 0.038357537858969296,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-U",
+     "detected": 2,
+     "chance": 2.56,
+     "p": 0.7378680982851366,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-S",
+     "detected": 7,
+     "chance": 2.64,
+     "p": 0.013556139065042327,
+     "holm_p": 0.5286894235366508,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-R",
+     "detected": 17,
+     "chance": 2.41,
+     "p": 1.045338379416789e-11,
+     "holm_p": 5.017624221200587e-10,
+     "above_chance": true
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-P",
+     "detected": 2,
+     "chance": 2.41,
+     "p": 0.7066403929843041,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-M",
+     "detected": 1,
+     "chance": 2.41,
+     "p": 0.918995641206519,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-U",
+     "detected": 1,
+     "chance": 2.41,
+     "p": 0.918995641206519,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-S",
+     "detected": 1,
+     "chance": 2.96,
+     "p": 0.9555119666412815,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-R",
+     "detected": 12,
+     "chance": 2.7,
+     "p": 5.224104666684766e-06,
+     "holm_p": 0.00022986060533412972,
+     "above_chance": true
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-P",
+     "detected": 2,
+     "chance": 2.7,
+     "p": 0.7662562699603539,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-M",
+     "detected": 0,
+     "chance": 2.7,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-U",
+     "detected": 3,
+     "chance": 2.7,
+     "p": 0.5151914748376814,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-S",
+     "detected": 4,
+     "chance": 5.55,
+     "p": 0.8322223751136559,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-R",
+     "detected": 15,
+     "chance": 5.1,
+     "p": 3.3506905937125624e-05,
+     "holm_p": 0.0014072900493592763,
+     "above_chance": true
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-P",
+     "detected": 5,
+     "chance": 5.1,
+     "p": 0.5949828235839884,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-M",
+     "detected": 3,
+     "chance": 5.1,
+     "p": 0.9052703211927071,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-U",
+     "detected": 2,
+     "chance": 5.1,
+     "p": 0.9733555350891612,
+     "holm_p": 1.0,
+     "above_chance": false
+    }
+   ],
+   "above": [
+    [
+     "BridgeGuard (IF rank)",
+     "A5-R",
+     12,
+     3.99,
+     0.0103
+    ],
+    [
+     "IF (raw, default)",
+     "A5-R",
+     13,
+     4.41,
+     0.0062
+    ],
+    [
+     "OCSVM",
+     "A5-R",
+     17,
+     4.96,
+     0.0
+    ],
+    [
+     "LOF",
+     "A5-R",
+     15,
+     3.99,
+     0.0001
+    ],
+    [
+     "kNN (k=5)",
+     "A5-R",
+     19,
+     2.99,
+     0.0
+    ],
+    [
+     "ECOD",
+     "A5-R",
+     16,
+     3.85,
+     0.0
+    ],
+    [
+     "Rate threshold",
+     "A5-S",
+     12,
+     2.8,
+     0.0003
+    ],
+    [
+     "Rate threshold",
+     "A5-R",
+     20,
+     2.56,
+     0.0
+    ],
+    [
+     "CUSUM (alert rate)",
+     "A5-R",
+     17,
+     2.41,
+     0.0
+    ],
+    [
+     "KitNET",
+     "A5-R",
+     12,
+     2.7,
+     0.0002
+    ],
+    [
+     "LSTM-AE",
+     "A5-R",
+     15,
+     5.1,
+     0.0014
+    ]
+   ]
+  },
+  "VitalDB bed (V-C)": {
+   "cells": [
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-S",
+     "detected": 0,
+     "chance": 0.57,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-R",
+     "detected": 15,
+     "chance": 0.49,
+     "p": 1.9333173702832646e-19,
+     "holm_p": 9.27992337735967e-18,
+     "above_chance": true
+    },
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-P",
+     "detected": 0,
+     "chance": 0.46,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-M",
+     "detected": 0,
+     "chance": 0.48,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "BridgeGuard (IF rank)",
+     "attack": "A5-U",
+     "detected": 1,
+     "chance": 0.51,
+     "p": 0.40213168902840135,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-S",
+     "detected": 1,
+     "chance": 1.12,
+     "p": 0.6806418341644371,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-R",
+     "detected": 17,
+     "chance": 0.98,
+     "p": 4.3779708963972214e-18,
+     "holm_p": 2.057646321306694e-16,
+     "above_chance": true
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-P",
+     "detected": 0,
+     "chance": 0.91,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-M",
+     "detected": 0,
+     "chance": 0.95,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "IF (raw, default)",
+     "attack": "A5-U",
+     "detected": 1,
+     "chance": 1.01,
+     "p": 0.6420611659750739,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-S",
+     "detected": 1,
+     "chance": 0.94,
+     "p": 0.6152039039339531,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-R",
+     "detected": 16,
+     "chance": 0.82,
+     "p": 9.802777205590236e-18,
+     "holm_p": 4.509277514571509e-16,
+     "above_chance": true
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-P",
+     "detected": 0,
+     "chance": 0.76,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-M",
+     "detected": 0,
+     "chance": 0.79,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "OCSVM",
+     "attack": "A5-U",
+     "detected": 2,
+     "chance": 0.84,
+     "p": 0.2047935826056803,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-S",
+     "detected": 0,
+     "chance": 0.94,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-R",
+     "detected": 0,
+     "chance": 0.82,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-P",
+     "detected": 0,
+     "chance": 0.76,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-M",
+     "detected": 1,
+     "chance": 0.79,
+     "p": 0.5509351447357262,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LOF",
+     "attack": "A5-U",
+     "detected": 1,
+     "chance": 0.84,
+     "p": 0.5734323191460935,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-S",
+     "detected": 1,
+     "chance": 1.0,
+     "p": 0.6383384865383895,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-R",
+     "detected": 19,
+     "chance": 0.87,
+     "p": 2.4522242617094145e-22,
+     "holm_p": 1.2015898882376132e-20,
+     "above_chance": true
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-P",
+     "detected": 0,
+     "chance": 0.81,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-M",
+     "detected": 0,
+     "chance": 0.84,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "kNN (k=5)",
+     "attack": "A5-U",
+     "detected": 2,
+     "chance": 0.9,
+     "p": 0.22692451734463373,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-S",
+     "detected": 3,
+     "chance": 0.51,
+     "p": 0.014162525503631706,
+     "holm_p": 0.5523384946416365,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-R",
+     "detected": 19,
+     "chance": 0.44,
+     "p": 6.77154554639929e-28,
+     "holm_p": 3.3857727731996454e-26,
+     "above_chance": true
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-P",
+     "detected": 0,
+     "chance": 0.41,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-M",
+     "detected": 0,
+     "chance": 0.43,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "ECOD",
+     "attack": "A5-U",
+     "detected": 1,
+     "chance": 0.45,
+     "p": 0.3645419072686506,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-S",
+     "detected": 0,
+     "chance": 0.63,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-R",
+     "detected": 14,
+     "chance": 0.55,
+     "p": 5.3475415437915826e-17,
+     "holm_p": 2.406393694706212e-15,
+     "above_chance": true
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-P",
+     "detected": 0,
+     "chance": 0.51,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-M",
+     "detected": 2,
+     "chance": 0.53,
+     "p": 0.0981068730288622,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "Rate threshold",
+     "attack": "A5-U",
+     "detected": 0,
+     "chance": 0.56,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-S",
+     "detected": 1,
+     "chance": 1.18,
+     "p": 0.6999582756179622,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-R",
+     "detected": 10,
+     "chance": 1.03,
+     "p": 3.6327810796832724e-08,
+     "holm_p": 1.5257680534669745e-06,
+     "above_chance": true
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-P",
+     "detected": 1,
+     "chance": 0.96,
+     "p": 0.6230699871844199,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-M",
+     "detected": 1,
+     "chance": 1.0,
+     "p": 0.6383384865383895,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "CUSUM (alert rate)",
+     "attack": "A5-U",
+     "detected": 0,
+     "chance": 1.06,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-S",
+     "detected": 6,
+     "chance": 0.82,
+     "p": 0.00014065610039649482,
+     "holm_p": 0.005766900116256288,
+     "above_chance": true
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-R",
+     "detected": 13,
+     "chance": 0.71,
+     "p": 6.000516919928871e-14,
+     "holm_p": 2.6402274447687035e-12,
+     "above_chance": true
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-P",
+     "detected": 0,
+     "chance": 0.66,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-M",
+     "detected": 2,
+     "chance": 0.69,
+     "p": 0.15105814160582112,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "KitNET",
+     "attack": "A5-U",
+     "detected": 1,
+     "chance": 0.73,
+     "p": 0.5224223090571137,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-S",
+     "detected": 4,
+     "chance": 0.82,
+     "p": 0.008669653422454408,
+     "holm_p": 0.3467861368981763,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-R",
+     "detected": 12,
+     "chance": 0.71,
+     "p": 1.7953801181420053e-12,
+     "holm_p": 7.720134508010624e-11,
+     "above_chance": true
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-P",
+     "detected": 0,
+     "chance": 0.66,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-M",
+     "detected": 0,
+     "chance": 0.69,
+     "p": 1.0,
+     "holm_p": 1.0,
+     "above_chance": false
+    },
+    {
+     "scorer": "LSTM-AE",
+     "attack": "A5-U",
+     "detected": 1,
+     "chance": 0.73,
+     "p": 0.5224223090571137,
+     "holm_p": 1.0,
+     "above_chance": false
+    }
+   ],
+   "above": [
+    [
+     "BridgeGuard (IF rank)",
+     "A5-R",
+     15,
+     0.49,
+     0.0
+    ],
+    [
+     "IF (raw, default)",
+     "A5-R",
+     17,
+     0.98,
+     0.0
+    ],
+    [
+     "OCSVM",
+     "A5-R",
+     16,
+     0.82,
+     0.0
+    ],
+    [
+     "kNN (k=5)",
+     "A5-R",
+     19,
+     0.87,
+     0.0
+    ],
+    [
+     "ECOD",
+     "A5-R",
+     19,
+     0.44,
+     0.0
+    ],
+    [
+     "Rate threshold",
+     "A5-R",
+     14,
+     0.55,
+     0.0
+    ],
+    [
+     "CUSUM (alert rate)",
+     "A5-R",
+     10,
+     1.03,
+     0.0
+    ],
+    [
+     "KitNET",
+     "A5-S",
+     6,
+     0.82,
+     0.0058
+    ],
+    [
+     "KitNET",
+     "A5-R",
+     13,
+     0.71,
+     0.0
+    ],
+    [
+     "LSTM-AE",
+     "A5-R",
+     12,
+     0.71,
+     0.0
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "zone": "VA",
+ "cases": 2126,
+ "HR": {
+  "cases_with_samples": 2126,
+  "median_of_case_medians_s": 2.0,
+  "pooled_median_gap_s": 2.0,
+  "share_of_gaps_within_0.1_s_of_2_s": 0.993883079199166,
+  "pooled_gap_p10_p90_s": [
+   2.0,
+   2.0
+  ]
+ },
+ "SpO2": {
+  "cases_with_samples": 2126,
+  "median_of_case_medians_s": 2.0,
+  "pooled_median_gap_s": 2.0,
+  "share_of_gaps_within_0.1_s_of_2_s": 0.9927486871696781,
+  "pooled_gap_p10_p90_s": [
+   2.0,
+   2.0
+  ]
+ },
+ "RESP": {
+  "cases_with_samples": 2126,
+  "median_of_case_medians_s": 2.0,
+  "pooled_median_gap_s": 2.0,
+  "share_of_gaps_within_0.1_s_of_2_s": 0.9933507754135359,
+  "pooled_gap_p10_p90_s": [
+   2.0,
+   2.0
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "config": {
+  "seed": 2034,
+  "episodes_per_copy": 30,
+  "copies": 1,
+  "episode_hours": 2,
+  "bed": "one per episode, drawn with the injection seed",
+  "a5p_rate_per_hour": 6.77,
+  "a5u_rate_per_hour": 2.0,
+  "mode": {
+   "A2": "add",
+   "A5-S": "add",
+   "A5-R": "add",
+   "A5-P": "add",
+   "A5-M": "replace",
+   "A5-U": "replace"
+  },
+  "forged_alert": "copy signal, direction and value of a uniformly drawn Zone A emergency"
+ },
+ "level": "ward",
+ "source_events": "testbed_data/zones/zone_B_events.csv.gz",
+ "files": {
+  "A5-S_copy0.csv.gz": {
+   "sha256": "97e8d2e07dc24ef85e6289656fc029d940e9210fba08f4eff7c6248d0cb15e2e",
+   "rows": 600
+  },
+  "A5-R_copy0.csv.gz": {
+   "sha256": "15b048086f9fa5f91bbe104c0a928caeedc20d826a25a11aabedffc43c8d622e",
+   "rows": 612
+  },
+  "A5-P_copy0.csv.gz": {
+   "sha256": "e2dcf60b0603f79858ef2f6810c5c843b8a5d9d1f4146b905aded314994a1bbd",
+   "rows": 352
+  },
+  "A5-M_copy0.csv.gz": {
+   "sha256": "c0f317b093de9ec3bcd2422e4fccf15fc611496d6eb5714414ac40d9148ed8b8",
+   "rows": 724
+  },
+  "A5-U_copy0.csv.gz": {
+   "sha256": "f08a60ccdcb7f9d2048292357a0516a364300ba744324282e0f3f0eb948ebc72",
+   "rows": 115
+  },
+  "A2_copy0.csv.gz": {
+   "sha256": "95b0a2035c9bd57b8eebc7bc6b7214a37b41526a7abf2f8fc771fbf0e729de9e",
+   "rows": 1249658
+  }
+ },
+ "episodes_sha256": "aa714386b1a6d389eae36bb62ed5a113af819f85dfca515cf59fb9d7a3e9e8e9"
+}

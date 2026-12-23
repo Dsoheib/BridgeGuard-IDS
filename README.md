@@ -1,26 +1,36 @@
-# BridgeGuard: a pre-registered evaluation of label-free alert-injection detection at healthcare MQTT bridges
+# BridgeGuard: forged clinical alerts at hospital MQTT bridges
 
-This repository holds the code, configuration, injection records and protocol documents of the study *A pre-registered
-evaluation of label-free alert-injection detection at healthcare MQTT bridges* (Cherih, Sabri, Kazar).
+This repository holds the code, configuration, injection records and protocol documents of the study *Forged
+clinical alerts at hospital MQTT bridges: what label-free monitoring detects and what it misses* (Cherih, Sabri,
+Kazar).
 
-The question is whether label-free behavioral detectors at an MQTT bridge can see one bedside device injecting false
-emergency alerts, or replacing real ones, at a rate that looks ordinary. Ten scorers are evaluated under one protocol:
-BridgeGuard (fixed-grid windows, label-free feature selection, an isolation-forest rank and a conformal p-value) and
-nine baselines (raw isolation forest, OCSVM, LOF, kNN, ECOD, a calibrated rate threshold, CUSUM, KitNET and an LSTM
-sequence autoencoder). Two independent sources are used: MIMIC-III intensive-care numerics and VitalDB surgical
-numerics.
+The question is whether a label-free behavioral monitor at an MQTT bridge can see one bedside device adding false
+emergency alerts, or replacing real ones, at a rate that looks ordinary, and, if not, whether attack labels help. Ten
+label-free scorers are evaluated: BridgeGuard (fixed-grid windows, label-free feature selection, an isolation-forest
+rank and a conformal p-value) and nine baselines (raw isolation forest, OCSVM, LOF, kNN, ECOD, a calibrated rate
+threshold, CUSUM, KitNET and an LSTM sequence autoencoder). Two sources are used: MIMIC-III intensive-care numerics and
+VitalDB surgical numerics. The criterion, fixed before the test zones were read, is at least 24 of 30 episodes on both
+Steady and Replay with the clean false-alarm rate not rejected by an exact binomial test at 5%.
 
-| Study | Source, test zone | Clean false alarms (BridgeGuard) | Steady | Replay | Gate (24/30 on both) |
+| Study | Source, test zone | Clean false alarms (BridgeGuard) | Steady | Replay | Criterion |
 |---|---|---|---|---|---|
-| Ward level | MIMIC-III, Zone C | 19 / 592 hours | 2 / 30 | 9 / 30 | fails |
-| Bed level | MIMIC-III, Zone D | 22 / 639 ward hours | 0 / 30 | 10 / 30 | fails |
-| Ward level | VitalDB, V-C | 27 / 581 hours | 0 / 30 | 12 / 30 | fails |
-| Bed level | VitalDB, V-C | 9 / 553 ward hours | 0 / 30 | 15 / 30 | fails |
+| Ward level | MIMIC-III, Zone C | 19 / 592 hours | 2 / 30 | 9 / 30 | not met |
+| Bed level | MIMIC-III, Zone D | 22 / 639 ward hours | 0 / 30 | 10 / 30 | not met |
+| Ward level | VitalDB, V-C | 27 / 581 hours | 0 / 30 | 12 / 30 | not met |
+| Bed level | VitalDB, V-C | 9 / 553 ward hours | 0 / 30 | 15 / 30 | not met |
 
-No scorer's false-alarm rate is rejected by the exact binomial test, and floods are caught. On VitalDB, a prediction
-fixed in advance (steady forgery and replay visible per bed on the quieter background) is refuted. A supervised random
-forest trained with attack labels on the same features, the approach of the reviewed MQTT and IoMT detectors, detects
-29/30 (ward) and 30/30 (bed) steady-forgery episodes on VitalDB, and 16/30 and 18/30 on MIMIC-III (exploratory).
+No label-free scorer's false-alarm test is rejected, and all scorers but two per bed on VitalDB (LOF and the LSTM
+autoencoder) catch at least 26 of 30 floods in every run. No scorer meets the criterion in any of the 252 distinct
+runs (`audit/criterion_check.py`); over all runs, Steady reaches at most 17 of 30 and Replay 25. On VitalDB, a
+prediction fixed in advance (Steady and Replay visible per bed on the quieter background) is refuted. A supervised
+random forest trained with attack labels on the same features detects Steady on 29/30 (ward) and 30/30 (bed) VitalDB
+episodes and 18/30 per bed on MIMIC-III (exploratory), without meeting the criterion; trained on the other five
+attacks only, it detects 0/30 per bed on VitalDB and 4/30 on MIMIC-III (exploratory, calibration zones). Against
+Mimic, alerts copied from another real bed, every detector is near chance.
+
+The protocol documents call their results "pre-registered" in the sense that each was fixed and committed in the
+authors' own repository before the data it governs were read. They were not registered with a public registry in
+advance; the paper says "fixed before the test zones were read".
 
 ## Testbed
 
@@ -82,11 +92,13 @@ Each protocol document fixes its rules before the data they govern are read:
 | `testbed/` | MIMIC-III fetch, zone assignment, generator, windowing, ward-level and bed-level runners |
 | `vitaldb/` | VitalDB zones (metadata only), track fetch, generator, ward- and bed-level runner, supervised reference |
 | `mqtt_check/` | Real-broker replay of one hour through a Mosquitto bridge |
+| `audit/` | Checks added after the looks: full criterion over every run, above-chance tests with Holm correction, LOF and CUSUM diagnostics, the forest on all six attacks, and the exploratory forest transfer and leave-one-out analyses |
+| `pilot/` | Exploratory pilot of a check of alerts against vital signs (MIMIC Database, 20 patients); see the paper, Section 7 |
 | `run_dev.py` | Development run on the low-background simulated stream |
 | `configs/protocol.yaml` | Every parameter of the protocol |
 | `lockbox/` | Zone lists, data manifests and hashes, injection records |
-| `results/` | `testbed/` (ward level), `perbed/` (bed level), `vitaldb/` (both levels), `supervised_mimic/`, `mqtt_check/`, `dev/` (development run) |
-| `protocol/` | Protocol documents |
+| `results/` | `testbed/` (ward level), `perbed/` (bed level), `vitaldb/` (both levels), `supervised_mimic/`, `mqtt_check/`, `audit/`, `study3_pilot/`, `dev/` (development run) |
+| `protocol/` | Protocol documents, and the two design notes of the exploratory forest analyses, each committed before its run |
 | `paper/` | `make_tables.py` and `make_figures.py`, which write every table, number and figure of the paper |
 | `tests/` | Label-leakage, zone, generator, injection, baseline and bed-level tests |
 
@@ -98,7 +110,13 @@ Python 3.13; dependencies are in `requirements.txt`. Run from the repository roo
 python -m pytest -q tests
 python paper/make_tables.py       # paper/tables/*.tex and paper/numbers.tex from results/, lockbox/ and configs/
 python paper/make_figures.py      # paper/figures/*.pdf (the rate figure also reads the generated Zone A events)
+python audit/criterion_check.py   # reads results/ only
+python audit/above_chance.py      # reads results/ only
 ```
+
+`audit/scorer_diagnostics.py`, `audit/forest_transfer.py` (and `audit/forest_transfer.py loo`), `audit/forest_all_attacks.py`
+and `vitaldb/sampling.py` read the generated fitting and calibration zones, so they run after the testbed is
+regenerated; none of them reads a test zone.
 
 The step-by-step commands for the testbed, both studies and the development run are in
 [`REPRODUCE.md`](REPRODUCE.md).

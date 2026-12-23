@@ -1,0 +1,443 @@
+{
+ "criterion": "Steady >= 24 and Replay >= 24 and false-alarm test not rejected",
+ "studies": {
+  "MIMIC ward (Zone C)": {
+   "runs_checked": 99,
+   "distinct_runs": 63,
+   "scorers_identical_over_seeds": [
+    "OCSVM",
+    "LOF",
+    "kNN (k=5)",
+    "ECOD",
+    "Rate threshold",
+    "CUSUM (alert rate)"
+   ],
+   "runs_meeting_full_criterion": [],
+   "low_rate_cells_at_or_above_24": []
+  },
+  "MIMIC bed (Zone D)": {
+   "runs_checked": 99,
+   "distinct_runs": 63,
+   "scorers_identical_over_seeds": [
+    "OCSVM",
+    "LOF",
+    "kNN (k=5)",
+    "ECOD",
+    "Rate threshold",
+    "CUSUM (alert rate)"
+   ],
+   "runs_meeting_full_criterion": [],
+   "low_rate_cells_at_or_above_24": []
+  },
+  "VitalDB ward (V-C)": {
+   "runs_checked": 99,
+   "distinct_runs": 63,
+   "scorers_identical_over_seeds": [
+    "OCSVM",
+    "LOF",
+    "kNN (k=5)",
+    "ECOD",
+    "Rate threshold",
+    "CUSUM (alert rate)"
+   ],
+   "runs_meeting_full_criterion": [],
+   "low_rate_cells_at_or_above_24": [
+    {
+     "group": "label-free",
+     "scorer": "kNN (k=5)",
+     "seed": "0",
+     "copy": 1,
+     "attack": "A5-R",
+     "detected": 25,
+     "steady_same_run": 9,
+     "false_alarms": 20,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "label-free",
+     "scorer": "kNN (k=5)",
+     "seed": "1",
+     "copy": 1,
+     "attack": "A5-R",
+     "detected": 25,
+     "steady_same_run": 9,
+     "false_alarms": 20,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "label-free",
+     "scorer": "kNN (k=5)",
+     "seed": "2",
+     "copy": 1,
+     "attack": "A5-R",
+     "detected": 25,
+     "steady_same_run": 9,
+     "false_alarms": 20,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "0",
+     "copy": 0,
+     "attack": "A5-S",
+     "detected": 29,
+     "steady_same_run": 29,
+     "false_alarms": 19,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "0",
+     "copy": 1,
+     "attack": "A5-S",
+     "detected": 29,
+     "steady_same_run": 29,
+     "false_alarms": 19,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "0",
+     "copy": 2,
+     "attack": "A5-S",
+     "detected": 29,
+     "steady_same_run": 29,
+     "false_alarms": 19,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "1",
+     "copy": 0,
+     "attack": "A5-S",
+     "detected": 29,
+     "steady_same_run": 29,
+     "false_alarms": 24,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "1",
+     "copy": 1,
+     "attack": "A5-S",
+     "detected": 29,
+     "steady_same_run": 29,
+     "false_alarms": 24,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "1",
+     "copy": 2,
+     "attack": "A5-S",
+     "detected": 30,
+     "steady_same_run": 30,
+     "false_alarms": 24,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "2",
+     "copy": 0,
+     "attack": "A5-S",
+     "detected": 30,
+     "steady_same_run": 30,
+     "false_alarms": 25,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "2",
+     "copy": 1,
+     "attack": "A5-S",
+     "detected": 30,
+     "steady_same_run": 30,
+     "false_alarms": 25,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "2",
+     "copy": 2,
+     "attack": "A5-S",
+     "detected": 30,
+     "steady_same_run": 30,
+     "false_alarms": 25,
+     "fa_test_rejected": false
+    }
+   ]
+  },
+  "VitalDB bed (V-C)": {
+   "runs_checked": 99,
+   "distinct_runs": 63,
+   "scorers_identical_over_seeds": [
+    "OCSVM",
+    "LOF",
+    "kNN (k=5)",
+    "ECOD",
+    "Rate threshold",
+    "CUSUM (alert rate)"
+   ],
+   "runs_meeting_full_criterion": [],
+   "low_rate_cells_at_or_above_24": [
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "0",
+     "copy": 0,
+     "attack": "A5-S",
+     "detected": 30,
+     "steady_same_run": 30,
+     "false_alarms": 21,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "0",
+     "copy": 1,
+     "attack": "A5-S",
+     "detected": 29,
+     "steady_same_run": 29,
+     "false_alarms": 21,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "0",
+     "copy": 2,
+     "attack": "A5-S",
+     "detected": 30,
+     "steady_same_run": 30,
+     "false_alarms": 21,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "1",
+     "copy": 0,
+     "attack": "A5-S",
+     "detected": 30,
+     "steady_same_run": 30,
+     "false_alarms": 16,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "1",
+     "copy": 1,
+     "attack": "A5-S",
+     "detected": 30,
+     "steady_same_run": 30,
+     "false_alarms": 16,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "1",
+     "copy": 2,
+     "attack": "A5-S",
+     "detected": 29,
+     "steady_same_run": 29,
+     "false_alarms": 16,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "2",
+     "copy": 0,
+     "attack": "A5-S",
+     "detected": 30,
+     "steady_same_run": 30,
+     "false_alarms": 19,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "2",
+     "copy": 1,
+     "attack": "A5-S",
+     "detected": 30,
+     "steady_same_run": 30,
+     "false_alarms": 19,
+     "fa_test_rejected": false
+    },
+    {
+     "group": "supervised",
+     "scorer": "Supervised RF (labels)",
+     "seed": "2",
+     "copy": 2,
+     "attack": "A5-S",
+     "detected": 29,
+     "steady_same_run": 29,
+     "false_alarms": 19,
+     "fa_test_rejected": false
+    }
+   ]
+  }
+ },
+ "vitaldb_predictions": {
+  "A5-S ward": {
+   "prediction": "invisible",
+   "primary_best": 12,
+   "primary_scorer": "Rate threshold",
+   "primary_outcome": "confirmed",
+   "all_runs_best": 17,
+   "all_runs_scorer": "Rate threshold",
+   "all_runs_seed": "2",
+   "all_runs_copy": 2,
+   "all_runs_outcome": "confirmed",
+   "all_runs_min_of_best": 12
+  },
+  "A5-R ward": {
+   "prediction": "invisible",
+   "primary_best": 20,
+   "primary_scorer": "Rate threshold",
+   "primary_outcome": "confirmed",
+   "all_runs_best": 25,
+   "all_runs_scorer": "kNN (k=5)",
+   "all_runs_seed": "2",
+   "all_runs_copy": 1,
+   "all_runs_outcome": "refuted",
+   "all_runs_min_of_best": 19
+  },
+  "A5-P ward": {
+   "prediction": "invisible",
+   "primary_best": 7,
+   "primary_scorer": "OCSVM",
+   "primary_outcome": "confirmed",
+   "all_runs_best": 7,
+   "all_runs_scorer": "Rate threshold",
+   "all_runs_seed": "2",
+   "all_runs_copy": 2,
+   "all_runs_outcome": "confirmed",
+   "all_runs_min_of_best": 4
+  },
+  "A5-M ward": {
+   "prediction": "invisible",
+   "primary_best": 6,
+   "primary_scorer": "Rate threshold",
+   "primary_outcome": "confirmed",
+   "all_runs_best": 6,
+   "all_runs_scorer": "Rate threshold",
+   "all_runs_seed": "2",
+   "all_runs_copy": 2,
+   "all_runs_outcome": "confirmed",
+   "all_runs_min_of_best": 5
+  },
+  "A5-U ward": {
+   "prediction": "invisible",
+   "primary_best": 4,
+   "primary_scorer": "IF (raw, default)",
+   "primary_outcome": "confirmed",
+   "all_runs_best": 7,
+   "all_runs_scorer": "ECOD",
+   "all_runs_seed": "2",
+   "all_runs_copy": 1,
+   "all_runs_outcome": "confirmed",
+   "all_runs_min_of_best": 4
+  },
+  "A5-S bed": {
+   "prediction": "visible",
+   "primary_best": 6,
+   "primary_scorer": "KitNET",
+   "primary_outcome": "refuted",
+   "all_runs_best": 8,
+   "all_runs_scorer": "LSTM-AE",
+   "all_runs_seed": "0",
+   "all_runs_copy": 2,
+   "all_runs_outcome": "refuted",
+   "all_runs_min_of_best": 3
+  },
+  "A5-R bed": {
+   "prediction": "visible",
+   "primary_best": 19,
+   "primary_scorer": "kNN (k=5)",
+   "primary_outcome": "refuted",
+   "all_runs_best": 20,
+   "all_runs_scorer": "IF (raw, default)",
+   "all_runs_seed": "1",
+   "all_runs_copy": 0,
+   "all_runs_outcome": "refuted",
+   "all_runs_min_of_best": 16
+  },
+  "A5-P bed": {
+   "prediction": "invisible",
+   "primary_best": 1,
+   "primary_scorer": "CUSUM (alert rate)",
+   "primary_outcome": "confirmed",
+   "all_runs_best": 2,
+   "all_runs_scorer": "Rate threshold",
+   "all_runs_seed": "2",
+   "all_runs_copy": 1,
+   "all_runs_outcome": "confirmed",
+   "all_runs_min_of_best": 1
+  },
+  "A5-M bed": {
+   "prediction": "invisible",
+   "primary_best": 2,
+   "primary_scorer": "Rate threshold",
+   "primary_outcome": "confirmed",
+   "all_runs_best": 5,
+   "all_runs_scorer": "kNN (k=5)",
+   "all_runs_seed": "2",
+   "all_runs_copy": 1,
+   "all_runs_outcome": "confirmed",
+   "all_runs_min_of_best": 2
+  },
+  "A5-U bed": {
+   "prediction": "invisible",
+   "primary_best": 2,
+   "primary_scorer": "kNN (k=5)",
+   "primary_outcome": "confirmed",
+   "all_runs_best": 3,
+   "all_runs_scorer": "LOF",
+   "all_runs_seed": "2",
+   "all_runs_copy": 1,
+   "all_runs_outcome": "confirmed",
+   "all_runs_min_of_best": 2
+  }
+ },
+ "vitaldb_ward_knn_copy1": {
+  "note": "kNN is deterministic: the three seeds give the same run; copy 1 is one of three placements",
+  "replay": 25,
+  "steady": 9,
+  "clean_false_alarms": 20,
+  "clean_hours": 581,
+  "fa_test_tail_p": 0.9711,
+  "same_in_all_seeds": true
+ },
+ "best_label_free_replay": {
+  "MIMIC ward (Zone C)": {
+   "primary": 15,
+   "all_runs": 17
+  },
+  "MIMIC bed (Zone D)": {
+   "primary": 18,
+   "all_runs": 18
+  },
+  "VitalDB ward (V-C)": {
+   "primary": 20,
+   "all_runs": 25
+  },
+  "VitalDB bed (V-C)": {
+   "primary": 19,
+   "all_runs": 20
+  }
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "note": "fitting and calibration zones only; no test zone read",
+ "LOF_per_bed": {
+  "MIMIC-III": {
+   "fit_bed_hours": 6954,
+   "calibration_bed_hours": 1836,
+   "calibration_score": {
+    "50": 1.038448246139953,
+    "90": 1.2804552984248951,
+    "95": 1.5089257002807233,
+    "99": 7.990407378676393,
+    "max": 124528749.09129527,
+    "n": 1836
+   },
+   "share_of_calibration_scores_above_1e3": 0.008714596949891068,
+   "alarm_threshold_score": 5.7143636041363735,
+   "calibration_scores_allowed_at_or_above": 21,
+   "fit_hours_with_an_exact_duplicate": 1050,
+   "largest_group_of_identical_fit_hours": 420,
+   "fit_hours_in_groups_larger_than_k": 610,
+   "groups_larger_than_k": 7,
+   "lof_k": 20,
+   "reading": "an hour near a group of more than k identical fitting hours gets a near-zero reachability distance for its neighbours, so LOF's ratio explodes; such scores fill the top of the calibration set"
+  },
+  "VitalDB": {
+   "fit_bed_hours": 3705,
+   "calibration_bed_hours": 1041,
+   "calibration_score": {
+    "50": 1.0,
+    "90": 2.065954225070269,
+    "95": 52647543.21151274,
+    "99": 184720745.9766023,
+    "max": 510151701.9118193,
+    "n": 1041
+   },
+   "share_of_calibration_scores_above_1e3": 0.069164265129683,
+   "alarm_threshold_score": 178763816.2367324,
+   "calibration_scores_allowed_at_or_above": 12,
+   "fit_hours_with_an_exact_duplicate": 2168,
+   "largest_group_of_identical_fit_hours": 844,
+   "fit_hours_in_groups_larger_than_k": 1556,
+   "groups_larger_than_k": 13,
+   "lof_k": 20,
+   "reading": "an hour near a group of more than k identical fitting hours gets a near-zero reachability distance for its neighbours, so LOF's ratio explodes; such scores fill the top of the calibration set"
+  }
+ },
+ "CUSUM": {
+  "MIMIC-III ward": {
+   "fit_mean_alerts_per_hour": 27.79419666845782,
+   "fit_sd": 13.125611007993669,
+   "drift_k_sd": 0.5,
+   "calibration_score": {
+    "50": 9.572504269451592,
+    "90": 31.754348972161296,
+    "95": 37.266978326951964,
+    "99": 46.56076179017435,
+    "max": 48.29785379322404,
+    "n": 497
+   },
+   "share_of_calibration_hours_with_positive_statistic": 0.7967806841046278,
+   "alarm_threshold_statistic": 38.89951251349526,
+   "statistic_added_per_attacked_hour_median": {
+    "A5-S": 0.533,
+    "A5-R": 0.381,
+    "A5-P": 0.305,
+    "A2": 1019.686
+   },
+   "attacked_hours_needed_from_zero_at_median_rate": {
+    "A5-S": 1167.9,
+    "A5-R": "never (below the 0.5 sd drift)",
+    "A5-P": "never (below the 0.5 sd drift)",
+    "A2": 0.0
+   },
+   "reading": "the statistic adds (rate - mean)/sd - 0.5 each hour and resets only at stream gaps; the alarm threshold is set by the largest clean excursions in calibration"
+  },
+  "MIMIC-III bed": {
+   "fit_mean_alerts_per_hour": 7.212827149841818,
+   "fit_sd": 6.4155205265384145,
+   "drift_k_sd": 0.5,
+   "calibration_score": {
+    "50": 0.0,
+    "90": 25.37504559380276,
+    "95": 35.07968847980826,
+    "99": 92.28546719062798,
+    "max": 133.13624204550393,
+    "n": 1836
+   },
+   "share_of_calibration_hours_with_positive_statistic": 0.4684095860566449,
+   "alarm_threshold_statistic": 85.41327661219626,
+   "statistic_added_per_attacked_hour_median": {
+    "A5-S": 1.091,
+    "A5-R": 0.779,
+    "A5-P": 0.623,
+    "A2": 2086.191
+   },
+   "attacked_hours_needed_from_zero_at_median_rate": {
+    "A5-S": 144.5,
+    "A5-R": 305.7,
+    "A5-P": 691.7,
+    "A2": 0.0
+   },
+   "reading": "the statistic adds (rate - mean)/sd - 0.5 each hour and resets only at stream gaps; the alarm threshold is set by the largest clean excursions in calibration"
+  },
+  "VitalDB ward": {
+   "fit_mean_alerts_per_hour": 6.704918032786885,
+   "fit_sd": 4.822457468089557,
+   "drift_k_sd": 0.5,
+   "calibration_score": {
+    "50": 0.0,
+    "90": 3.947068329811389,
+    "95": 5.044624388830846,
+    "99": 11.069316197431993,
+    "max": 11.578854287709062,
+    "n": 489
+   },
+   "share_of_calibration_hours_with_positive_statistic": 0.39263803680981596,
+   "alarm_threshold_statistic": 5.093029447964215,
+   "statistic_added_per_attacked_hour_median": {
+    "A5-S": 1.452,
+    "A5-R": 1.037,
+    "A5-P": 0.207,
+    "A2": 2749.324
+   },
+   "attacked_hours_needed_from_zero_at_median_rate": {
+    "A5-S": 5.4,
+    "A5-R": 9.5,
+    "A5-P": "never (below the 0.5 sd drift)",
+    "A2": 0.0
+   },
+   "reading": "the statistic adds (rate - mean)/sd - 0.5 each hour and resets only at stream gaps; the alarm threshold is set by the largest clean excursions in calibration"
+  },
+  "VitalDB bed": {
+   "fit_mean_alerts_per_hour": 1.4699055330634279,
+   "fit_sd": 2.7304893436622906,
+   "drift_k_sd": 0.5,
+   "calibration_score": {
+    "50": 0.0,
+    "90": 0.7928431583628908,
+    "95": 2.1934159107904208,
+    "99": 6.405514430651603,
+    "max": 17.94150886702438,
+    "n": 1041
+   },
+   "share_of_calibration_hours_with_positive_statistic": 0.1873198847262248,
+   "alarm_threshold_statistic": 5.67464195430043,
+   "statistic_added_per_attacked_hour_median": {
+    "A5-S": 2.564,
+    "A5-R": 1.831,
+    "A5-P": 0.366,
+    "A2": 4855.723
+   },
+   "attacked_hours_needed_from_zero_at_median_rate": {
+    "A5-S": 2.7,
+    "A5-R": 4.3,
+    "A5-P": "never (below the 0.5 sd drift)",
+    "A2": 0.0
+   },
+   "reading": "the statistic adds (rate - mean)/sd - 0.5 each hour and resets only at stream gaps; the alarm threshold is set by the largest clean excursions in calibration"
+  }
+ }
+}

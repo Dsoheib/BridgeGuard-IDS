@@ -1,0 +1,1288 @@
+{
+ "design": "protocol/FOREST_LEAVE_ONE_OUT_DESIGN.md",
+ "status": "exploratory",
+ "mode": "loo",
+ "rows": "attack left out of training",
+ "tables": {
+  "mimic ward": {
+   "source": "mimic",
+   "level": "ward",
+   "alpha": 0.05,
+   "cut_hour_index": 1861,
+   "fit_clean_hours": 1861,
+   "held_out_clean_hours": 329,
+   "calibration_zone_clean_hours": 497,
+   "trained": {
+    "A5-S": {
+     "positive_training_hours": 1153,
+     "false_alarms": {
+      "false_alarms": 66,
+      "hours": 497,
+      "test": {
+       "false_alarms": 66,
+       "hours": 497,
+       "tail_p": 0.0,
+       "reject_at_or_above": 34,
+       "rejected": true,
+       "fpr_ci": [
+        0.1042,
+        0.1658
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 18,
+       "chance": 11.13,
+       "p_above_chance": 0.009021419933583187,
+       "holm_p_offdiag": 0.03608567973433275
+      },
+      "A5-R": {
+       "detected": 22,
+       "chance": 10.43,
+       "p_above_chance": 1.897091169126247e-05
+      },
+      "A5-P": {
+       "detected": 13,
+       "chance": 10.43,
+       "p_above_chance": 0.21231574879627624
+      },
+      "A5-M": {
+       "detected": 12,
+       "chance": 10.43,
+       "p_above_chance": 0.3358743608878251
+      },
+      "A5-U": {
+       "detected": 6,
+       "chance": 10.43,
+       "p_above_chance": 0.9753940593160992
+      },
+      "A2": {
+       "detected": 30,
+       "chance": 10.43,
+       "p_above_chance": 1.7414392717087853e-14
+      }
+     }
+    },
+    "A5-R": {
+     "positive_training_hours": 1181,
+     "false_alarms": {
+      "false_alarms": 60,
+      "hours": 497,
+      "test": {
+       "false_alarms": 60,
+       "hours": 497,
+       "tail_p": 0.0,
+       "reject_at_or_above": 34,
+       "rejected": true,
+       "fpr_ci": [
+        0.0934,
+        0.1527
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 21,
+       "chance": 10.26,
+       "p_above_chance": 6.850224975830601e-05
+      },
+      "A5-R": {
+       "detected": 22,
+       "chance": 9.61,
+       "p_above_chance": 4.179824543271314e-06,
+       "holm_p_offdiag": 2.089912271635657e-05
+      },
+      "A5-P": {
+       "detected": 13,
+       "chance": 9.61,
+       "p_above_chance": 0.12970716999387294
+      },
+      "A5-M": {
+       "detected": 9,
+       "chance": 9.61,
+       "p_above_chance": 0.6599105589470691
+      },
+      "A5-U": {
+       "detected": 9,
+       "chance": 9.61,
+       "p_above_chance": 0.6599105589470691
+      },
+      "A2": {
+       "detected": 30,
+       "chance": 9.61,
+       "p_above_chance": 1.4555360200531173e-15
+      }
+     }
+    },
+    "A5-P": {
+     "positive_training_hours": 1186,
+     "false_alarms": {
+      "false_alarms": 60,
+      "hours": 497,
+      "test": {
+       "false_alarms": 60,
+       "hours": 497,
+       "tail_p": 0.0,
+       "reject_at_or_above": 34,
+       "rejected": true,
+       "fpr_ci": [
+        0.0934,
+        0.1527
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 16,
+       "chance": 10.26,
+       "p_above_chance": 0.02419863885864213
+      },
+      "A5-R": {
+       "detected": 21,
+       "chance": 9.61,
+       "p_above_chance": 2.242069264446444e-05
+      },
+      "A5-P": {
+       "detected": 11,
+       "chance": 9.61,
+       "p_above_chance": 0.3558125381920059,
+       "holm_p_offdiag": 1.0
+      },
+      "A5-M": {
+       "detected": 15,
+       "chance": 9.61,
+       "p_above_chance": 0.030674466268597777
+      },
+      "A5-U": {
+       "detected": 8,
+       "chance": 9.61,
+       "p_above_chance": 0.7926802459197028
+      },
+      "A2": {
+       "detected": 30,
+       "chance": 9.61,
+       "p_above_chance": 1.4555360200531173e-15
+      }
+     }
+    },
+    "A5-M": {
+     "positive_training_hours": 1182,
+     "false_alarms": {
+      "false_alarms": 69,
+      "hours": 497,
+      "test": {
+       "false_alarms": 69,
+       "hours": 497,
+       "tail_p": 0.0,
+       "reject_at_or_above": 34,
+       "rejected": true,
+       "fpr_ci": [
+        0.1097,
+        0.1724
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 17,
+       "chance": 11.55,
+       "p_above_chance": 0.03320219685167632
+      },
+      "A5-R": {
+       "detected": 25,
+       "chance": 10.84,
+       "p_above_chance": 1.5032017963664203e-07
+      },
+      "A5-P": {
+       "detected": 9,
+       "chance": 10.84,
+       "p_above_chance": 0.8119849404989499
+      },
+      "A5-M": {
+       "detected": 11,
+       "chance": 10.84,
+       "p_above_chance": 0.5443712285522695,
+       "holm_p_offdiag": 1.0
+      },
+      "A5-U": {
+       "detected": 6,
+       "chance": 10.84,
+       "p_above_chance": 0.9827902926736629
+      },
+      "A2": {
+       "detected": 30,
+       "chance": 10.84,
+       "p_above_chance": 5.468684883815591e-14
+      }
+     }
+    },
+    "A5-U": {
+     "positive_training_hours": 1170,
+     "false_alarms": {
+      "false_alarms": 86,
+      "hours": 497,
+      "test": {
+       "false_alarms": 86,
+       "hours": 497,
+       "tail_p": 0.0,
+       "reject_at_or_above": 34,
+       "rejected": true,
+       "fpr_ci": [
+        0.1408,
+        0.2092
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 20,
+       "chance": 13.82,
+       "p_above_chance": 0.0185408383307816
+      },
+      "A5-R": {
+       "detected": 26,
+       "chance": 13.03,
+       "p_above_chance": 1.2168442882930523e-06
+      },
+      "A5-P": {
+       "detected": 13,
+       "chance": 13.03,
+       "p_above_chance": 0.574675868052347
+      },
+      "A5-M": {
+       "detected": 14,
+       "chance": 13.03,
+       "p_above_chance": 0.42895067673502985
+      },
+      "A5-U": {
+       "detected": 12,
+       "chance": 13.03,
+       "p_above_chance": 0.7116702743580658,
+       "holm_p_offdiag": 1.0
+      },
+      "A2": {
+       "detected": 30,
+       "chance": 13.03,
+       "p_above_chance": 1.3764751831221938e-11
+      }
+     }
+    },
+    "A2": {
+     "positive_training_hours": 1183,
+     "false_alarms": {
+      "false_alarms": 64,
+      "hours": 497,
+      "test": {
+       "false_alarms": 64,
+       "hours": 497,
+       "tail_p": 0.0,
+       "reject_at_or_above": 34,
+       "rejected": true,
+       "fpr_ci": [
+        0.1006,
+        0.1614
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 14,
+       "chance": 10.84,
+       "p_above_chance": 0.1562169410893845
+      },
+      "A5-R": {
+       "detected": 23,
+       "chance": 10.16,
+       "p_above_chance": 2.0207021717145667e-06
+      },
+      "A5-P": {
+       "detected": 10,
+       "chance": 10.16,
+       "p_above_chance": 0.5927066458068497
+      },
+      "A5-M": {
+       "detected": 11,
+       "chance": 10.16,
+       "p_above_chance": 0.4399876909318349
+      },
+      "A5-U": {
+       "detected": 7,
+       "chance": 10.16,
+       "p_above_chance": 0.9251127415532487
+      },
+      "A2": {
+       "detected": 29,
+       "chance": 10.16,
+       "p_above_chance": 4.674498619291395e-13,
+       "holm_p_offdiag": 2.804699171574837e-12
+      }
+     }
+    }
+   }
+  },
+  "mimic bed": {
+   "source": "mimic",
+   "level": "bed",
+   "alpha": 0.0125,
+   "cut_hour_index": 1861,
+   "fit_clean_hours": 6954,
+   "held_out_clean_hours": 1233,
+   "calibration_zone_clean_hours": 1836,
+   "trained": {
+    "A5-S": {
+     "positive_training_hours": 1140,
+     "false_alarms": {
+      "ward_alarms": 10,
+      "ward_hours": 497,
+      "bed_hour_fpr": 0.0054,
+      "test": {
+       "false_alarms": 10,
+       "hours": 497,
+       "tail_p": 0.9998,
+       "reject_at_or_above": 34,
+       "rejected": false,
+       "fpr_ci": [
+        0.0097,
+        0.0367
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 4,
+       "chance": 0.54,
+       "p_above_chance": 0.001978904247911984,
+       "holm_p_offdiag": 0.00989452123955992
+      },
+      "A5-R": {
+       "detected": 11,
+       "chance": 0.47,
+       "p_above_chance": 5.792987507315646e-13
+      },
+      "A5-P": {
+       "detected": 1,
+       "chance": 0.47,
+       "p_above_chance": 0.3773187804023362
+      },
+      "A5-M": {
+       "detected": 0,
+       "chance": 0.47,
+       "p_above_chance": 1.0
+      },
+      "A5-U": {
+       "detected": 2,
+       "chance": 0.48,
+       "p_above_chance": 0.0829375077152963
+      },
+      "A2": {
+       "detected": 30,
+       "chance": 0.48,
+       "p_above_chance": 1.3292279957849167e-54
+      }
+     }
+    },
+    "A5-R": {
+     "positive_training_hours": 1169,
+     "false_alarms": {
+      "ward_alarms": 5,
+      "ward_hours": 497,
+      "bed_hour_fpr": 0.0027,
+      "test": {
+       "false_alarms": 5,
+       "hours": 497,
+       "tail_p": 1.0,
+       "reject_at_or_above": 34,
+       "rejected": false,
+       "fpr_ci": [
+        0.0033,
+        0.0233
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 9,
+       "chance": 0.27,
+       "p_above_chance": 4.6732962950503214e-12
+      },
+      "A5-R": {
+       "detected": 2,
+       "chance": 0.23,
+       "p_above_chance": 0.022178745468237202,
+       "holm_p_offdiag": 0.06653623640471161
+      },
+      "A5-P": {
+       "detected": 2,
+       "chance": 0.24,
+       "p_above_chance": 0.02400138742233777
+      },
+      "A5-M": {
+       "detected": 0,
+       "chance": 0.24,
+       "p_above_chance": 1.0
+      },
+      "A5-U": {
+       "detected": 3,
+       "chance": 0.24,
+       "p_above_chance": 0.0017684906653581572
+      },
+      "A2": {
+       "detected": 30,
+       "chance": 0.24,
+       "p_above_chance": 1.237940039285381e-63
+      }
+     }
+    },
+    "A5-P": {
+     "positive_training_hours": 1153,
+     "false_alarms": {
+      "ward_alarms": 10,
+      "ward_hours": 497,
+      "bed_hour_fpr": 0.0054,
+      "test": {
+       "false_alarms": 10,
+       "hours": 497,
+       "tail_p": 0.9998,
+       "reject_at_or_above": 34,
+       "rejected": false,
+       "fpr_ci": [
+        0.0097,
+        0.0367
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 11,
+       "chance": 0.54,
+       "p_above_chance": 2.560166458852835e-12
+      },
+      "A5-R": {
+       "detected": 14,
+       "chance": 0.47,
+       "p_above_chance": 6.1659559368689394e-18
+      },
+      "A5-P": {
+       "detected": 3,
+       "chance": 0.47,
+       "p_above_chance": 0.011384867739799083,
+       "holm_p_offdiag": 0.04553947095919633
+      },
+      "A5-M": {
+       "detected": 0,
+       "chance": 0.47,
+       "p_above_chance": 1.0
+      },
+      "A5-U": {
+       "detected": 2,
+       "chance": 0.48,
+       "p_above_chance": 0.0829375077152963
+      },
+      "A2": {
+       "detected": 30,
+       "chance": 0.48,
+       "p_above_chance": 1.3292279957849167e-54
+      }
+     }
+    },
+    "A5-M": {
+     "positive_training_hours": 1171,
+     "false_alarms": {
+      "ward_alarms": 27,
+      "ward_hours": 497,
+      "bed_hour_fpr": 0.0153,
+      "test": {
+       "false_alarms": 27,
+       "hours": 497,
+       "tail_p": 0.3569,
+       "reject_at_or_above": 34,
+       "rejected": false,
+       "fpr_ci": [
+        0.0361,
+        0.0781
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 10,
+       "chance": 1.52,
+       "p_above_chance": 1.3094246234736462e-06
+      },
+      "A5-R": {
+       "detected": 14,
+       "chance": 1.31,
+       "p_above_chance": 6.8553651552884485e-12
+      },
+      "A5-P": {
+       "detected": 4,
+       "chance": 1.33,
+       "p_above_chance": 0.042213612757305286
+      },
+      "A5-M": {
+       "detected": 1,
+       "chance": 1.33,
+       "p_above_chance": 0.7434375189011941,
+       "holm_p_offdiag": 1.0
+      },
+      "A5-U": {
+       "detected": 2,
+       "chance": 1.34,
+       "p_above_chance": 0.3899874463994683
+      },
+      "A2": {
+       "detected": 30,
+       "chance": 1.34,
+       "p_above_chance": 3.1586849369130384e-41
+      }
+     }
+    },
+    "A5-U": {
+     "positive_training_hours": 1170,
+     "false_alarms": {
+      "ward_alarms": 43,
+      "ward_hours": 497,
+      "bed_hour_fpr": 0.024,
+      "test": {
+       "false_alarms": 43,
+       "hours": 497,
+       "tail_p": 0.0004,
+       "reject_at_or_above": 34,
+       "rejected": true,
+       "fpr_ci": [
+        0.0633,
+        0.1148
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 21,
+       "chance": 2.35,
+       "p_above_chance": 4.215822499940863e-17
+      },
+      "A5-R": {
+       "detected": 22,
+       "chance": 2.04,
+       "p_above_chance": 7.063387189089945e-20
+      },
+      "A5-P": {
+       "detected": 9,
+       "chance": 2.06,
+       "p_above_chance": 0.0001284470426362864
+      },
+      "A5-M": {
+       "detected": 6,
+       "chance": 2.06,
+       "p_above_chance": 0.014874898446545985
+      },
+      "A5-U": {
+       "detected": 1,
+       "chance": 2.09,
+       "p_above_chance": 0.8854071678587085,
+       "holm_p_offdiag": 1.0
+      },
+      "A2": {
+       "detected": 30,
+       "chance": 2.09,
+       "p_above_chance": 1.953219006726912e-35
+      }
+     }
+    },
+    "A2": {
+     "positive_training_hours": 1167,
+     "false_alarms": {
+      "ward_alarms": 24,
+      "ward_hours": 497,
+      "bed_hour_fpr": 0.0136,
+      "test": {
+       "false_alarms": 24,
+       "hours": 497,
+       "tail_p": 0.5983,
+       "reject_at_or_above": 34,
+       "rejected": false,
+       "fpr_ci": [
+        0.0312,
+        0.071
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 11,
+       "chance": 1.35,
+       "p_above_chance": 3.7682695175154475e-08
+      },
+      "A5-R": {
+       "detected": 12,
+       "chance": 1.17,
+       "p_above_chance": 5.542544854704381e-10
+      },
+      "A5-P": {
+       "detected": 5,
+       "chance": 1.18,
+       "p_above_chance": 0.005892423322953165
+      },
+      "A5-M": {
+       "detected": 1,
+       "chance": 1.18,
+       "p_above_chance": 0.6999582756179622
+      },
+      "A5-U": {
+       "detected": 3,
+       "chance": 1.19,
+       "p_above_chance": 0.11474686800200172
+      },
+      "A2": {
+       "detected": 24,
+       "chance": 1.19,
+       "p_above_chance": 1.0831510326373193e-28,
+       "holm_p_offdiag": 6.498906195823916e-28
+      }
+     }
+    }
+   }
+  },
+  "vitaldb ward": {
+   "source": "vitaldb",
+   "level": "ward",
+   "alpha": 0.05,
+   "cut_hour_index": 1830,
+   "fit_clean_hours": 1830,
+   "held_out_clean_hours": 324,
+   "calibration_zone_clean_hours": 489,
+   "trained": {
+    "A5-S": {
+     "positive_training_hours": 1155,
+     "false_alarms": {
+      "false_alarms": 23,
+      "hours": 489,
+      "test": {
+       "false_alarms": 23,
+       "hours": 489,
+       "tail_p": 0.6473,
+       "reject_at_or_above": 34,
+       "rejected": false,
+       "fpr_ci": [
+        0.03,
+        0.0697
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 5,
+       "chance": 4.61,
+       "p_above_chance": 0.4975435044029488,
+       "holm_p_offdiag": 1.0
+      },
+      "A5-R": {
+       "detected": 22,
+       "chance": 4.04,
+       "p_above_chance": 1.3369573479135767e-13
+      },
+      "A5-P": {
+       "detected": 4,
+       "chance": 4.04,
+       "p_above_chance": 0.5883531490511618
+      },
+      "A5-M": {
+       "detected": 3,
+       "chance": 4.04,
+       "p_above_chance": 0.7881678193080517
+      },
+      "A5-U": {
+       "detected": 4,
+       "chance": 4.04,
+       "p_above_chance": 0.5883531490511618
+      },
+      "A2": {
+       "detected": 30,
+       "chance": 4.04,
+       "p_above_chance": 7.389188439697451e-27
+      }
+     }
+    },
+    "A5-R": {
+     "positive_training_hours": 1176,
+     "false_alarms": {
+      "false_alarms": 12,
+      "hours": 489,
+      "test": {
+       "false_alarms": 12,
+       "hours": 489,
+       "tail_p": 0.9984,
+       "reject_at_or_above": 34,
+       "rejected": false,
+       "fpr_ci": [
+        0.0127,
+        0.0425
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 30,
+       "chance": 2.47,
+       "p_above_chance": 3.0679796463424106e-33
+      },
+      "A5-R": {
+       "detected": 6,
+       "chance": 2.15,
+       "p_above_chance": 0.018230453801493633,
+       "holm_p_offdiag": 0.1093827228089618
+      },
+      "A5-P": {
+       "detected": 5,
+       "chance": 2.15,
+       "p_above_chance": 0.060498265340456756
+      },
+      "A5-M": {
+       "detected": 4,
+       "chance": 2.15,
+       "p_above_chance": 0.16553530053924584
+      },
+      "A5-U": {
+       "detected": 5,
+       "chance": 2.15,
+       "p_above_chance": 0.060498265340456756
+      },
+      "A2": {
+       "detected": 30,
+       "chance": 2.15,
+       "p_above_chance": 4.884000631484227e-35
+      }
+     }
+    },
+    "A5-P": {
+     "positive_training_hours": 1178,
+     "false_alarms": {
+      "false_alarms": 19,
+      "hours": 489,
+      "test": {
+       "false_alarms": 19,
+       "hours": 489,
+       "tail_p": 0.8952,
+       "reject_at_or_above": 34,
+       "rejected": false,
+       "fpr_ci": [
+        0.0236,
+        0.06
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 30,
+       "chance": 3.85,
+       "p_above_chance": 1.7218767569115316e-27
+      },
+      "A5-R": {
+       "detected": 19,
+       "chance": 3.36,
+       "p_above_chance": 1.3881876656077848e-11
+      },
+      "A5-P": {
+       "detected": 6,
+       "chance": 3.36,
+       "p_above_chance": 0.11238434523409369,
+       "holm_p_offdiag": 0.5619217261704684
+      },
+      "A5-M": {
+       "detected": 5,
+       "chance": 3.36,
+       "p_above_chance": 0.24148239147875422
+      },
+      "A5-U": {
+       "detected": 4,
+       "chance": 3.36,
+       "p_above_chance": 0.4381355837898799
+      },
+      "A2": {
+       "detected": 30,
+       "chance": 3.36,
+       "p_above_chance": 3.072342671726796e-29
+      }
+     }
+    },
+    "A5-M": {
+     "positive_training_hours": 1178,
+     "false_alarms": {
+      "false_alarms": 15,
+      "hours": 489,
+      "test": {
+       "false_alarms": 15,
+       "hours": 489,
+       "tail_p": 0.9858,
+       "reject_at_or_above": 34,
+       "rejected": false,
+       "fpr_ci": [
+        0.0173,
+        0.0501
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 30,
+       "chance": 3.07,
+       "p_above_chance": 1.9598090671532047e-30
+      },
+      "A5-R": {
+       "detected": 18,
+       "chance": 2.68,
+       "p_above_chance": 3.8603884630571015e-12
+      },
+      "A5-P": {
+       "detected": 5,
+       "chance": 2.68,
+       "p_above_chance": 0.12431249495528508
+      },
+      "A5-M": {
+       "detected": 5,
+       "chance": 2.68,
+       "p_above_chance": 0.12431249495528508,
+       "holm_p_offdiag": 0.5619217261704684
+      },
+      "A5-U": {
+       "detected": 3,
+       "chance": 2.68,
+       "p_above_chance": 0.5085035644410674
+      },
+      "A2": {
+       "detected": 30,
+       "chance": 2.68,
+       "p_above_chance": 3.276492895113914e-32
+      }
+     }
+    },
+    "A5-U": {
+     "positive_training_hours": 1165,
+     "false_alarms": {
+      "false_alarms": 14,
+      "hours": 489,
+      "test": {
+       "false_alarms": 14,
+       "hours": 489,
+       "tail_p": 0.9926,
+       "reject_at_or_above": 34,
+       "rejected": false,
+       "fpr_ci": [
+        0.0157,
+        0.0476
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 30,
+       "chance": 2.87,
+       "p_above_chance": 2.6749058052670546e-31
+      },
+      "A5-R": {
+       "detected": 19,
+       "chance": 2.5,
+       "p_above_chance": 7.091843664079418e-14
+      },
+      "A5-P": {
+       "detected": 4,
+       "chance": 2.5,
+       "p_above_chance": 0.23830956983626733
+      },
+      "A5-M": {
+       "detected": 4,
+       "chance": 2.5,
+       "p_above_chance": 0.23830956983626733
+      },
+      "A5-U": {
+       "detected": 3,
+       "chance": 2.5,
+       "p_above_chance": 0.46271470328810593,
+       "holm_p_offdiag": 1.0
+      },
+      "A2": {
+       "detected": 30,
+       "chance": 2.5,
+       "p_above_chance": 4.399665243164828e-33
+      }
+     }
+    },
+    "A2": {
+     "positive_training_hours": 1178,
+     "false_alarms": {
+      "false_alarms": 15,
+      "hours": 489,
+      "test": {
+       "false_alarms": 15,
+       "hours": 489,
+       "tail_p": 0.9858,
+       "reject_at_or_above": 34,
+       "rejected": false,
+       "fpr_ci": [
+        0.0173,
+        0.0501
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 29,
+       "chance": 3.07,
+       "p_above_chance": 5.180685154335043e-28
+      },
+      "A5-R": {
+       "detected": 19,
+       "chance": 2.68,
+       "p_above_chance": 2.3688233001479476e-13
+      },
+      "A5-P": {
+       "detected": 5,
+       "chance": 2.68,
+       "p_above_chance": 0.12431249495528508
+      },
+      "A5-M": {
+       "detected": 4,
+       "chance": 2.68,
+       "p_above_chance": 0.27724648148116504
+      },
+      "A5-U": {
+       "detected": 3,
+       "chance": 2.68,
+       "p_above_chance": 0.5085035644410674
+      },
+      "A2": {
+       "detected": 0,
+       "chance": 2.68,
+       "p_above_chance": 1.0,
+       "holm_p_offdiag": 1.0
+      }
+     }
+    }
+   }
+  },
+  "vitaldb bed": {
+   "source": "vitaldb",
+   "level": "bed",
+   "alpha": 0.0125,
+   "cut_hour_index": 1830,
+   "fit_clean_hours": 3705,
+   "held_out_clean_hours": 682,
+   "calibration_zone_clean_hours": 1041,
+   "trained": {
+    "A5-S": {
+     "positive_training_hours": 829,
+     "false_alarms": {
+      "ward_alarms": 6,
+      "ward_hours": 469,
+      "bed_hour_fpr": 0.0058,
+      "test": {
+       "false_alarms": 6,
+       "hours": 469,
+       "tail_p": 1.0,
+       "reject_at_or_above": 32,
+       "rejected": false,
+       "fpr_ci": [
+        0.0047,
+        0.0276
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 0,
+       "chance": 0.39,
+       "p_above_chance": 1.0,
+       "holm_p_offdiag": 1.0
+      },
+      "A5-R": {
+       "detected": 17,
+       "chance": 0.34,
+       "p_above_chance": 8.742724781222861e-26
+      },
+      "A5-P": {
+       "detected": 2,
+       "chance": 0.35,
+       "p_above_chance": 0.04772114446442627
+      },
+      "A5-M": {
+       "detected": 1,
+       "chance": 0.41,
+       "p_above_chance": 0.33822354245874114
+      },
+      "A5-U": {
+       "detected": 2,
+       "chance": 0.38,
+       "p_above_chance": 0.05523328166751931
+      },
+      "A2": {
+       "detected": 29,
+       "chance": 0.38,
+       "p_above_chance": 2.8117626050903903e-54
+      }
+     }
+    },
+    "A5-R": {
+     "positive_training_hours": 854,
+     "false_alarms": {
+      "ward_alarms": 5,
+      "ward_hours": 469,
+      "bed_hour_fpr": 0.0048,
+      "test": {
+       "false_alarms": 5,
+       "hours": 469,
+       "tail_p": 1.0,
+       "reject_at_or_above": 32,
+       "rejected": false,
+       "fpr_ci": [
+        0.0035,
+        0.0247
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 30,
+       "chance": 0.33,
+       "p_above_chance": 1.744940226888646e-59
+      },
+      "A5-R": {
+       "detected": 0,
+       "chance": 0.28,
+       "p_above_chance": 1.0,
+       "holm_p_offdiag": 1.0
+      },
+      "A5-P": {
+       "detected": 2,
+       "chance": 0.29,
+       "p_above_chance": 0.03398567215880889
+      },
+      "A5-M": {
+       "detected": 0,
+       "chance": 0.34,
+       "p_above_chance": 1.0
+      },
+      "A5-U": {
+       "detected": 1,
+       "chance": 0.31,
+       "p_above_chance": 0.26773498382983457
+      },
+      "A2": {
+       "detected": 29,
+       "chance": 0.31,
+       "p_above_chance": 7.686596040284486e-57
+      }
+     }
+    },
+    "A5-P": {
+     "positive_training_hours": 854,
+     "false_alarms": {
+      "ward_alarms": 6,
+      "ward_hours": 469,
+      "bed_hour_fpr": 0.0058,
+      "test": {
+       "false_alarms": 6,
+       "hours": 469,
+       "tail_p": 1.0,
+       "reject_at_or_above": 32,
+       "rejected": false,
+       "fpr_ci": [
+        0.0047,
+        0.0276
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 30,
+       "chance": 0.39,
+       "p_above_chance": 2.619995643649952e-57
+      },
+      "A5-R": {
+       "detected": 20,
+       "chance": 0.34,
+       "p_above_chance": 3.2945789907948906e-32
+      },
+      "A5-P": {
+       "detected": 1,
+       "chance": 0.35,
+       "p_above_chance": 0.29676044665928364,
+       "holm_p_offdiag": 1.0
+      },
+      "A5-M": {
+       "detected": 1,
+       "chance": 0.41,
+       "p_above_chance": 0.33822354245874114
+      },
+      "A5-U": {
+       "detected": 1,
+       "chance": 0.38,
+       "p_above_chance": 0.3177964359578723
+      },
+      "A2": {
+       "detected": 29,
+       "chance": 0.38,
+       "p_above_chance": 2.8117626050903903e-54
+      }
+     }
+    },
+    "A5-M": {
+     "positive_training_hours": 865,
+     "false_alarms": {
+      "ward_alarms": 4,
+      "ward_hours": 469,
+      "bed_hour_fpr": 0.0038,
+      "test": {
+       "false_alarms": 4,
+       "hours": 469,
+       "tail_p": 1.0,
+       "reject_at_or_above": 32,
+       "rejected": false,
+       "fpr_ci": [
+        0.0023,
+        0.0217
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 30,
+       "chance": 0.26,
+       "p_above_chance": 1.3663526314438365e-62
+      },
+      "A5-R": {
+       "detected": 19,
+       "chance": 0.22,
+       "p_above_chance": 1.3955386791398994e-33
+      },
+      "A5-P": {
+       "detected": 2,
+       "chance": 0.23,
+       "p_above_chance": 0.022178745468237202
+      },
+      "A5-M": {
+       "detected": 1,
+       "chance": 0.27,
+       "p_above_chance": 0.23755304456607312,
+       "holm_p_offdiag": 1.0
+      },
+      "A5-U": {
+       "detected": 2,
+       "chance": 0.25,
+       "p_above_chance": 0.025883796760202825
+      },
+      "A2": {
+       "detected": 29,
+       "chance": 0.25,
+       "p_above_chance": 1.5043623952355187e-59
+      }
+     }
+    },
+    "A5-U": {
+     "positive_training_hours": 861,
+     "false_alarms": {
+      "ward_alarms": 7,
+      "ward_hours": 469,
+      "bed_hour_fpr": 0.0067,
+      "test": {
+       "false_alarms": 7,
+       "hours": 469,
+       "tail_p": 1.0,
+       "reject_at_or_above": 32,
+       "rejected": false,
+       "fpr_ci": [
+        0.006,
+        0.0305
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 30,
+       "chance": 0.45,
+       "p_above_chance": 1.9175105923288452e-55
+      },
+      "A5-R": {
+       "detected": 18,
+       "chance": 0.39,
+       "p_above_chance": 8.382859566947892e-27
+      },
+      "A5-P": {
+       "detected": 1,
+       "chance": 0.41,
+       "p_above_chance": 0.33822354245874114
+      },
+      "A5-M": {
+       "detected": 2,
+       "chance": 0.47,
+       "p_above_chance": 0.08000062272109457
+      },
+      "A5-U": {
+       "detected": 3,
+       "chance": 0.43,
+       "p_above_chance": 0.008954786114285346,
+       "holm_p_offdiag": 0.05372871668571208
+      },
+      "A2": {
+       "detected": 29,
+       "chance": 0.43,
+       "p_above_chance": 1.0118837278944019e-52
+      }
+     }
+    },
+    "A2": {
+     "positive_training_hours": 872,
+     "false_alarms": {
+      "ward_alarms": 6,
+      "ward_hours": 469,
+      "bed_hour_fpr": 0.0058,
+      "test": {
+       "false_alarms": 6,
+       "hours": 469,
+       "tail_p": 1.0,
+       "reject_at_or_above": 32,
+       "rejected": false,
+       "fpr_ci": [
+        0.0047,
+        0.0276
+       ]
+      }
+     },
+     "tested": {
+      "A5-S": {
+       "detected": 30,
+       "chance": 0.39,
+       "p_above_chance": 2.619995643649952e-57
+      },
+      "A5-R": {
+       "detected": 13,
+       "chance": 0.34,
+       "p_above_chance": 5.091974843833147e-18
+      },
+      "A5-P": {
+       "detected": 2,
+       "chance": 0.35,
+       "p_above_chance": 0.04772114446442627
+      },
+      "A5-M": {
+       "detected": 1,
+       "chance": 0.41,
+       "p_above_chance": 0.33822354245874114
+      },
+      "A5-U": {
+       "detected": 3,
+       "chance": 0.38,
+       "p_above_chance": 0.0063905071860931575
+      },
+      "A2": {
+       "detected": 0,
+       "chance": 0.38,
+       "p_above_chance": 1.0,
+       "holm_p_offdiag": 1.0
+      }
+     }
+    }
+   }
+  }
+ }
+}

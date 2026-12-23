@@ -1,7 +1,7 @@
 """Generate every result table and number macro of the paper from the committed result files.
 
 No number in the manuscript is typed by hand: tables/*.tex and numbers.tex are written here and \\input by main.tex.
-Run from the repository root:  ml_env/bin/python paper/make_tables.py
+Run from the repository root:  python paper/make_tables.py
 """
 import json
 from pathlib import Path
@@ -133,7 +133,8 @@ def best_label_free(ev, a, level):
 
 
 def prediction_table(design, vw, vb):
-    """Section 7 of the VitalDB protocol: predictions fixed on V-A, outcome on V-C (best label-free scorer, of 30)."""
+    """Section 7 of the VitalDB protocol: predictions fixed on V-A, outcome on V-C under two readings (the protocol did
+    not state which runs the prediction covers): seed 0, copy 0, where the gates are fixed, and all seeds and copies."""
     rows = []
     for a in ("A5-S", "A5-R", "A5-P", "A5-M", "A5-U"):
         r = design["attacks"][a]
@@ -141,11 +142,33 @@ def prediction_table(design, vw, vb):
                                   ("bed", vb, r["bed_hour_median"], design["clean_bed_quantile"])):
             pred = r[f"{level}_prediction"]
             k, who = best_label_free(ev, a, level)
-            seen = k >= 24
-            verdict = "confirmed" if seen == (pred == "visible") else "refuted"
-            rows.append(f"{NAME[a]} & {level} & {med:.0f} & {q:.1f} & {pred} & {k} ({who}) & {verdict}" + r" \\")
-    return ("\\begin{tabular}{l l r r l l l}\n\\toprule\nAttack & Level & Attacked & Clean p95 & Prediction & "
-            "Best label-free & Outcome \\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n")
+            best = [max(ev["seeds"][s][m]["copies"][f"{a}_copy{c}"]["episodes_detected"] for m in SCORERS)
+                    for s in ev["seeds"] for c in range(3)]
+            verdict = lambda x: "confirmed" if (x >= 24) == (pred == "visible") else "refuted"
+            rng = f"{min(best)}--{max(best)}" if min(best) != max(best) else f"{min(best)}"
+            rows.append(f"{NAME[a]} & {level} & {med:.0f} & {q:.1f} & {pred} & {k} ({who}) & {rng} & "
+                        f"{verdict(k)} & {verdict(max(best))}" + r" \\")
+    return ("\\begin{tabular}{l l r r l l r l l}\n\\toprule\n & & & & & \\multicolumn{2}{c}{Best label-free} & "
+            "\\multicolumn{2}{c}{Outcome} \\\\\nAttack & Level & Attacked & Clean p95 & Prediction & Seed 0, copy 0 & "
+            "All runs & Seed 0, copy 0 & All runs \\\\\n\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n")
+
+
+def transfer_table(ft, lo):
+    """Exploratory): the forest on attacks it did or did not see in training; calibration-zone test."""
+    rows = []
+    for key, lab in (("mimic ward", "MIMIC-III, ward"), ("mimic bed", "MIMIC-III, bed"), ("vitaldb ward", "VitalDB, ward"),
+                     ("vitaldb bed", "VitalDB, bed")):
+        t, l = ft[key]["trained"], lo[key]["trained"]
+        cell = lambda c: f"{c['detected']} ({c['chance']:.1f})"
+        others = [(t[a]["tested"]["A5-S"]["detected"], t[a]["tested"]["A5-S"]["chance"], NAME[a]) for a in ATTACKS if a != "A5-S"]
+        best = max(others)
+        rej = lambda tab: sum(r["false_alarms"]["test"]["rejected"] for r in tab.values())
+        rows.append(f"{lab} & {cell(t['A5-S']['tested']['A5-S'])} & {best[0]} ({best[1]:.1f}, {best[2]}) & "
+                    f"{cell(l['A5-S']['tested']['A5-S'])} & {cell(t['A5-M']['tested']['A5-M'])} & "
+                    f"{rej(t)}/6, {rej(l)}/6" + r" \\")
+    return ("\\begin{tabular}{l r r r r r}\n\\toprule\n & \\multicolumn{3}{c}{Steady detected when the forest is trained on} & "
+            "Mimic & FA test \\\\\nSource, level & Steady & best single other & the other five & on Mimic & rejected \\\\\n"
+            "\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n")
 
 
 def main():
@@ -256,6 +279,123 @@ def main():
         n += macro(f"Mqtt{nm}Msgs", f"{r['messages_sent']:,}") + macro(f"Mqtt{nm}Lost", r["messages_lost"])
         n += macro(f"Mqtt{nm}Lat", f"{r['latency_ms']['50']:.0f}") + macro(f"Mqtt{nm}LatHi", f"{r['latency_ms']['99']:.0f}")
         n += macro(f"Mqtt{nm}Diff", f"{r['max_rel_diff']:.0e}".replace("e-0", "\\times10^{-") + "}")
+    # Results formerly typed by hand, and the audit results
+    studies = {"Ward": ward, "Bed": bed, "VdbW": vw, "VdbB": vb}
+    allc = lambda ev, a: [ev["seeds"][s][m]["copies"][f"{a}_copy{k}"]["episodes_detected"]
+                          for s in ev["seeds"] for m in ev["seeds"][s] for k in range(3)]
+    n += macro("BestReplayPrimary", max(ev["seeds"]["0"][m]["copies"]["A5-R_copy0"]["episodes_detected"]
+                                        for ev in studies.values() for m in SCORERS))
+    n += macro("BestReplayAll", max(max(allc(ev, "A5-R")) for ev in studies.values()))
+    crit = load("results/audit/criterion_check.json")
+    n += macro("RunsChecked", sum(d["runs_checked"] for d in crit["studies"].values()))
+    n += macro("VdbWardFloodMin", min(allc(vw, "A2")))
+    n += macro("LofMimBedRMax", max(bed["seeds"][x]["LOF"]["copies"][f"A5-R_copy{k}"]["episodes_detected"]
+                                    for x in bed["seeds"] for k in range(3)))
+    n += macro("RunsDistinct", sum(d["distinct_runs"] for d in crit["studies"].values()))
+    same = {frozenset(d["scorers_identical_over_seeds"]) for d in crit["studies"].values()}
+    assert len(same) == 1
+    n += macro("NSeedFree", len(next(iter(same))))
+    n += macro("RunsMeeting", sum(len(d["runs_meeting_full_criterion"]) for d in crit["studies"].values()))
+    kn = crit["vitaldb_ward_knn_copy1"]
+    n += macro("KnnPlacementR", kn["replay"]) + macro("KnnPlacementS", kn["steady"])
+    n += macro("KnnPlacementFA", kn["clean_false_alarms"]) + macro("KnnPlacementHours", kn["clean_hours"])
+    n += macro("KnnPlacementTail", f"{kn['fa_test_tail_p']:.3f}")
+    s0 = lambda ev, m, a, k=0: ev["seeds"]["0"][m]["copies"][f"{a}_copy{k}"]
+    n += macro("WardLOFFA", ward["seeds"]["0"]["LOF"]["clean"]["false_alarms"])
+    n += macro("BedKitNETFA", bed["seeds"]["0"]["KitNET"]["clean"]["ward_alarms"])
+    wr = max((s0(ward, m, "A5-R")["episodes_detected"], SHORT.get(m, m)) for m in SCORERS)
+    n += macro("WardBestR", wr[0]) + macro("WardBestRWho", wr[1])
+    n += macro("BedKitNETP", s0(bed, "KitNET", "A5-P")["episodes_detected"])
+    n += macro("BedKitNETPChance", f"{s0(bed, 'KitNET', 'A5-P')['chance_episodes']:.1f}")
+    n += macro("BedLSTMFloodPrimary", s0(bed, "LSTM-AE", "A2")["episodes_detected"])
+    n += macro("FloodMinMimic", min(min(allc(ward, "A2")), min(allc(bed, "A2"))))
+    cb_ = s0(bed, "CUSUM (alert rate)", "A2")
+    n += macro("BedCusumOut", cb_["other_bed_hour_alarms"]) + macro("BedCusumFollow", cb_["following_bed_hours"])
+    sel = load("results/testbed/selected_features.json")["report"]["consecutive_emergency_count"]
+    n += macro("WardAlertShare", f"{100 * (1 - sel['nonmode_share']):.1f}")
+    n += macro("DevMinP", f"{bgd['min_attainable_p']:.3f}")
+    vflood = [s0(e, m, "A2")["episodes_detected"] for e in (vw, vb) for m in SCORERS
+              if not (e is vb and m in ("LOF", "LSTM-AE"))]
+    n += macro("VdbFloodLo", min(vflood)) + macro("VdbFloodHi", max(vflood))
+    fl_all = [e["seeds"][x][m]["copies"][f"A2_copy{k}"]["episodes_detected"] for e in (ward, bed, vw, vb)
+              for x in e["seeds"] for m in SCORERS for k in range(3) if not (e is vb and m in ("LOF", "LSTM-AE"))]
+    n += macro("FloodMinAll", min(fl_all))
+    vl = [vb["seeds"][s]["LSTM-AE"]["copies"][f"A2_copy{k}"]["episodes_detected"] for s in vb["seeds"] for k in range(3)]
+    n += macro("VdbLSTMFlood", s0(vb, "LSTM-AE", "A2")["episodes_detected"]) + macro("VdbLSTMFloodRange", f"{min(vl)}--{max(vl)}")
+    n += macro("VdbLOFFlood", s0(vb, "LOF", "A2")["episodes_detected"])
+    n += macro("VdbLSTMScored", f"{100 * vb['seeds']['0']['LSTM-AE']['scored_share_B']:.0f}")
+    n += macro("MimLSTMScored", f"{100 * bed['seeds']['0']['LSTM-AE']['scored_share_B']:.0f}")
+    n += macro("VdbBedNFeat", len(load("results/vitaldb/bed/selected_features.json")["selected"]))
+    tb_rates = [man[z]["emergencies"] / man[z]["span_hours"] for z in "ABC"] + [man_d["D"]["emergencies"] / man_d["D"]["span_hours"]]
+    n += macro("TestbedRateLo", f"{min(tb_rates):.0f}") + macro("TestbedRateHi", f"{max(tb_rates):.0f}")
+    meas = load("testbed/measurements_50patients.json")
+    n += macro("MeasPatients", meas["patients"]) + macro("MeasRecords", meas["fs_counts"]["1.0"])
+    for sg, key in (("HR", "MeasHR"), ("SpO2", "MeasSpO"), ("RESP", "MeasResp")):
+        n += macro(key, f"{meas['by_rate']['1.0'][sg]['median_s_between_changes']:g}")
+    smp = load("results/vitaldb/sampling_interval.json")
+    n += macro("VdbSampling", f"{smp['HR']['median_of_case_medians_s']:g}")
+    n += macro("VdbSamplingShare", f"{100 * min(smp[k]['share_of_gaps_within_0.1_s_of_2_s'] for k in ('HR', 'SpO2', 'RESP')):.1f}")
+    import numpy as _np
+    from math import floor, log10
+    sci = lambda x: f"{x / 10 ** floor(log10(x)):.1f}\\times10^{{{floor(log10(x))}}}"
+    dg = load("results/audit/scorer_diagnostics.json")
+    lv, lm = dg["LOF_per_bed"]["VitalDB"], dg["LOF_per_bed"]["MIMIC-III"]
+    n += macro("LofFitHours", f"{lv['fit_bed_hours']:,}") + macro("LofDupHours", f"{lv['fit_hours_in_groups_larger_than_k']:,}")
+    n += macro("LofDupGroups", lv["groups_larger_than_k"]) + macro("LofLargest", lv["largest_group_of_identical_fit_hours"])
+    n += macro("LofCalMax", sci(lv["calibration_score"]["max"])) + macro("LofThr", sci(lv["alarm_threshold_score"]))
+    n += macro("LofAbove", f"{100 * lv['share_of_calibration_scores_above_1e3']:.1f}")
+    n += macro("LofCalMedian", f"{lv['calibration_score']['50']:.1f}") + macro("LofThrMimic", f"{lm['alarm_threshold_score']:.1f}")
+    cu = dg["CUSUM"]
+    for key, nm in (("MIMIC-III ward", "CusumMimW"), ("MIMIC-III bed", "CusumMimB"), ("VitalDB ward", "CusumVdbW"),
+                    ("VitalDB bed", "CusumVdbB")):
+        n += macro(nm + "Thr", f"{cu[key]['alarm_threshold_statistic']:.1f}")
+        n += macro(nm + "Steady", f"{cu[key]['statistic_added_per_attacked_hour_median']['A5-S']:.1f}")
+        h = cu[key]["attacked_hours_needed_from_zero_at_median_rate"]["A5-S"]
+        n += macro(nm + "Hours", f"{h:,.0f}" if isinstance(h, (int, float)) else "--")
+    # Exploratory analyses and diagnostics
+    st = [(s0(ev, m, "A5-S")["episodes_detected"], SHORT.get(m, m), nm) for nm, ev in studies.items() for m in SCORERS]
+    best_s = max(st)
+    n += macro("SteadyMaxPrimary", best_s[0]) + macro("SteadyMaxPrimaryWho", best_s[1])
+    n += macro("SteadyMaxAll", max(max(allc(ev, "A5-S")) for ev in studies.values()))
+    ac = load("results/audit/above_chance.json")["studies"]
+    for key, nm in (("MIMIC ward (Zone C)", "Ward"), ("MIMIC bed (Zone D)", "Bed"), ("VitalDB ward (V-C)", "VdbW"),
+                    ("VitalDB bed (V-C)", "VdbB")):
+        cells = ac[key]["cells"]
+        n += macro(f"AboveR{nm}", sum(c["above_chance"] for c in cells if c["attack"] == "A5-R"))
+        n += macro(f"AboveS{nm}", sum(c["above_chance"] for c in cells if c["attack"] == "A5-S"))
+    bgr = next(c for c in ac["MIMIC ward (Zone C)"]["cells"] if c["scorer"] == "BridgeGuard (IF rank)" and c["attack"] == "A5-R")
+    n += macro("WardBGHolm", f"{bgr['holm_p']:.3f}")
+    rs = next(c for c in ac["VitalDB ward (V-C)"]["cells"] if c["scorer"] == "Rate threshold" and c["attack"] == "A5-S")
+    n += macro("VdbRateSteady", rs["detected"]) + macro("VdbRateSteadyChance", f"{rs['chance']:.1f}")
+    ks = next(c for c in ac["VitalDB bed (V-C)"]["cells"] if c["scorer"] == "KitNET" and c["attack"] == "A5-S")
+    n += macro("VdbKitSteady", ks["detected"]) + macro("VdbKitSteadyChance", f"{ks['chance']:.1f}")
+    lm = dg["LOF_per_bed"]["MIMIC-III"]
+    n += macro("LofFitHoursMim", f"{lm['fit_bed_hours']:,}") + macro("LofDupHoursMim", lm["fit_hours_in_groups_larger_than_k"])
+    n += macro("LofDupGroupsMim", lm["groups_larger_than_k"]) + macro("LofLargestMim", lm["largest_group_of_identical_fit_hours"])
+    n += macro("LofAboveMim", f"{100 * lm['share_of_calibration_scores_above_1e3']:.1f}")
+    from scipy.stats import binom
+    ct = ward["G2_amended"]["calibration_test"]
+    n += macro("PowerRate", "7.6") + macro("PowerWard", f"{100 * binom.sf(ct['reject_at_or_above'] - 1, ward['clean_hours'], 0.076):.0f}")
+    p1, p2 = load("results/study3_pilot/real_alarm_check_v1.json"), load("results/study3_pilot/real_alarm_check_v2.json")
+    by = p2["by_alarm"].values()
+    n += macro("PilotPatients", len(p2["per_patient"])) + macro("PilotGenuine", f"{100 * p2['mean'][0]:.0f}")
+    n += macro("PilotForgedRejected", f"{100 * (1 - p2['mean'][1]):.0f}")
+    n += macro("PilotVoneGenuine", f"{100 * p1['mean'][1]:.0f}") + macro("PilotVoneTest", len(p1["test"]))
+    n += macro("PilotAlarms", f"{sum(sum(x.values()) for x in by):,}") + macro("PilotNoSignal", sum(x["not_recorded"] for x in by))
+    fa_all = load("results/audit/forest_all_attacks.json")
+    m_b = fa_all["VitalDB bed (V-C)"]["cells_seed0_copy0"]["A5-M"]
+    n += macro("SupVdbBedM", m_b["detected"]) + macro("SupVdbBedMChance", f"{m_b['chance']:.1f}")
+    ft, lo = load("results/audit/forest_transfer.json")["tables"], load("results/audit/forest_leave_one_out.json")["tables"]
+    for key, nm in (("mimic ward", "MimW"), ("mimic bed", "MimB"), ("vitaldb ward", "VdbW"), ("vitaldb bed", "VdbB")):
+        c = lo[key]["trained"]["A5-S"]["tested"]["A5-S"]
+        n += macro(f"Loo{nm}S", c["detected"]) + macro(f"Loo{nm}SChance", f"{c['chance']:.1f}")
+        n += macro(f"Loo{nm}SHolm", f"{c['holm_p_offdiag']:.3f}")
+        n += macro(f"Loo{nm}Flood", lo[key]["trained"]["A2"]["tested"]["A2"]["detected"])
+        d = ft[key]["trained"]["A5-S"]["tested"]["A5-S"]
+        n += macro(f"Single{nm}S", d["detected"]) + macro(f"Single{nm}SChance", f"{d['chance']:.1f}")
+        rej = lambda t: sum(r["false_alarms"]["test"]["rejected"] for r in t["trained"].values())
+        n += macro(f"Rej{nm}Single", rej(ft[key])) + macro(f"Rej{nm}Loo", rej(lo[key]))
+    (OUT / "tables" / "transfer.tex").write_text(transfer_table(ft, lo))
     (OUT / "numbers.tex").write_text("% generated by make_tables.py from committed result files; do not edit\n" + n)
     print(n)
 
