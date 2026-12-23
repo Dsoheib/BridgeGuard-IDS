@@ -349,7 +349,8 @@ def main():
     for key, nm in (("MIMIC-III ward", "CusumMimW"), ("MIMIC-III bed", "CusumMimB"), ("VitalDB ward", "CusumVdbW"),
                     ("VitalDB bed", "CusumVdbB")):
         n += macro(nm + "Thr", f"{cu[key]['alarm_threshold_statistic']:.1f}")
-        n += macro(nm + "Steady", f"{cu[key]['statistic_added_per_attacked_hour_median']['A5-S']:.1f}")
+        st_ = cu[key]['statistic_added_per_attacked_hour_median']['A5-S']
+        n += macro(nm + "Steady", f"{st_:.2f}") + macro(nm + "Net", f"{st_ - 0.5:.2f}")   # 0.5 = CUSUM drift
         h = cu[key]["attacked_hours_needed_from_zero_at_median_rate"]["A5-S"]
         n += macro(nm + "Hours", f"{h:,.0f}" if isinstance(h, (int, float)) else "--")
     # Exploratory analyses and diagnostics
@@ -385,6 +386,15 @@ def main():
     fa_all = load("results/audit/forest_all_attacks.json")
     m_b = fa_all["VitalDB bed (V-C)"]["cells_seed0_copy0"]["A5-M"]
     n += macro("SupVdbBedM", m_b["detected"]) + macro("SupVdbBedMChance", f"{m_b['chance']:.1f}")
+    n += macro("SupVdbBedMP", f"{binom.sf(m_b['detected'] - 1, 30, m_b['chance'] / 30):.3f}")
+    rng = lambda xs: f"{min(xs)}" if min(xs) == max(xs) else f"{min(xs)}--{max(xs)}"
+    n += macro("SupVdbBedSRange", rng(fa_all["VitalDB bed (V-C)"]["cells_seed0_copy0"]["A5-S"]["all_runs"]))
+    n += macro("SupMimBedSRange", rng(fa_all["MIMIC bed (Zone D)"]["cells_seed0_copy0"]["A5-S"]["all_runs"]))
+    n += macro("PilotRepairs", len(p2["steps"]) - 1)
+    mp = load("results/audit/mimic_power.json")["studies"].values()
+    n += macro("MimPowLo", f"{100 * min(x['rate_for_80pct_power'] for x in mp):.0f}")
+    n += macro("MimPowHi", f"{100 * max(x['rate_for_80pct_power'] for x in mp):.0f}")
+    n += macro("CritRecall", f"{binom.ppf(0.05, 30, 0.9):.0f}")   # 5th percentile of the count at a true recall of 90%
     ft, lo = load("results/audit/forest_transfer.json")["tables"], load("results/audit/forest_leave_one_out.json")["tables"]
     for key, nm in (("mimic ward", "MimW"), ("mimic bed", "MimB"), ("vitaldb ward", "VdbW"), ("vitaldb bed", "VdbB")):
         c = lo[key]["trained"]["A5-S"]["tested"]["A5-S"]

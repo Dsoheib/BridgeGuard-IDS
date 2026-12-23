@@ -1,0 +1,27 @@
+{
+ "status": "added after the looks",
+ "level": 0.001,
+ "power": 0.8,
+ "studies": {
+  "MIMIC ward (Zone C)": {
+   "median_chance": 2.87,
+   "k_needed": 10,
+   "rate_for_80pct_power": 0.393
+  },
+  "MIMIC bed (Zone D)": {
+   "median_chance": 0.76,
+   "k_needed": 5,
+   "rate_for_80pct_power": 0.214
+  },
+  "VitalDB ward (V-C)": {
+   "median_chance": 3.92,
+   "k_needed": 11,
+   "rate_for_80pct_power": 0.427
+  },
+  "VitalDB bed (V-C)": {
+   "median_chance": 0.74,
+   "k_needed": 5,
+   "rate_for_80pct_power": 0.214
+  }
+ }
+}
