@@ -1,0 +1,241 @@
+{
+ "window": 12,
+ "tolerance": 0,
+ "steps": {
+  "v1 rule: systolic only": [
+   0.38423044513904664,
+   0.003539838053357543
+  ],
+  "+ any of mean, systolic, diastolic": [
+   0.5364228250178025,
+   0.013937902714143666
+  ],
+  "+ single-number pressure lines": [
+   0.6559308637189141,
+   0.013875402714143666
+  ],
+  "+ whole excursion, not only recent readings": [
+   0.6975662936751091,
+   0.01879421364370557
+  ],
+  "+ two readings of timing slack": [
+   0.7607746369108779,
+   0.021056245814259793
+  ]
+ },
+ "mean": [
+  0.7607746369108779,
+  0.021056245814259793
+ ],
+ "ci": [
+  [
+   0.5940579580210399,
+   0.013663513994194588
+  ],
+  [
+   0.9074054723310052,
+   0.028892533077028434
+  ]
+ ],
+ "verdict": "UNCLEAR",
+ "per_patient": {
+  "055": [
+   0.9333333333333333,
+   0.056666666666666664,
+   15.0
+  ],
+  "208": [
+   0.5952380952380952,
+   0.006349206349206349,
+   126.0
+  ],
+  "212": [
+   1.0,
+   0.01744186046511628,
+   43.0
+  ],
+  "216": [
+   0.9705882352941176,
+   0.026470588235294117,
+   102.0
+  ],
+  "220": [
+   1.0,
+   0.028,
+   25.0
+  ],
+  "222": [
+   0.0,
+   0.0,
+   28.0
+  ],
+  "230": [
+   0.851063829787234,
+   0.035106382978723406,
+   47.0
+  ],
+  "237": [
+   0.9259259259259259,
+   0.007407407407407408,
+   27.0
+  ],
+  "259": [
+   1.0,
+   0.0125,
+   4.0
+  ],
+  "262": [
+   0.9318181818181818,
+   0.037784090909090906,
+   176.0
+  ],
+  "284": [
+   0.0,
+   0.0,
+   71.0
+  ],
+  "410": [
+   0.25,
+   0.0,
+   36.0
+  ],
+  "413": [
+   0.9072164948453608,
+   0.02422680412371134,
+   97.0
+  ],
+  "415": [
+   1.0,
+   0.008333333333333333,
+   18.0
+  ],
+  "417": [
+   1.0,
+   0.04912280701754386,
+   57.0
+  ],
+  "418": [
+   1.0,
+   0.01818181818181818,
+   11.0
+  ],
+  "438": [
+   0.0,
+   0.0,
+   13.0
+  ],
+  "449": [
+   0.875,
+   0.05125,
+   40.0
+  ],
+  "480": [
+   1.0,
+   0.025,
+   16.0
+  ],
+  "484": [
+   0.9753086419753086,
+   0.01728395061728395,
+   81.0
+  ]
+ },
+ "by_alarm": {
+  "ABP <": {
+   "not_recorded": 79,
+   "never_beyond": 0,
+   "value_differs": 18,
+   "supported": 348
+  },
+  "PAP <": {
+   "not_recorded": 6,
+   "never_beyond": 0,
+   "value_differs": 0,
+   "supported": 20
+  },
+  "PAP >": {
+   "not_recorded": 3,
+   "never_beyond": 0,
+   "value_differs": 7,
+   "supported": 127
+  },
+  "NBP <": {
+   "not_recorded": 1,
+   "never_beyond": 0,
+   "value_differs": 1,
+   "supported": 8
+  },
+  "SpO2 <": {
+   "not_recorded": 0,
+   "never_beyond": 0,
+   "value_differs": 8,
+   "supported": 110
+  },
+  "ART >": {
+   "not_recorded": 2,
+   "never_beyond": 0,
+   "value_differs": 0,
+   "supported": 3
+  },
+  "ABP >": {
+   "not_recorded": 49,
+   "never_beyond": 0,
+   "value_differs": 1,
+   "supported": 79
+  },
+  "HR >": {
+   "not_recorded": 7,
+   "never_beyond": 1,
+   "value_differs": 9,
+   "supported": 44
+  },
+  "ICP >": {
+   "not_recorded": 1,
+   "never_beyond": 0,
+   "value_differs": 0,
+   "supported": 0
+  },
+  "ART <": {
+   "not_recorded": 31,
+   "never_beyond": 0,
+   "value_differs": 2,
+   "supported": 33
+  },
+  "ST3 >": {
+   "not_recorded": 0,
+   "never_beyond": 0,
+   "value_differs": 0,
+   "supported": 7
+  },
+  "HR <": {
+   "not_recorded": 3,
+   "never_beyond": 0,
+   "value_differs": 1,
+   "supported": 17
+  },
+  "ST1 <": {
+   "not_recorded": 0,
+   "never_beyond": 0,
+   "value_differs": 0,
+   "supported": 1
+  },
+  "ST2 >": {
+   "not_recorded": 0,
+   "never_beyond": 0,
+   "value_differs": 0,
+   "supported": 3
+  },
+  "ST3 <": {
+   "not_recorded": 0,
+   "never_beyond": 0,
+   "value_differs": 0,
+   "supported": 2
+  },
+  "LAP >": {
+   "not_recorded": 1,
+   "never_beyond": 0,
+   "value_differs": 0,
+   "supported": 0
+  }
+ }
+}

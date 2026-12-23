@@ -1,0 +1,22 @@
+{
+ "beds": 4,
+ "test_alerts": 15926,
+ "alpha": 0.01,
+ "views": {
+  "metadata": {
+   "bits_per_alert": 0.0
+  },
+  "one bit per signal": {
+   "bits_per_alert": 6.72821,
+   "genuine_called_unsupported": 0.01005,
+   "forged_alerts_that_pass": 0.02386,
+   "floor_on_passing": 0.0085
+  },
+  "full values": {
+   "bits_per_alert": 6.62095,
+   "genuine_called_unsupported": 0.01005,
+   "forged_alerts_that_pass": 0.01735,
+   "floor_on_passing": 0.00917
+  }
+ }
+}
