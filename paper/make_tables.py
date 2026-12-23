@@ -6,6 +6,8 @@ Run from the repository root:  python paper/make_tables.py
 import json
 from pathlib import Path
 
+from scipy.stats import binom
+
 OUT = Path("paper")
 ATTACKS = ["A5-S", "A5-R", "A5-P", "A5-M", "A5-U", "A2"]
 # Display names; the result files and frozen protocol documents keep the A2/A5-* identifiers.
@@ -23,6 +25,11 @@ def load(p):
 
 def macro(name, value):
     return f"\\newcommand{{\\{name}}}{{{value}}}\n"
+
+
+def tail3(t):
+    """Exact one-sided binomial tail P(X >= k | n, 0.05) from the counts (the stored tail_p is rounded)."""
+    return f"{binom.sf(t['false_alarms'] - 1, t['hours'], 0.05):.3f}"
 
 
 def pct(x, nd=1):
@@ -210,13 +217,13 @@ def main():
     n += macro("WardFA", bgw["clean"]["false_alarms"]) + macro("WardHours", ward["clean_hours"])
     n += macro("WardFPR", pct(bgw["clean"]["false_alarms"] / bgw["clean"]["hours"])) + macro("WardFPRlo", pct(bgw["clean"]["fpr_ci"][0]))
     n += macro("WardFPRhi", pct(bgw["clean"]["fpr_ci"][1]))
-    n += macro("WardTail", f"{ward['G2_amended']['calibration_test']['tail_p']:.3f}")
+    n += macro("WardTail", tail3(ward['G2_amended']['calibration_test']))
     n += macro("WardReject", ward["G2_amended"]["calibration_test"]["reject_at_or_above"])
     n += macro("WardSRecall", ward["G2"]["A5-S_recall"]) + macro("WardRRecall", ward["G2"]["A5-R_recall"])
     bgb = bed["seeds"]["0"]["BridgeGuard (IF rank)"]
     cl = bgb["clean"]
     n += macro("BedWardFA", cl["ward_alarms"]) + macro("BedWardHours", cl["ward_hours"])
-    n += macro("BedWardFPR", pct(cl["ward_fpr"])) + macro("BedTail", f"{cl['ward_calibration_test']['tail_p']:.3f}")
+    n += macro("BedWardFPR", pct(cl["ward_fpr"])) + macro("BedTail", tail3(cl['ward_calibration_test']))
     n += macro("BedWardFPRlo", pct(cl["ward_calibration_test"]["fpr_ci"][0]))
     n += macro("BedWardFPRhi", pct(cl["ward_calibration_test"]["fpr_ci"][1]))
     n += macro("BedReject", cl["ward_calibration_test"]["reject_at_or_above"])
@@ -250,12 +257,12 @@ def main():
     ct = vw["G2_amended"]["calibration_test"]
     n += macro("VdbWardFA", bv["clean"]["false_alarms"]) + macro("VdbWardHours", vw["clean_hours"])
     n += macro("VdbWardFPR", pct(bv["clean"]["false_alarms"] / bv["clean"]["hours"])) + macro("VdbWardFPRlo", pct(bv["clean"]["fpr_ci"][0]))
-    n += macro("VdbWardFPRhi", pct(bv["clean"]["fpr_ci"][1])) + macro("VdbWardTail", f"{ct['tail_p']:.3f}")
+    n += macro("VdbWardFPRhi", pct(bv["clean"]["fpr_ci"][1])) + macro("VdbWardTail", tail3(ct))
     n += macro("VdbWardReject", ct["reject_at_or_above"])
     n += macro("VdbWardS", vw["G2"]["A5-S_recall"]) + macro("VdbWardR", vw["G2"]["A5-R_recall"])
     cb = vb["seeds"]["0"]["BridgeGuard (IF rank)"]["clean"]
     n += macro("VdbBedWardFA", cb["ward_alarms"]) + macro("VdbBedWardHours", cb["ward_hours"])
-    n += macro("VdbBedTail", f"{cb['ward_calibration_test']['tail_p']:.3f}")
+    n += macro("VdbBedTail", tail3(cb['ward_calibration_test']))
     n += macro("VdbBedReject", cb["ward_calibration_test"]["reject_at_or_above"])
     n += macro("VdbBedHours", cb["bed_hours"])
     n += macro("VdbBedS", vb["gate"]["A5-S_recall"]) + macro("VdbBedR", vb["gate"]["A5-R_recall"])
@@ -308,7 +315,7 @@ def main():
     kn = crit["vitaldb_ward_knn_copy1"]
     n += macro("KnnPlacementR", kn["replay"]) + macro("KnnPlacementS", kn["steady"])
     n += macro("KnnPlacementFA", kn["clean_false_alarms"]) + macro("KnnPlacementHours", kn["clean_hours"])
-    n += macro("KnnPlacementTail", f"{kn['fa_test_tail_p']:.3f}")
+    n += macro("KnnPlacementTail", tail3({"false_alarms": kn["clean_false_alarms"], "hours": kn["clean_hours"]}))
     s0 = lambda ev, m, a, k=0: ev["seeds"]["0"][m]["copies"][f"{a}_copy{k}"]
     n += macro("WardLOFFA", ward["seeds"]["0"]["LOF"]["clean"]["false_alarms"])
     n += macro("BedKitNETFA", bed["seeds"]["0"]["KitNET"]["clean"]["ward_alarms"])
