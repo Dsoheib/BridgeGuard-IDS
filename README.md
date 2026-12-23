@@ -24,9 +24,11 @@ autoencoder) catch at least 26 of 30 floods in every run. No scorer meets the cr
 runs (`audit/criterion_check.py`); over all runs, Steady reaches at most 17 of 30 and Replay 25. On VitalDB, a
 prediction fixed in advance (Steady and Replay visible per bed on the quieter background) is refuted. A supervised
 random forest trained with attack labels on the same features detects Steady on 29/30 (ward) and 30/30 (bed) VitalDB
-episodes and 18/30 per bed on MIMIC-III (exploratory), without meeting the criterion; trained on the other five
+episodes in the primary runs (29–30 per bed over all runs) and 12–18/30 per bed on MIMIC-III (exploratory), without
+meeting the criterion; trained on the other five
 attacks only, it detects 0/30 per bed on VitalDB and 4/30 on MIMIC-III (exploratory, calibration zones). Against
-Mimic, alerts copied from another real bed, every detector is near chance.
+Mimic, alerts copied from another real bed, no label-free scorer is above chance (Holm-corrected, primary runs); with 30
+episodes this test has 80% power only for detection rates of about 21–43% (`audit/mimic_power.py`).
 
 The protocol documents call their results "pre-registered" in the sense that each was fixed and committed in the
 authors' own repository before the data it governs were read. They were not registered with a public registry in
