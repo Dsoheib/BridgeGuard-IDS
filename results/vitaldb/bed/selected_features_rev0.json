@@ -1,0 +1,104 @@
+{
+ "selected": [
+  "alert_rate_acceleration",
+  "temporal_clustering_score",
+  "inter_interval_variance",
+  "n_messages",
+  "regularity_coefficient",
+  "alert_frequency_per_hour",
+  "burst_score",
+  "topic_diversity",
+  "payload_entropy",
+  "consecutive_emergency_count",
+  "freq_rolling_std_5w",
+  "inter_alert_interval_mean",
+  "normal_emergency_ratio"
+ ],
+ "report": {
+  "alert_frequency_per_hour": {
+   "nonmode_share": 0.5978,
+   "max_block_ks": 0.0319,
+   "degenerate": false,
+   "unstable": false
+  },
+  "normal_emergency_ratio": {
+   "nonmode_share": 0.7913,
+   "max_block_ks": 0.0386,
+   "degenerate": false,
+   "unstable": false
+  },
+  "inter_alert_interval_mean": {
+   "nonmode_share": 0.383,
+   "max_block_ks": 0.0353,
+   "degenerate": false,
+   "unstable": false
+  },
+  "inter_interval_variance": {
+   "nonmode_share": 0.2371,
+   "max_block_ks": 0.0271,
+   "degenerate": false,
+   "unstable": false
+  },
+  "burst_score": {
+   "nonmode_share": 0.5978,
+   "max_block_ks": 0.0319,
+   "degenerate": false,
+   "unstable": false
+  },
+  "topic_diversity": {
+   "nonmode_share": 0.5978,
+   "max_block_ks": 0.0319,
+   "degenerate": false,
+   "unstable": false
+  },
+  "payload_entropy": {
+   "nonmode_share": 0.5978,
+   "max_block_ks": 0.0319,
+   "degenerate": false,
+   "unstable": false
+  },
+  "consecutive_emergency_count": {
+   "nonmode_share": 0.4022,
+   "max_block_ks": 0.0319,
+   "degenerate": false,
+   "unstable": false
+  },
+  "alert_rate_acceleration": {
+   "nonmode_share": 0.1363,
+   "max_block_ks": 0.0135,
+   "degenerate": false,
+   "unstable": false
+  },
+  "regularity_coefficient": {
+   "nonmode_share": 0.383,
+   "max_block_ks": 0.0307,
+   "degenerate": false,
+   "unstable": false
+  },
+  "temporal_clustering_score": {
+   "nonmode_share": 0.1641,
+   "max_block_ks": 0.0188,
+   "degenerate": false,
+   "unstable": false
+  },
+  "n_messages": {
+   "nonmode_share": 0.8316,
+   "max_block_ks": 0.0273,
+   "degenerate": false,
+   "unstable": false
+  },
+  "n_emergency": {
+   "nonmode_share": 0.5978,
+   "max_block_ks": 0.0319,
+   "degenerate": false,
+   "unstable": false,
+   "redundant_with": "alert_frequency_per_hour"
+  },
+  "freq_rolling_std_5w": {
+   "nonmode_share": 0.6719,
+   "max_block_ks": 0.0337,
+   "degenerate": false,
+   "unstable": false
+  }
+ }
+}

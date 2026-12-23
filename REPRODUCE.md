@@ -44,14 +44,47 @@ python testbed/perbed.py --stage evaluate                          # -> results/
 ```
 Rules: `protocol/PERBED_PROTOCOL.md`.
 
-## 4. Development run (low-background simulated stream)
+## 4. Independent source (VitalDB)
+```
+python vitaldb/zones.py                                            # metadata only -> lockbox/vitaldb_zones.json
+python vitaldb/fetch.py --zone VA                                  # then --zone VB
+python vitaldb/generate.py --zone VA                               # then --zone VB --allow-zone
+python vitaldb/run.py --stage windows --zone VA                    # then --zone VB --allow-zone
+python vitaldb/run.py --stage select
+python vitaldb/run.py --stage train
+python vitaldb/run.py --stage design                               # rates, Poisson rate, predictions
+python vitaldb/run.py --stage sup-train --source vitaldb           # supervised reference on V-A
+# design frozen; only then:
+python vitaldb/fetch.py --zone VC --allow-zone
+python vitaldb/generate.py --zone VC --allow-zone
+python vitaldb/run.py --stage windows --zone VC --allow-zone
+python vitaldb/run.py --stage inject
+python vitaldb/run.py --stage copies
+python vitaldb/run.py --stage evaluate                             # -> results/vitaldb/{ward,bed}/eval_VC.json
+python vitaldb/run.py --stage sup-evaluate --source vitaldb
+```
+Supervised reference on MIMIC-III (exploratory, after both closed looks):
+```
+python vitaldb/run.py --stage sup-train --source mimic
+python vitaldb/run.py --stage sup-evaluate --source mimic          # -> results/supervised_mimic/
+```
+Rules: `protocol/VITALDB_PROTOCOL.md`.
+
+## 5. MQTT path check (needs a local `mosquitto`)
+```
+python mqtt_check/replay.py                                        # one MIMIC-III Zone A hour, real time
+python mqtt_check/replay.py --events vitaldb_data/zones/zone_VA_events.csv.gz \
+       --hours vitaldb_data/windows/zone_VA_hours.csv --name vitaldb_VA
+```
+
+## 6. Development run (low-background simulated stream)
 ```
 for s in split inject windows background select train evaluate; do python run_dev.py --stage $s; done
 ```
 Rules: `protocol/PROTOCOL.md`. This run and the Replay and Flood timing of the testbed attacks read the simulated
 stream in `baseline_data/interleaved/` (about 685 MB), which is not included in the repository.
 
-## 5. Tables and figures of the paper
+## 7. Tables and figures of the paper
 ```
 python paper/make_tables.py     # paper/tables/*.tex and paper/numbers.tex
 python paper/make_figures.py    # paper/figures/*.pdf (the rate figure also reads the generated Zone A events)

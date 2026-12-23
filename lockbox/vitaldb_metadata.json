@@ -1,0 +1,12 @@
+{
+ "cases": {
+  "url": "https://api.vitaldb.net/cases",
+  "sha256": "04888ad649112488f17539214d54f9b6bd1f28cd74f5e43704b22993320de484",
+  "bytes": 537014
+ },
+ "trks": {
+  "url": "https://api.vitaldb.net/trks",
+  "sha256": "6bfda7ac524f2f219673b893e7d62e526c45e8f2daa02c47fc4442e613efd0bd",
+  "bytes": 13857879
+ }
+}

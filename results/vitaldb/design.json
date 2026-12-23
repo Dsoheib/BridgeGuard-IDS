@@ -1,0 +1,163 @@
+{
+ "vitaldb_VA": {
+  "complete_hours": 2154,
+  "ward_alerts_per_hour": {
+   "mean": 6.75,
+   "sd": 4.9,
+   "p5": 1.0,
+   "p10": 2.0,
+   "p50": 6.0,
+   "p90": 13.0,
+   "p95": 15.349999999999909
+  },
+  "per_bed_alerts_per_hour": {
+   "mean": 1.69,
+   "sd": 2.4,
+   "p5": 0.0,
+   "p10": 0.0,
+   "p50": 1.0,
+   "p90": 4.0,
+   "p95": 6.0
+  },
+  "per_bed_mean": 1.687,
+  "per_bed_mean_by_bed": [
+   1.77,
+   1.69,
+   1.74,
+   1.55
+  ],
+  "clean_ward_quantile": 15.349999999999909,
+  "clean_bed_quantile": 6.0,
+  "quantile": 0.95,
+  "attacks": {
+   "A5-S": {
+    "mode": "add",
+    "injected_per_attacked_hour_median": 7.0,
+    "ward_hour_median": 12.0,
+    "bed_hour_median": 8.0,
+    "ward_prediction": "invisible",
+    "bed_prediction": "visible"
+   },
+   "A5-R": {
+    "mode": "add",
+    "injected_per_attacked_hour_median": 5.0,
+    "ward_hour_median": 12.0,
+    "bed_hour_median": 7.0,
+    "ward_prediction": "invisible",
+    "bed_prediction": "visible"
+   },
+   "A5-P": {
+    "mode": "add",
+    "injected_per_attacked_hour_median": 1.0,
+    "ward_hour_median": 7.0,
+    "bed_hour_median": 2.0,
+    "ward_prediction": "invisible",
+    "bed_prediction": "invisible"
+   },
+   "A5-M": {
+    "mode": "replace",
+    "injected_per_attacked_hour_median": 1.0,
+    "ward_hour_median": 7.0,
+    "bed_hour_median": 2.0,
+    "ward_prediction": "invisible",
+    "bed_prediction": "invisible"
+   },
+   "A5-U": {
+    "mode": "replace",
+    "injected_per_attacked_hour_median": 1.0,
+    "ward_hour_median": 6.0,
+    "bed_hour_median": 2.0,
+    "ward_prediction": "invisible",
+    "bed_prediction": "invisible"
+   },
+   "A2": {
+    "mode": "add",
+    "injected_per_attacked_hour_median": 13258.5,
+    "ward_hour_median": 13262.5,
+    "bed_hour_median": 13258.5
+   }
+  },
+  "poisson_rate_per_hour": 1.687,
+  "sparse_below_mean": false
+ },
+ "mimic_A": {
+  "complete_hours": 2190,
+  "ward_alerts_per_hour": {
+   "mean": 27.1,
+   "sd": 12.84,
+   "p5": 8.0,
+   "p10": 11.0,
+   "p50": 26.0,
+   "p90": 44.100000000000136,
+   "p95": 50.0
+  },
+  "per_bed_alerts_per_hour": {
+   "mean": 6.77,
+   "sd": 6.31,
+   "p5": 0.0,
+   "p10": 0.0,
+   "p50": 5.0,
+   "p90": 16.0,
+   "p95": 19.0
+  },
+  "per_bed_mean": 6.774,
+  "per_bed_mean_by_bed": [
+   6.15,
+   6.8,
+   6.22,
+   7.93
+  ],
+  "clean_ward_quantile": 50.0,
+  "clean_bed_quantile": 19.0,
+  "quantile": 0.95,
+  "attacks": {
+   "A5-S": {
+    "mode": "add",
+    "injected_per_attacked_hour_median": 7.0,
+    "ward_hour_median": 32.0,
+    "bed_hour_median": 11.0,
+    "ward_prediction": "invisible",
+    "bed_prediction": "invisible"
+   },
+   "A5-R": {
+    "mode": "add",
+    "injected_per_attacked_hour_median": 5.0,
+    "ward_hour_median": 32.0,
+    "bed_hour_median": 12.0,
+    "ward_prediction": "invisible",
+    "bed_prediction": "invisible"
+   },
+   "A5-P": {
+    "mode": "add",
+    "injected_per_attacked_hour_median": 4.0,
+    "ward_hour_median": 30.0,
+    "bed_hour_median": 10.0,
+    "ward_prediction": "invisible",
+    "bed_prediction": "invisible"
+   },
+   "A5-M": {
+    "mode": "replace",
+    "injected_per_attacked_hour_median": 6.0,
+    "ward_hour_median": 29.0,
+    "bed_hour_median": 9.0,
+    "ward_prediction": "invisible",
+    "bed_prediction": "invisible"
+   },
+   "A5-U": {
+    "mode": "replace",
+    "injected_per_attacked_hour_median": 1.0,
+    "ward_hour_median": 23.0,
+    "bed_hour_median": 3.0,
+    "ward_prediction": "invisible",
+    "bed_prediction": "invisible"
+   },
+   "A2": {
+    "mode": "add",
+    "injected_per_attacked_hour_median": 13384.0,
+    "ward_hour_median": 13408.5,
+    "bed_hour_median": 13389.5
+   }
+  },
+  "note": "post hoc: MIMIC Zones C and D were scored before this rule was written"
+ }
+}

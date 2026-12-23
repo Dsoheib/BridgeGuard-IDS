@@ -1,0 +1,101 @@
+{
+ "source": "mimic_A",
+ "hour_start": "2026-01-05 23:00:00",
+ "zone_median_alerts_per_hour": 26.0,
+ "speed": 1.0,
+ "brokers": "Mosquitto ward broker -> bridge (topic ward/# out 1) -> Mosquitto clinical broker",
+ "messages_sent": 13427,
+ "emergencies_sent": 26,
+ "messages_received": 13427,
+ "messages_lost": 0,
+ "reordered": 0,
+ "latency_ms": {
+  "50": 7.15,
+  "95": 10.64,
+  "99": 11.16,
+  "100": 316.78
+ },
+ "features": {
+  "alert_frequency_per_hour": {
+   "recorded": 26.0,
+   "via_mqtt": 26.0,
+   "rel_diff": 0.0
+  },
+  "normal_emergency_ratio": {
+   "recorded": 515.4230769230769,
+   "via_mqtt": 515.4230769230769,
+   "rel_diff": 0.0
+  },
+  "inter_alert_interval_mean": {
+   "recorded": 2.308666666597128,
+   "via_mqtt": 2.3086707906425,
+   "rel_diff": 1.7863320989469294e-06
+  },
+  "inter_interval_variance": {
+   "recorded": 7.31363703810207,
+   "via_mqtt": 7.313761526193288,
+   "rel_diff": 1.7021365781365546e-05
+  },
+  "burst_score": {
+   "recorded": 4.0,
+   "via_mqtt": 4.0,
+   "rel_diff": 0.0
+  },
+  "topic_diversity": {
+   "recorded": 6.0,
+   "via_mqtt": 6.0,
+   "rel_diff": 0.0
+  },
+  "time_sin": {
+   "recorded": -0.250380004054441,
+   "via_mqtt": -0.250380004054441,
+   "rel_diff": 0.0
+  },
+  "time_cos": {
+   "recorded": 0.9681476403781079,
+   "via_mqtt": 0.9681476403781079,
+   "rel_diff": 0.0
+  },
+  "payload_entropy": {
+   "recorded": 4.418721175912715,
+   "via_mqtt": 4.418721175912715,
+   "rel_diff": 0.0
+  },
+  "consecutive_emergency_count": {
+   "recorded": 1.0,
+   "via_mqtt": 1.0,
+   "rel_diff": 0.0
+  },
+  "alert_rate_acceleration": {
+   "recorded": 2.0,
+   "via_mqtt": 2.0,
+   "rel_diff": 0.0
+  },
+  "regularity_coefficient": {
+   "recorded": 0.8536788676161458,
+   "via_mqtt": 0.853673127259747,
+   "rel_diff": 6.724257348439854e-06
+  },
+  "temporal_clustering_score": {
+   "recorded": 1.6153846153846154,
+   "via_mqtt": 1.6153846153846154,
+   "rel_diff": 0.0
+  },
+  "n_messages": {
+   "recorded": 13427.0,
+   "via_mqtt": 13427.0,
+   "rel_diff": 0.0
+  },
+  "n_emergency": {
+   "recorded": 26.0,
+   "via_mqtt": 26.0,
+   "rel_diff": 0.0
+  },
+  "freq_rolling_std_5w": {
+   "recorded": NaN,
+   "via_mqtt": NaN,
+   "rel_diff": NaN
+  }
+ },
+ "max_rel_diff": 1.7021365781365546e-05
+}

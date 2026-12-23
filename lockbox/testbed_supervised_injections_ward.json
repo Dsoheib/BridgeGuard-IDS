@@ -1,0 +1,97 @@
+{
+ "config": {
+  "seed": 2030,
+  "episodes_per_copy": 30,
+  "copies": 3,
+  "episode_hours": 2,
+  "bed": "one per episode, drawn with the injection seed",
+  "a5p_rate_per_hour": 6.77,
+  "a5u_rate_per_hour": 2.0,
+  "mode": {
+   "A2": "add",
+   "A5-S": "add",
+   "A5-R": "add",
+   "A5-P": "add",
+   "A5-M": "replace",
+   "A5-U": "replace"
+  },
+  "forged_alert": "copy signal, direction and value of a uniformly drawn Zone A emergency"
+ },
+ "level": "ward",
+ "source_events": "testbed_data/zones/zone_A_events.csv.gz",
+ "files": {
+  "A5-S_copy0.csv.gz": {
+   "sha256": "f168e629b2344cf8d72e10d09d38be9adee4c21f150335f34c646000f06e7494",
+   "rows": 600
+  },
+  "A5-S_copy1.csv.gz": {
+   "sha256": "23c35238f4f5b9ab42e261de177d866490b95eadc30eaa2eea872fe95a05846c",
+   "rows": 600
+  },
+  "A5-S_copy2.csv.gz": {
+   "sha256": "4d2a8ea97c3328b89b16a209c573baeb19e4e18bbe60bdbab54c4622dbd6b0c5",
+   "rows": 600
+  },
+  "A5-R_copy0.csv.gz": {
+   "sha256": "6a7c060f5a958e2914e91a60855fc8b636c3145051ba2f9621fd9057cac08675",
+   "rows": 584
+  },
+  "A5-R_copy1.csv.gz": {
+   "sha256": "ea090a488ccb85e830cf6fc62cee91c067162cdede3cdf1d9daf01dd96ac05c7",
+   "rows": 594
+  },
+  "A5-R_copy2.csv.gz": {
+   "sha256": "78a343c4317ff875a9adfa5d516cc4fdc7a93e968a8cb2b94b19d17d8035be8e",
+   "rows": 572
+  },
+  "A5-P_copy0.csv.gz": {
+   "sha256": "f8b86798ddcf9109eec5c260a8da5f390a599e1b3bfc8d9644c7ab2fb8c31fc2",
+   "rows": 390
+  },
+  "A5-P_copy1.csv.gz": {
+   "sha256": "b486f6869973491278ef1831db141f60721c5224cc93e58929e96643cb01dcba",
+   "rows": 424
+  },
+  "A5-P_copy2.csv.gz": {
+   "sha256": "876283bbf0d34d4e36ddcc32dec55d8fc652dd02be730586c211c99458166461",
+   "rows": 407
+  },
+  "A5-M_copy0.csv.gz": {
+   "sha256": "2bafffb921dc31a1825f15712ac8de2871e8272190ca2147c9d9fe63c0ef5d44",
+   "rows": 606
+  },
+  "A5-M_copy1.csv.gz": {
+   "sha256": "bbcf08dd9be665a929f22a98ea4a0ce8bfc0dfeb12ec2104f78f97b745f86cf9",
+   "rows": 663
+  },
+  "A5-M_copy2.csv.gz": {
+   "sha256": "da19e31c03fdf8fa0af34d99ea52d28e586896416ddec0834f2b82af3e6eca2e",
+   "rows": 739
+  },
+  "A5-U_copy0.csv.gz": {
+   "sha256": "071628456e2d8010fe9453dc310781ee33c83e2ccec15cf91be13190c894982c",
+   "rows": 119
+  },
+  "A5-U_copy1.csv.gz": {
+   "sha256": "b6bb29fdbcc1463ab21eee66973c3c2bf7d13667f5ae5063f6d8f7fa7a22b1ee",
+   "rows": 133
+  },
+  "A5-U_copy2.csv.gz": {
+   "sha256": "f99190d0e42d7c993f49703f88390134769b20d315c130e5add5a841008f5016",
+   "rows": 116
+  },
+  "A2_copy0.csv.gz": {
+   "sha256": "e42a32a58db21553b738038b1a0c5d926ef4c59aba7d9e82aeca25653a486a0c",
+   "rows": 1198726
+  },
+  "A2_copy1.csv.gz": {
+   "sha256": "0f292f4689eefa9d509cf67bda9d702ea6e0186ec632d30818b0d02fb9669f54",
+   "rows": 1260939
+  },
+  "A2_copy2.csv.gz": {
+   "sha256": "443b7529a66693c8afec87251342dfe447277823f2841403ca48e013e399da86",
+   "rows": 1068697
+  }
+ },
+ "episodes_sha256": "d6d1ef3c26b4773a33adbca9e999338535a7df64da9a9dcca6116aa0aaa691eb"
+}

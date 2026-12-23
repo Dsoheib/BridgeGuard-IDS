@@ -1,0 +1,16 @@
+\begin{tabular}{l l r r l l l}
+\toprule
+Attack & Level & Attacked & Clean p95 & Prediction & Best label-free & Outcome \\
+\midrule
+Steady & ward & 12 & 15.3 & invisible & 12 (Rate rule) & confirmed \\
+Steady & bed & 8 & 6.0 & visible & 6 (KitNET) & refuted \\
+Replay & ward & 12 & 15.3 & invisible & 20 (Rate rule) & confirmed \\
+Replay & bed & 7 & 6.0 & visible & 19 (kNN) & refuted \\
+Poisson & ward & 7 & 15.3 & invisible & 7 (OCSVM) & confirmed \\
+Poisson & bed & 2 & 6.0 & invisible & 1 (CUSUM) & confirmed \\
+Mimic & ward & 7 & 15.3 & invisible & 6 (Rate rule) & confirmed \\
+Mimic & bed & 2 & 6.0 & invisible & 2 (Rate rule) & confirmed \\
+Sparse & ward & 6 & 15.3 & invisible & 4 (IF (raw)) & confirmed \\
+Sparse & bed & 2 & 6.0 & invisible & 2 (kNN) & confirmed \\
+\bottomrule
+\end{tabular}

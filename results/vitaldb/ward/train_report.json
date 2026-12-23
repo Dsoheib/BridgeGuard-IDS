@@ -1,0 +1,42 @@
+{
+ "features": [
+  "consecutive_emergency_count",
+  "alert_rate_acceleration",
+  "freq_rolling_std_5w",
+  "n_messages",
+  "inter_interval_variance",
+  "inter_alert_interval_mean",
+  "regularity_coefficient",
+  "alert_frequency_per_hour",
+  "temporal_clustering_score",
+  "burst_score",
+  "topic_diversity",
+  "normal_emergency_ratio",
+  "payload_entropy"
+ ],
+ "zone_A_complete_hours": 2154,
+ "zone_B_complete_hours": 489,
+ "seeds": {
+  "0": {
+   "train_hours": 1830,
+   "holdout_hours": 324,
+   "calibration_hours": 489,
+   "min_attainable_p": 0.0020408163265306124,
+   "score": "rank_IF"
+  },
+  "1": {
+   "train_hours": 1830,
+   "holdout_hours": 324,
+   "calibration_hours": 489,
+   "min_attainable_p": 0.0020408163265306124,
+   "score": "rank_IF"
+  },
+  "2": {
+   "train_hours": 1830,
+   "holdout_hours": 324,
+   "calibration_hours": 489,
+   "min_attainable_p": 0.0020408163265306124,
+   "score": "rank_IF"
+  }
+ }
+}

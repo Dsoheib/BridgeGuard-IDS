@@ -7,16 +7,20 @@ The question is whether label-free behavioral detectors at an MQTT bridge can se
 emergency alerts, or replacing real ones, at a rate that looks ordinary. Ten scorers are evaluated under one protocol:
 BridgeGuard (fixed-grid windows, label-free feature selection, an isolation-forest rank and a conformal p-value) and
 nine baselines (raw isolation forest, OCSVM, LOF, kNN, ECOD, a calibrated rate threshold, CUSUM, KitNET and an LSTM
-sequence autoencoder).
+sequence autoencoder). Two independent sources are used: MIMIC-III intensive-care numerics and VitalDB surgical
+numerics.
 
-| Study | Test zone | Clean false alarms (BridgeGuard) | Steady | Replay | Gate (24/30 on both) |
+| Study | Source, test zone | Clean false alarms (BridgeGuard) | Steady | Replay | Gate (24/30 on both) |
 |---|---|---|---|---|---|
-| Ward level | Zone C | 19 / 592 hours | 2 / 30 | 9 / 30 | fails |
-| Bed level | Zone D | 22 / 639 ward hours | 0 / 30 | 10 / 30 | fails |
+| Ward level | MIMIC-III, Zone C | 19 / 592 hours | 2 / 30 | 9 / 30 | fails |
+| Bed level | MIMIC-III, Zone D | 22 / 639 ward hours | 0 / 30 | 10 / 30 | fails |
+| Ward level | VitalDB, V-C | 27 / 581 hours | 0 / 30 | 12 / 30 | fails |
+| Bed level | VitalDB, V-C | 9 / 553 ward hours | 0 / 30 | 15 / 30 | fails |
 
-Every scorer detects at least 28 of 30 floods. No scorer's false-alarm rate is rejected by the exact binomial test.
-Against about 27.1 alerts per ward hour (6.8 per bed-hour), a few forged alerts per hour do not stand out in timing or
-volume.
+No scorer's false-alarm rate is rejected by the exact binomial test, and floods are caught. On VitalDB, a prediction
+fixed in advance (steady forgery and replay visible per bed on the quieter background) is refuted. A supervised random
+forest trained with attack labels on the same features, the approach of the reviewed MQTT and IoMT detectors, detects
+29/30 (ward) and 30/30 (bed) steady-forgery episodes on VitalDB, and 16/30 and 18/30 on MIMIC-III (exploratory).
 
 ## Testbed
 
@@ -31,7 +35,19 @@ score-3 band. Patients are split by seeded order, from record headers only, into
 | C | 41 | ward-level test (hashed and locked before scoring) |
 | D | 33 | bed-level test (drawn after the Zone C look, under its own protocol) |
 
-The data are regenerated from PhysioNet by the scripts and are not versioned. The hashes of every generated zone and
+A second source, VitalDB (Seoul National University Hospital, 6,388 surgical cases, CC BY 4.0), drives the same
+generator. Its subjects are split, from case metadata only, into zones matching the occupied hours of A, B and C:
+
+| Zone | Subjects | Cases | Use |
+|---|---|---|---|
+| V-A | 2,014 | 2,126 | feature selection, fitting, rank reference, supervised training |
+| V-B | 444 | 463 | conformal calibration |
+| V-C | 542 | 557 | ward-level and bed-level test (fetched only after the design was frozen) |
+
+A real-MQTT check (`mqtt_check/replay.py`) publishes one hour of each source through a Mosquitto ward broker, a bridge
+and a second broker; no message is lost or reordered, and the detector features change by at most 2e-5 (relative).
+
+The data are regenerated from PhysioNet and VitalDB by the scripts and are not versioned. The hashes of every generated zone and
 injection file are in `lockbox/`.
 
 ## Protocol
@@ -43,6 +59,7 @@ Each protocol document fixes its rules before the data they govern are read:
 | `protocol/PROTOCOL.md` | Score, complete-hour grid, alpha = 0.05, gates, and the calibration amendment with the original verdict kept |
 | `protocol/TESTBED_SCORERS.md` | Testbed scorer list, generator rules and the six attack mechanisms, before Zones B and C existed |
 | `protocol/PERBED_PROTOCOL.md` | Bed-level unit, Zone D rule and design, fixed on Zones A and B only |
+| `protocol/VITALDB_PROTOCOL.md` | Second source, zones from metadata, prediction rule, supervised reference; design fixed on V-A and V-B |
 | `configs/protocol.yaml` | Every parameter |
 
 ## Names in the paper and in the files
@@ -63,10 +80,12 @@ Each protocol document fixes its rules before the data they govern are read:
 |---|---|
 | `bridgeguard/` | Label firewall, zones and lock box, windowing and features, label-free selection, detector, baselines, injection, evaluation |
 | `testbed/` | MIMIC-III fetch, zone assignment, generator, windowing, ward-level and bed-level runners |
+| `vitaldb/` | VitalDB zones (metadata only), track fetch, generator, ward- and bed-level runner, supervised reference |
+| `mqtt_check/` | Real-broker replay of one hour through a Mosquitto bridge |
 | `run_dev.py` | Development run on the low-background simulated stream |
 | `configs/protocol.yaml` | Every parameter of the protocol |
 | `lockbox/` | Zone lists, data manifests and hashes, injection records |
-| `results/` | `testbed/` (ward level), `perbed/` (bed level), `dev/` (development run) |
+| `results/` | `testbed/` (ward level), `perbed/` (bed level), `vitaldb/` (both levels), `supervised_mimic/`, `mqtt_check/`, `dev/` (development run) |
 | `protocol/` | Protocol documents |
 | `paper/` | `make_tables.py` and `make_figures.py`, which write every table, number and figure of the paper |
 | `tests/` | Label-leakage, zone, generator, injection, baseline and bed-level tests |
@@ -87,4 +106,4 @@ The step-by-step commands for the testbed, both studies and the development run 
 ## License
 
 MIT; see `LICENSE`. The MIMIC-III Waveform Database Matched Subset is distributed by PhysioNet under the Open Database
-License.
+License; VitalDB is distributed under CC BY 4.0.

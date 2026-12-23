@@ -90,3 +90,19 @@ testbed_inject:                 # frozen before Zones B/C were generated (protoc
   a5u_rate_per_hour: 2.0
   mode: {A2: add, A5-S: add, A5-R: add, A5-P: add, A5-M: replace, A5-U: replace}
   forged_alert: copy signal, direction and value of a uniformly drawn Zone A emergency  # A5-S, A5-R, A5-P, A5-U
+
+vitaldb:                        # independent-source study (protocol/VITALDB_PROTOCOL.md); fixed from metadata only
+  api: https://api.vitaldb.net
+  tracks: {HR: Solar8000/HR, SpO2: Solar8000/PLETH_SPO2, RESP: Solar8000/RR_CO2}
+  missing_at_or_below: 0        # a sample <= 0 is missing
+  order_seed: 2026              # permutation of eligible subject ids, sorted first
+  zone_hours: {VA: 2190, VB: 498, VC: 592}   # all-beds-occupied hours, matching MIMIC Zones A, B, C
+  n_beds: 4
+  out_dir: vitaldb_data/zones
+  inject_seed_ward: 2028
+  inject_seed_bed: 2029
+  supervised_seed_ward: 2030
+  supervised_seed_bed: 2031
+  supervised_rf: {n_estimators: 500, class_weight: balanced}
+  sparse_rate_per_hour: 2.0
+  prediction_quantile: 0.95

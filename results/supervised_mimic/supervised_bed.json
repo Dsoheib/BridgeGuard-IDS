@@ -1,0 +1,1013 @@
+{
+ "protocol": "protocol/VITALDB_PROTOCOL.md, section 8 (exploratory on MIMIC-III)",
+ "alpha": 0.05,
+ "bed_alarm_threshold": 0.0125,
+ "clean_bed_hours": 2409,
+ "seeds": {
+  "0": {
+   "Supervised RF (labels)": {
+    "min_attainable_p": 0.00109,
+    "clean": {
+     "bed_alarm_threshold": 0.0125,
+     "bed_hours": 2409,
+     "bed_hour_alarms": 27,
+     "bed_hour_fpr": 0.0112,
+     "per_slot": {
+      "0": {
+       "bed_hours": 605,
+       "alarms": 3,
+       "fpr": 0.005,
+       "fpr_ci": [
+        0.001,
+        0.0144
+       ]
+      },
+      "1": {
+       "bed_hours": 579,
+       "alarms": 8,
+       "fpr": 0.0138,
+       "fpr_ci": [
+        0.006,
+        0.027
+       ]
+      },
+      "2": {
+       "bed_hours": 610,
+       "alarms": 8,
+       "fpr": 0.0131,
+       "fpr_ci": [
+        0.0057,
+        0.0257
+       ]
+      },
+      "3": {
+       "bed_hours": 615,
+       "alarms": 8,
+       "fpr": 0.013,
+       "fpr_ci": [
+        0.0056,
+        0.0255
+       ]
+      }
+     },
+     "ward_hours": 639,
+     "ward_alarms": 27,
+     "ward_fpr": 0.0423,
+     "ward_calibration_test": {
+      "false_alarms": 27,
+      "hours": 639,
+      "tail_p": 0.8388,
+      "reject_at_or_above": 42,
+      "rejected": false,
+      "fpr_ci": [
+       0.028,
+       0.0609
+      ]
+     }
+    },
+    "copies": {
+     "A5-S_copy0": {
+      "episodes_detected": 18,
+      "campaign_recall": 0.6,
+      "campaign_recall_ci": [
+       0.406,
+       0.7734
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.09,
+      "attacked_bed_hours": 99,
+      "tpr": 0.2121,
+      "following_bed_hours": 17,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 26
+     },
+     "A5-S_copy1": {
+      "episodes_detected": 12,
+      "campaign_recall": 0.4,
+      "campaign_recall_ci": [
+       0.2266,
+       0.594
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.14,
+      "attacked_bed_hours": 103,
+      "tpr": 0.1456,
+      "following_bed_hours": 13,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 26
+     },
+     "A5-S_copy2": {
+      "episodes_detected": 14,
+      "campaign_recall": 0.4667,
+      "campaign_recall_ci": [
+       0.2834,
+       0.6567
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.07,
+      "attacked_bed_hours": 97,
+      "tpr": 0.2371,
+      "following_bed_hours": 18,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 25
+     },
+     "A5-R_copy0": {
+      "episodes_detected": 18,
+      "campaign_recall": 0.6,
+      "campaign_recall_ci": [
+       0.406,
+       0.7734
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.97,
+      "attacked_bed_hours": 88,
+      "tpr": 0.2841,
+      "following_bed_hours": 23,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 26
+     },
+     "A5-R_copy1": {
+      "episodes_detected": 17,
+      "campaign_recall": 0.5667,
+      "campaign_recall_ci": [
+       0.3743,
+       0.7454
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.97,
+      "attacked_bed_hours": 88,
+      "tpr": 0.2614,
+      "following_bed_hours": 22,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 27
+     },
+     "A5-R_copy2": {
+      "episodes_detected": 16,
+      "campaign_recall": 0.5333,
+      "campaign_recall_ci": [
+       0.3433,
+       0.7166
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.97,
+      "attacked_bed_hours": 88,
+      "tpr": 0.2045,
+      "following_bed_hours": 18,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 27
+     },
+     "A5-P_copy0": {
+      "episodes_detected": 5,
+      "campaign_recall": 0.1667,
+      "campaign_recall_ci": [
+       0.0564,
+       0.3472
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.95,
+      "attacked_bed_hours": 86,
+      "tpr": 0.0581,
+      "following_bed_hours": 17,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 25
+     },
+     "A5-P_copy1": {
+      "episodes_detected": 5,
+      "campaign_recall": 0.1667,
+      "campaign_recall_ci": [
+       0.0564,
+       0.3472
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.92,
+      "attacked_bed_hours": 83,
+      "tpr": 0.0723,
+      "following_bed_hours": 16,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 27
+     },
+     "A5-P_copy2": {
+      "episodes_detected": 9,
+      "campaign_recall": 0.3,
+      "campaign_recall_ci": [
+       0.1473,
+       0.494
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.97,
+      "attacked_bed_hours": 88,
+      "tpr": 0.1136,
+      "following_bed_hours": 20,
+      "alarms_in_following_bed_hours": 2,
+      "other_bed_hour_alarms": 25
+     },
+     "A5-M_copy0": {
+      "episodes_detected": 1,
+      "campaign_recall": 0.0333,
+      "campaign_recall_ci": [
+       0.0008,
+       0.1722
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.95,
+      "attacked_bed_hours": 86,
+      "tpr": 0.0116,
+      "following_bed_hours": 16,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 26
+     },
+     "A5-M_copy1": {
+      "episodes_detected": 0,
+      "campaign_recall": 0.0,
+      "campaign_recall_ci": [
+       0.0,
+       0.1157
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.96,
+      "attacked_bed_hours": 87,
+      "tpr": 0.0,
+      "following_bed_hours": 15,
+      "alarms_in_following_bed_hours": 1,
+      "other_bed_hour_alarms": 26
+     },
+     "A5-M_copy2": {
+      "episodes_detected": 1,
+      "campaign_recall": 0.0333,
+      "campaign_recall_ci": [
+       0.0008,
+       0.1722
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.93,
+      "attacked_bed_hours": 84,
+      "tpr": 0.0119,
+      "following_bed_hours": 15,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 27
+     },
+     "A5-U_copy0": {
+      "episodes_detected": 4,
+      "campaign_recall": 0.1333,
+      "campaign_recall_ci": [
+       0.0376,
+       0.3072
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.93,
+      "attacked_bed_hours": 84,
+      "tpr": 0.0476,
+      "following_bed_hours": 14,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 27
+     },
+     "A5-U_copy1": {
+      "episodes_detected": 2,
+      "campaign_recall": 0.0667,
+      "campaign_recall_ci": [
+       0.0082,
+       0.2207
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.95,
+      "attacked_bed_hours": 86,
+      "tpr": 0.0233,
+      "following_bed_hours": 18,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 27
+     },
+     "A5-U_copy2": {
+      "episodes_detected": 1,
+      "campaign_recall": 0.0333,
+      "campaign_recall_ci": [
+       0.0008,
+       0.1722
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.95,
+      "attacked_bed_hours": 86,
+      "tpr": 0.0116,
+      "following_bed_hours": 12,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 26
+     },
+     "A2_copy0": {
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.96,
+      "attacked_bed_hours": 87,
+      "tpr": 0.931,
+      "following_bed_hours": 13,
+      "alarms_in_following_bed_hours": 1,
+      "other_bed_hour_alarms": 27
+     },
+     "A2_copy1": {
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.95,
+      "attacked_bed_hours": 86,
+      "tpr": 0.9535,
+      "following_bed_hours": 18,
+      "alarms_in_following_bed_hours": 2,
+      "other_bed_hour_alarms": 24
+     },
+     "A2_copy2": {
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.97,
+      "attacked_bed_hours": 88,
+      "tpr": 0.9318,
+      "following_bed_hours": 17,
+      "alarms_in_following_bed_hours": 1,
+      "other_bed_hour_alarms": 25
+     }
+    }
+   }
+  },
+  "1": {
+   "Supervised RF (labels)": {
+    "min_attainable_p": 0.00109,
+    "clean": {
+     "bed_alarm_threshold": 0.0125,
+     "bed_hours": 2409,
+     "bed_hour_alarms": 27,
+     "bed_hour_fpr": 0.0112,
+     "per_slot": {
+      "0": {
+       "bed_hours": 605,
+       "alarms": 3,
+       "fpr": 0.005,
+       "fpr_ci": [
+        0.001,
+        0.0144
+       ]
+      },
+      "1": {
+       "bed_hours": 579,
+       "alarms": 7,
+       "fpr": 0.0121,
+       "fpr_ci": [
+        0.0049,
+        0.0248
+       ]
+      },
+      "2": {
+       "bed_hours": 610,
+       "alarms": 10,
+       "fpr": 0.0164,
+       "fpr_ci": [
+        0.0079,
+        0.0299
+       ]
+      },
+      "3": {
+       "bed_hours": 615,
+       "alarms": 7,
+       "fpr": 0.0114,
+       "fpr_ci": [
+        0.0046,
+        0.0233
+       ]
+      }
+     },
+     "ward_hours": 639,
+     "ward_alarms": 27,
+     "ward_fpr": 0.0423,
+     "ward_calibration_test": {
+      "false_alarms": 27,
+      "hours": 639,
+      "tail_p": 0.8388,
+      "reject_at_or_above": 42,
+      "rejected": false,
+      "fpr_ci": [
+       0.028,
+       0.0609
+      ]
+     }
+    },
+    "copies": {
+     "A5-S_copy0": {
+      "episodes_detected": 18,
+      "campaign_recall": 0.6,
+      "campaign_recall_ci": [
+       0.406,
+       0.7734
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.09,
+      "attacked_bed_hours": 99,
+      "tpr": 0.2323,
+      "following_bed_hours": 17,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 26
+     },
+     "A5-S_copy1": {
+      "episodes_detected": 13,
+      "campaign_recall": 0.4333,
+      "campaign_recall_ci": [
+       0.2546,
+       0.6257
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.14,
+      "attacked_bed_hours": 103,
+      "tpr": 0.1553,
+      "following_bed_hours": 13,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 26
+     },
+     "A5-S_copy2": {
+      "episodes_detected": 14,
+      "campaign_recall": 0.4667,
+      "campaign_recall_ci": [
+       0.2834,
+       0.6567
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.07,
+      "attacked_bed_hours": 97,
+      "tpr": 0.2474,
+      "following_bed_hours": 18,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 25
+     },
+     "A5-R_copy0": {
+      "episodes_detected": 17,
+      "campaign_recall": 0.5667,
+      "campaign_recall_ci": [
+       0.3743,
+       0.7454
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.97,
+      "attacked_bed_hours": 88,
+      "tpr": 0.2614,
+      "following_bed_hours": 23,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 26
+     },
+     "A5-R_copy1": {
+      "episodes_detected": 17,
+      "campaign_recall": 0.5667,
+      "campaign_recall_ci": [
+       0.3743,
+       0.7454
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.97,
+      "attacked_bed_hours": 88,
+      "tpr": 0.2614,
+      "following_bed_hours": 22,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 27
+     },
+     "A5-R_copy2": {
+      "episodes_detected": 14,
+      "campaign_recall": 0.4667,
+      "campaign_recall_ci": [
+       0.2834,
+       0.6567
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.97,
+      "attacked_bed_hours": 88,
+      "tpr": 0.1818,
+      "following_bed_hours": 18,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 27
+     },
+     "A5-P_copy0": {
+      "episodes_detected": 3,
+      "campaign_recall": 0.1,
+      "campaign_recall_ci": [
+       0.0211,
+       0.2653
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.95,
+      "attacked_bed_hours": 86,
+      "tpr": 0.0349,
+      "following_bed_hours": 17,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 24
+     },
+     "A5-P_copy1": {
+      "episodes_detected": 4,
+      "campaign_recall": 0.1333,
+      "campaign_recall_ci": [
+       0.0376,
+       0.3072
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.92,
+      "attacked_bed_hours": 83,
+      "tpr": 0.0602,
+      "following_bed_hours": 16,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 26
+     },
+     "A5-P_copy2": {
+      "episodes_detected": 9,
+      "campaign_recall": 0.3,
+      "campaign_recall_ci": [
+       0.1473,
+       0.494
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.97,
+      "attacked_bed_hours": 88,
+      "tpr": 0.1136,
+      "following_bed_hours": 20,
+      "alarms_in_following_bed_hours": 2,
+      "other_bed_hour_alarms": 25
+     },
+     "A5-M_copy0": {
+      "episodes_detected": 1,
+      "campaign_recall": 0.0333,
+      "campaign_recall_ci": [
+       0.0008,
+       0.1722
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.95,
+      "attacked_bed_hours": 86,
+      "tpr": 0.0116,
+      "following_bed_hours": 16,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 26
+     },
+     "A5-M_copy1": {
+      "episodes_detected": 0,
+      "campaign_recall": 0.0,
+      "campaign_recall_ci": [
+       0.0,
+       0.1157
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.96,
+      "attacked_bed_hours": 87,
+      "tpr": 0.0,
+      "following_bed_hours": 15,
+      "alarms_in_following_bed_hours": 1,
+      "other_bed_hour_alarms": 26
+     },
+     "A5-M_copy2": {
+      "episodes_detected": 1,
+      "campaign_recall": 0.0333,
+      "campaign_recall_ci": [
+       0.0008,
+       0.1722
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.93,
+      "attacked_bed_hours": 84,
+      "tpr": 0.0119,
+      "following_bed_hours": 15,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 27
+     },
+     "A5-U_copy0": {
+      "episodes_detected": 4,
+      "campaign_recall": 0.1333,
+      "campaign_recall_ci": [
+       0.0376,
+       0.3072
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.93,
+      "attacked_bed_hours": 84,
+      "tpr": 0.0476,
+      "following_bed_hours": 14,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 27
+     },
+     "A5-U_copy1": {
+      "episodes_detected": 2,
+      "campaign_recall": 0.0667,
+      "campaign_recall_ci": [
+       0.0082,
+       0.2207
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.95,
+      "attacked_bed_hours": 86,
+      "tpr": 0.0233,
+      "following_bed_hours": 18,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 27
+     },
+     "A5-U_copy2": {
+      "episodes_detected": 1,
+      "campaign_recall": 0.0333,
+      "campaign_recall_ci": [
+       0.0008,
+       0.1722
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.95,
+      "attacked_bed_hours": 86,
+      "tpr": 0.0116,
+      "following_bed_hours": 12,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 26
+     },
+     "A2_copy0": {
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.96,
+      "attacked_bed_hours": 87,
+      "tpr": 0.931,
+      "following_bed_hours": 13,
+      "alarms_in_following_bed_hours": 1,
+      "other_bed_hour_alarms": 27
+     },
+     "A2_copy1": {
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.95,
+      "attacked_bed_hours": 86,
+      "tpr": 0.9535,
+      "following_bed_hours": 18,
+      "alarms_in_following_bed_hours": 2,
+      "other_bed_hour_alarms": 25
+     },
+     "A2_copy2": {
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 0.97,
+      "attacked_bed_hours": 88,
+      "tpr": 0.9318,
+      "following_bed_hours": 17,
+      "alarms_in_following_bed_hours": 1,
+      "other_bed_hour_alarms": 26
+     }
+    }
+   }
+  },
+  "2": {
+   "Supervised RF (labels)": {
+    "min_attainable_p": 0.00109,
+    "clean": {
+     "bed_alarm_threshold": 0.0125,
+     "bed_hours": 2409,
+     "bed_hour_alarms": 32,
+     "bed_hour_fpr": 0.0133,
+     "per_slot": {
+      "0": {
+       "bed_hours": 605,
+       "alarms": 3,
+       "fpr": 0.005,
+       "fpr_ci": [
+        0.001,
+        0.0144
+       ]
+      },
+      "1": {
+       "bed_hours": 579,
+       "alarms": 11,
+       "fpr": 0.019,
+       "fpr_ci": [
+        0.0095,
+        0.0337
+       ]
+      },
+      "2": {
+       "bed_hours": 610,
+       "alarms": 8,
+       "fpr": 0.0131,
+       "fpr_ci": [
+        0.0057,
+        0.0257
+       ]
+      },
+      "3": {
+       "bed_hours": 615,
+       "alarms": 10,
+       "fpr": 0.0163,
+       "fpr_ci": [
+        0.0078,
+        0.0297
+       ]
+      }
+     },
+     "ward_hours": 639,
+     "ward_alarms": 32,
+     "ward_fpr": 0.0501,
+     "ward_calibration_test": {
+      "false_alarms": 32,
+      "hours": 639,
+      "tail_p": 0.5217,
+      "reject_at_or_above": 42,
+      "rejected": false,
+      "fpr_ci": [
+       0.0345,
+       0.07
+      ]
+     }
+    },
+    "copies": {
+     "A5-S_copy0": {
+      "episodes_detected": 18,
+      "campaign_recall": 0.6,
+      "campaign_recall_ci": [
+       0.406,
+       0.7734
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.3,
+      "attacked_bed_hours": 99,
+      "tpr": 0.2525,
+      "following_bed_hours": 17,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 30
+     },
+     "A5-S_copy1": {
+      "episodes_detected": 13,
+      "campaign_recall": 0.4333,
+      "campaign_recall_ci": [
+       0.2546,
+       0.6257
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.35,
+      "attacked_bed_hours": 103,
+      "tpr": 0.1553,
+      "following_bed_hours": 13,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 31
+     },
+     "A5-S_copy2": {
+      "episodes_detected": 14,
+      "campaign_recall": 0.4667,
+      "campaign_recall_ci": [
+       0.2834,
+       0.6567
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.27,
+      "attacked_bed_hours": 97,
+      "tpr": 0.2474,
+      "following_bed_hours": 18,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 30
+     },
+     "A5-R_copy0": {
+      "episodes_detected": 18,
+      "campaign_recall": 0.6,
+      "campaign_recall_ci": [
+       0.406,
+       0.7734
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.16,
+      "attacked_bed_hours": 88,
+      "tpr": 0.2841,
+      "following_bed_hours": 23,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 31
+     },
+     "A5-R_copy1": {
+      "episodes_detected": 19,
+      "campaign_recall": 0.6333,
+      "campaign_recall_ci": [
+       0.4386,
+       0.8007
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.16,
+      "attacked_bed_hours": 88,
+      "tpr": 0.2955,
+      "following_bed_hours": 22,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 32
+     },
+     "A5-R_copy2": {
+      "episodes_detected": 16,
+      "campaign_recall": 0.5333,
+      "campaign_recall_ci": [
+       0.3433,
+       0.7166
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.16,
+      "attacked_bed_hours": 88,
+      "tpr": 0.2045,
+      "following_bed_hours": 18,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 32
+     },
+     "A5-P_copy0": {
+      "episodes_detected": 5,
+      "campaign_recall": 0.1667,
+      "campaign_recall_ci": [
+       0.0564,
+       0.3472
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.13,
+      "attacked_bed_hours": 86,
+      "tpr": 0.0581,
+      "following_bed_hours": 17,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 30
+     },
+     "A5-P_copy1": {
+      "episodes_detected": 4,
+      "campaign_recall": 0.1333,
+      "campaign_recall_ci": [
+       0.0376,
+       0.3072
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.09,
+      "attacked_bed_hours": 83,
+      "tpr": 0.0602,
+      "following_bed_hours": 16,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 32
+     },
+     "A5-P_copy2": {
+      "episodes_detected": 8,
+      "campaign_recall": 0.2667,
+      "campaign_recall_ci": [
+       0.1228,
+       0.4589
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.16,
+      "attacked_bed_hours": 88,
+      "tpr": 0.1023,
+      "following_bed_hours": 20,
+      "alarms_in_following_bed_hours": 2,
+      "other_bed_hour_alarms": 30
+     },
+     "A5-M_copy0": {
+      "episodes_detected": 1,
+      "campaign_recall": 0.0333,
+      "campaign_recall_ci": [
+       0.0008,
+       0.1722
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.13,
+      "attacked_bed_hours": 86,
+      "tpr": 0.0116,
+      "following_bed_hours": 16,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 31
+     },
+     "A5-M_copy1": {
+      "episodes_detected": 0,
+      "campaign_recall": 0.0,
+      "campaign_recall_ci": [
+       0.0,
+       0.1157
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.14,
+      "attacked_bed_hours": 87,
+      "tpr": 0.0,
+      "following_bed_hours": 15,
+      "alarms_in_following_bed_hours": 1,
+      "other_bed_hour_alarms": 30
+     },
+     "A5-M_copy2": {
+      "episodes_detected": 1,
+      "campaign_recall": 0.0333,
+      "campaign_recall_ci": [
+       0.0008,
+       0.1722
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.1,
+      "attacked_bed_hours": 84,
+      "tpr": 0.0119,
+      "following_bed_hours": 15,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 32
+     },
+     "A5-U_copy0": {
+      "episodes_detected": 4,
+      "campaign_recall": 0.1333,
+      "campaign_recall_ci": [
+       0.0376,
+       0.3072
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.1,
+      "attacked_bed_hours": 84,
+      "tpr": 0.0476,
+      "following_bed_hours": 14,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 32
+     },
+     "A5-U_copy1": {
+      "episodes_detected": 2,
+      "campaign_recall": 0.0667,
+      "campaign_recall_ci": [
+       0.0082,
+       0.2207
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.13,
+      "attacked_bed_hours": 86,
+      "tpr": 0.0233,
+      "following_bed_hours": 18,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 32
+     },
+     "A5-U_copy2": {
+      "episodes_detected": 1,
+      "campaign_recall": 0.0333,
+      "campaign_recall_ci": [
+       0.0008,
+       0.1722
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.13,
+      "attacked_bed_hours": 86,
+      "tpr": 0.0116,
+      "following_bed_hours": 12,
+      "alarms_in_following_bed_hours": 0,
+      "other_bed_hour_alarms": 31
+     },
+     "A2_copy0": {
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.14,
+      "attacked_bed_hours": 87,
+      "tpr": 0.931,
+      "following_bed_hours": 13,
+      "alarms_in_following_bed_hours": 1,
+      "other_bed_hour_alarms": 32
+     },
+     "A2_copy1": {
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.13,
+      "attacked_bed_hours": 86,
+      "tpr": 0.9535,
+      "following_bed_hours": 18,
+      "alarms_in_following_bed_hours": 2,
+      "other_bed_hour_alarms": 30
+     },
+     "A2_copy2": {
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "episodes_covered": 30,
+      "chance_episodes": 1.16,
+      "attacked_bed_hours": 88,
+      "tpr": 0.9318,
+      "following_bed_hours": 17,
+      "alarms_in_following_bed_hours": 1,
+      "other_bed_hour_alarms": 30
+     }
+    }
+   }
+  }
+ }
+}

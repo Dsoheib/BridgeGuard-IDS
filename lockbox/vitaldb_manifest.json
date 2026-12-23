@@ -1,0 +1,59 @@
+{
+ "VA": {
+  "zone": "VA",
+  "n_beds": 4,
+  "events": 11450732,
+  "emergencies": 14547,
+  "first": "2026-01-05 00:00:00",
+  "last": "2026-04-04 18:31:08",
+  "emergencies_by_signal": {
+   "resp": 6412,
+   "hr": 4147,
+   "spo2": 3988
+  },
+  "all_beds_occupied_until": "2026-04-04 18:31:09",
+  "occupied_hours": 2154.5,
+  "metadata_occupied_hours": 2191.2,
+  "cases_without_signal": [],
+  "bytes": 45805014,
+  "sha256": "0e8be4c2859f808dd54a69ad28b8328ce837da32d61f5d5e68a337c227f419fd"
+ },
+ "VB": {
+  "zone": "VB",
+  "n_beds": 4,
+  "events": 2648260,
+  "emergencies": 3106,
+  "first": "2026-01-05 00:00:00",
+  "last": "2026-01-25 09:31:45",
+  "emergencies_by_signal": {
+   "hr": 790,
+   "resp": 1482,
+   "spo2": 834
+  },
+  "all_beds_occupied_until": "2026-01-25 09:31:45",
+  "occupied_hours": 489.5,
+  "metadata_occupied_hours": 498.2,
+  "cases_without_signal": [],
+  "bytes": 10446991,
+  "sha256": "a0cbeb83ad47114d39102fc43ddb9d327991f6e85f54f32fb245fa9185816266"
+ },
+ "VC": {
+  "zone": "VC",
+  "n_beds": 4,
+  "events": 3126897,
+  "emergencies": 3713,
+  "first": "2026-01-05 00:00:00",
+  "last": "2026-01-29 05:31:39",
+  "emergencies_by_signal": {
+   "resp": 1630,
+   "hr": 1188,
+   "spo2": 895
+  },
+  "all_beds_occupied_until": "2026-01-29 05:31:39",
+  "occupied_hours": 581.5,
+  "metadata_occupied_hours": 593.1,
+  "cases_without_signal": [],
+  "bytes": 12343717,
+  "sha256": "b331998f072fe6053d170403472b9724487bd4e8077a55a71dc63c1be18fc6dc"
+ }
+}

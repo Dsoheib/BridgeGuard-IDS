@@ -1,0 +1,1169 @@
+{
+ "protocol": "protocol/VITALDB_PROTOCOL.md, section 8 (exploratory on MIMIC-III)",
+ "alpha": 0.05,
+ "clean_hours": 592,
+ "following_minutes": 40,
+ "seeds": {
+  "0": {
+   "Supervised RF (labels)": {
+    "min_attainable_p": 0.004,
+    "clean": {
+     "hours": 592,
+     "false_alarms": 45,
+     "fpr": 0.076,
+     "fpr_ci": [
+      0.056,
+      0.1004
+     ],
+     "calibration_test": {
+      "false_alarms": 45,
+      "hours": 592,
+      "tail_p": 0.004,
+      "reject_at_or_above": 40,
+      "rejected": true,
+      "fpr_ci": [
+       0.056,
+       0.1004
+      ]
+     }
+    },
+    "copies": {
+     "A5-S_copy0": {
+      "attack_hours": 97,
+      "tpr": 0.1959,
+      "tpr_ci": [
+       0.1222,
+       0.2889
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 16,
+      "campaign_recall": 0.5333,
+      "campaign_recall_ci": [
+       0.3433,
+       0.7166
+      ],
+      "false_alarms_outside_episodes": 41,
+      "hours_outside_episodes": 473,
+      "following_hours": 22,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 6.75
+     },
+     "A5-S_copy1": {
+      "attack_hours": 102,
+      "tpr": 0.0882,
+      "tpr_ci": [
+       0.0411,
+       0.1609
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 8,
+      "campaign_recall": 0.2667,
+      "campaign_recall_ci": [
+       0.1228,
+       0.4589
+      ],
+      "false_alarms_outside_episodes": 38,
+      "hours_outside_episodes": 470,
+      "following_hours": 20,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 7.05
+     },
+     "A5-S_copy2": {
+      "attack_hours": 100,
+      "tpr": 0.16,
+      "tpr_ci": [
+       0.0943,
+       0.2468
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 12,
+      "campaign_recall": 0.4,
+      "campaign_recall_ci": [
+       0.2266,
+       0.594
+      ],
+      "false_alarms_outside_episodes": 35,
+      "hours_outside_episodes": 472,
+      "following_hours": 20,
+      "alarms_in_following_hours": 0,
+      "chance_episodes": 6.93
+     },
+     "A5-R_copy0": {
+      "attack_hours": 90,
+      "tpr": 0.3,
+      "tpr_ci": [
+       0.2079,
+       0.4057
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 21,
+      "campaign_recall": 0.7,
+      "campaign_recall_ci": [
+       0.506,
+       0.8527
+      ],
+      "false_alarms_outside_episodes": 35,
+      "hours_outside_episodes": 476,
+      "following_hours": 26,
+      "alarms_in_following_hours": 4,
+      "chance_episodes": 6.33
+     },
+     "A5-R_copy1": {
+      "attack_hours": 90,
+      "tpr": 0.1778,
+      "tpr_ci": [
+       0.1052,
+       0.2726
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 11,
+      "campaign_recall": 0.3667,
+      "campaign_recall_ci": [
+       0.1993,
+       0.5614
+      ],
+      "false_alarms_outside_episodes": 41,
+      "hours_outside_episodes": 482,
+      "following_hours": 20,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 6.33
+     },
+     "A5-R_copy2": {
+      "attack_hours": 90,
+      "tpr": 0.2,
+      "tpr_ci": [
+       0.1231,
+       0.2975
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 15,
+      "campaign_recall": 0.5,
+      "campaign_recall_ci": [
+       0.313,
+       0.687
+      ],
+      "false_alarms_outside_episodes": 36,
+      "hours_outside_episodes": 479,
+      "following_hours": 23,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 6.33
+     },
+     "A5-P_copy0": {
+      "attack_hours": 90,
+      "tpr": 0.0889,
+      "tpr_ci": [
+       0.0392,
+       0.1677
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 7,
+      "campaign_recall": 0.2333,
+      "campaign_recall_ci": [
+       0.0993,
+       0.4228
+      ],
+      "false_alarms_outside_episodes": 39,
+      "hours_outside_episodes": 488,
+      "following_hours": 14,
+      "alarms_in_following_hours": 3,
+      "chance_episodes": 6.33
+     },
+     "A5-P_copy1": {
+      "attack_hours": 90,
+      "tpr": 0.1444,
+      "tpr_ci": [
+       0.0792,
+       0.2343
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 12,
+      "campaign_recall": 0.4,
+      "campaign_recall_ci": [
+       0.2266,
+       0.594
+      ],
+      "false_alarms_outside_episodes": 40,
+      "hours_outside_episodes": 482,
+      "following_hours": 20,
+      "alarms_in_following_hours": 0,
+      "chance_episodes": 6.33
+     },
+     "A5-P_copy2": {
+      "attack_hours": 90,
+      "tpr": 0.1111,
+      "tpr_ci": [
+       0.0546,
+       0.1949
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 9,
+      "campaign_recall": 0.3,
+      "campaign_recall_ci": [
+       0.1473,
+       0.494
+      ],
+      "false_alarms_outside_episodes": 37,
+      "hours_outside_episodes": 483,
+      "following_hours": 19,
+      "alarms_in_following_hours": 2,
+      "chance_episodes": 6.33
+     },
+     "A5-M_copy0": {
+      "attack_hours": 90,
+      "tpr": 0.0889,
+      "tpr_ci": [
+       0.0392,
+       0.1677
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 6,
+      "campaign_recall": 0.2,
+      "campaign_recall_ci": [
+       0.0771,
+       0.3857
+      ],
+      "false_alarms_outside_episodes": 41,
+      "hours_outside_episodes": 481,
+      "following_hours": 21,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 6.33
+     },
+     "A5-M_copy1": {
+      "attack_hours": 90,
+      "tpr": 0.0667,
+      "tpr_ci": [
+       0.0249,
+       0.1395
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 6,
+      "campaign_recall": 0.2,
+      "campaign_recall_ci": [
+       0.0771,
+       0.3857
+      ],
+      "false_alarms_outside_episodes": 37,
+      "hours_outside_episodes": 480,
+      "following_hours": 22,
+      "alarms_in_following_hours": 2,
+      "chance_episodes": 6.33
+     },
+     "A5-M_copy2": {
+      "attack_hours": 90,
+      "tpr": 0.1111,
+      "tpr_ci": [
+       0.0546,
+       0.1949
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 10,
+      "campaign_recall": 0.3333,
+      "campaign_recall_ci": [
+       0.1729,
+       0.5281
+      ],
+      "false_alarms_outside_episodes": 37,
+      "hours_outside_episodes": 486,
+      "following_hours": 16,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 6.33
+     },
+     "A5-U_copy0": {
+      "attack_hours": 90,
+      "tpr": 0.0556,
+      "tpr_ci": [
+       0.0183,
+       0.1249
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 5,
+      "campaign_recall": 0.1667,
+      "campaign_recall_ci": [
+       0.0564,
+       0.3472
+      ],
+      "false_alarms_outside_episodes": 37,
+      "hours_outside_episodes": 478,
+      "following_hours": 24,
+      "alarms_in_following_hours": 4,
+      "chance_episodes": 6.33
+     },
+     "A5-U_copy1": {
+      "attack_hours": 90,
+      "tpr": 0.0444,
+      "tpr_ci": [
+       0.0122,
+       0.1099
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 4,
+      "campaign_recall": 0.1333,
+      "campaign_recall_ci": [
+       0.0376,
+       0.3072
+      ],
+      "false_alarms_outside_episodes": 39,
+      "hours_outside_episodes": 481,
+      "following_hours": 21,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 6.33
+     },
+     "A5-U_copy2": {
+      "attack_hours": 90,
+      "tpr": 0.0667,
+      "tpr_ci": [
+       0.0249,
+       0.1395
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 6,
+      "campaign_recall": 0.2,
+      "campaign_recall_ci": [
+       0.0771,
+       0.3857
+      ],
+      "false_alarms_outside_episodes": 37,
+      "hours_outside_episodes": 486,
+      "following_hours": 16,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 6.33
+     },
+     "A2_copy0": {
+      "attack_hours": 90,
+      "tpr": 0.9778,
+      "tpr_ci": [
+       0.922,
+       0.9973
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "false_alarms_outside_episodes": 37,
+      "hours_outside_episodes": 479,
+      "following_hours": 23,
+      "alarms_in_following_hours": 7,
+      "chance_episodes": 6.33
+     },
+     "A2_copy1": {
+      "attack_hours": 90,
+      "tpr": 0.9556,
+      "tpr_ci": [
+       0.8901,
+       0.9878
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "false_alarms_outside_episodes": 39,
+      "hours_outside_episodes": 483,
+      "following_hours": 19,
+      "alarms_in_following_hours": 6,
+      "chance_episodes": 6.33
+     },
+     "A2_copy2": {
+      "attack_hours": 90,
+      "tpr": 0.9667,
+      "tpr_ci": [
+       0.9057,
+       0.9931
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "false_alarms_outside_episodes": 38,
+      "hours_outside_episodes": 490,
+      "following_hours": 12,
+      "alarms_in_following_hours": 4,
+      "chance_episodes": 6.33
+     }
+    }
+   }
+  },
+  "1": {
+   "Supervised RF (labels)": {
+    "min_attainable_p": 0.004,
+    "clean": {
+     "hours": 592,
+     "false_alarms": 41,
+     "fpr": 0.0693,
+     "fpr_ci": [
+      0.0502,
+      0.0928
+     ],
+     "calibration_test": {
+      "false_alarms": 41,
+      "hours": 592,
+      "tail_p": 0.024,
+      "reject_at_or_above": 40,
+      "rejected": true,
+      "fpr_ci": [
+       0.0502,
+       0.0928
+      ]
+     }
+    },
+    "copies": {
+     "A5-S_copy0": {
+      "attack_hours": 97,
+      "tpr": 0.1753,
+      "tpr_ci": [
+       0.1055,
+       0.2657
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 15,
+      "campaign_recall": 0.5,
+      "campaign_recall_ci": [
+       0.313,
+       0.687
+      ],
+      "false_alarms_outside_episodes": 37,
+      "hours_outside_episodes": 473,
+      "following_hours": 22,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 6.2
+     },
+     "A5-S_copy1": {
+      "attack_hours": 102,
+      "tpr": 0.0686,
+      "tpr_ci": [
+       0.028,
+       0.1363
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 6,
+      "campaign_recall": 0.2,
+      "campaign_recall_ci": [
+       0.0771,
+       0.3857
+      ],
+      "false_alarms_outside_episodes": 34,
+      "hours_outside_episodes": 470,
+      "following_hours": 20,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 6.48
+     },
+     "A5-S_copy2": {
+      "attack_hours": 100,
+      "tpr": 0.16,
+      "tpr_ci": [
+       0.0943,
+       0.2468
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 11,
+      "campaign_recall": 0.3667,
+      "campaign_recall_ci": [
+       0.1993,
+       0.5614
+      ],
+      "false_alarms_outside_episodes": 31,
+      "hours_outside_episodes": 472,
+      "following_hours": 20,
+      "alarms_in_following_hours": 0,
+      "chance_episodes": 6.37
+     },
+     "A5-R_copy0": {
+      "attack_hours": 90,
+      "tpr": 0.3444,
+      "tpr_ci": [
+       0.2474,
+       0.452
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 22,
+      "campaign_recall": 0.7333,
+      "campaign_recall_ci": [
+       0.5411,
+       0.8772
+      ],
+      "false_alarms_outside_episodes": 32,
+      "hours_outside_episodes": 476,
+      "following_hours": 26,
+      "alarms_in_following_hours": 2,
+      "chance_episodes": 5.81
+     },
+     "A5-R_copy1": {
+      "attack_hours": 90,
+      "tpr": 0.2,
+      "tpr_ci": [
+       0.1231,
+       0.2975
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 13,
+      "campaign_recall": 0.4333,
+      "campaign_recall_ci": [
+       0.2546,
+       0.6257
+      ],
+      "false_alarms_outside_episodes": 35,
+      "hours_outside_episodes": 482,
+      "following_hours": 20,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 5.81
+     },
+     "A5-R_copy2": {
+      "attack_hours": 90,
+      "tpr": 0.2333,
+      "tpr_ci": [
+       0.1506,
+       0.3343
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 18,
+      "campaign_recall": 0.6,
+      "campaign_recall_ci": [
+       0.406,
+       0.7734
+      ],
+      "false_alarms_outside_episodes": 35,
+      "hours_outside_episodes": 479,
+      "following_hours": 23,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 5.81
+     },
+     "A5-P_copy0": {
+      "attack_hours": 90,
+      "tpr": 0.1222,
+      "tpr_ci": [
+       0.0626,
+       0.2082
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 8,
+      "campaign_recall": 0.2667,
+      "campaign_recall_ci": [
+       0.1228,
+       0.4589
+      ],
+      "false_alarms_outside_episodes": 37,
+      "hours_outside_episodes": 488,
+      "following_hours": 14,
+      "alarms_in_following_hours": 2,
+      "chance_episodes": 5.81
+     },
+     "A5-P_copy1": {
+      "attack_hours": 90,
+      "tpr": 0.1222,
+      "tpr_ci": [
+       0.0626,
+       0.2082
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 10,
+      "campaign_recall": 0.3333,
+      "campaign_recall_ci": [
+       0.1729,
+       0.5281
+      ],
+      "false_alarms_outside_episodes": 35,
+      "hours_outside_episodes": 482,
+      "following_hours": 20,
+      "alarms_in_following_hours": 0,
+      "chance_episodes": 5.81
+     },
+     "A5-P_copy2": {
+      "attack_hours": 90,
+      "tpr": 0.1333,
+      "tpr_ci": [
+       0.0708,
+       0.2213
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 11,
+      "campaign_recall": 0.3667,
+      "campaign_recall_ci": [
+       0.1993,
+       0.5614
+      ],
+      "false_alarms_outside_episodes": 32,
+      "hours_outside_episodes": 483,
+      "following_hours": 19,
+      "alarms_in_following_hours": 2,
+      "chance_episodes": 5.81
+     },
+     "A5-M_copy0": {
+      "attack_hours": 90,
+      "tpr": 0.0778,
+      "tpr_ci": [
+       0.0318,
+       0.1537
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 5,
+      "campaign_recall": 0.1667,
+      "campaign_recall_ci": [
+       0.0564,
+       0.3472
+      ],
+      "false_alarms_outside_episodes": 37,
+      "hours_outside_episodes": 481,
+      "following_hours": 21,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 5.81
+     },
+     "A5-M_copy1": {
+      "attack_hours": 90,
+      "tpr": 0.0556,
+      "tpr_ci": [
+       0.0183,
+       0.1249
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 5,
+      "campaign_recall": 0.1667,
+      "campaign_recall_ci": [
+       0.0564,
+       0.3472
+      ],
+      "false_alarms_outside_episodes": 33,
+      "hours_outside_episodes": 480,
+      "following_hours": 22,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 5.81
+     },
+     "A5-M_copy2": {
+      "attack_hours": 90,
+      "tpr": 0.1222,
+      "tpr_ci": [
+       0.0626,
+       0.2082
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 10,
+      "campaign_recall": 0.3333,
+      "campaign_recall_ci": [
+       0.1729,
+       0.5281
+      ],
+      "false_alarms_outside_episodes": 35,
+      "hours_outside_episodes": 486,
+      "following_hours": 16,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 5.81
+     },
+     "A5-U_copy0": {
+      "attack_hours": 90,
+      "tpr": 0.0556,
+      "tpr_ci": [
+       0.0183,
+       0.1249
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 5,
+      "campaign_recall": 0.1667,
+      "campaign_recall_ci": [
+       0.0564,
+       0.3472
+      ],
+      "false_alarms_outside_episodes": 34,
+      "hours_outside_episodes": 478,
+      "following_hours": 24,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 5.81
+     },
+     "A5-U_copy1": {
+      "attack_hours": 90,
+      "tpr": 0.0556,
+      "tpr_ci": [
+       0.0183,
+       0.1249
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 5,
+      "campaign_recall": 0.1667,
+      "campaign_recall_ci": [
+       0.0564,
+       0.3472
+      ],
+      "false_alarms_outside_episodes": 36,
+      "hours_outside_episodes": 481,
+      "following_hours": 21,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 5.81
+     },
+     "A5-U_copy2": {
+      "attack_hours": 90,
+      "tpr": 0.0444,
+      "tpr_ci": [
+       0.0122,
+       0.1099
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 4,
+      "campaign_recall": 0.1333,
+      "campaign_recall_ci": [
+       0.0376,
+       0.3072
+      ],
+      "false_alarms_outside_episodes": 32,
+      "hours_outside_episodes": 486,
+      "following_hours": 16,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 5.81
+     },
+     "A2_copy0": {
+      "attack_hours": 90,
+      "tpr": 0.9889,
+      "tpr_ci": [
+       0.9396,
+       0.9997
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "false_alarms_outside_episodes": 34,
+      "hours_outside_episodes": 479,
+      "following_hours": 23,
+      "alarms_in_following_hours": 2,
+      "chance_episodes": 5.81
+     },
+     "A2_copy1": {
+      "attack_hours": 90,
+      "tpr": 0.9556,
+      "tpr_ci": [
+       0.8901,
+       0.9878
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "false_alarms_outside_episodes": 35,
+      "hours_outside_episodes": 483,
+      "following_hours": 19,
+      "alarms_in_following_hours": 4,
+      "chance_episodes": 5.81
+     },
+     "A2_copy2": {
+      "attack_hours": 90,
+      "tpr": 0.9667,
+      "tpr_ci": [
+       0.9057,
+       0.9931
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "false_alarms_outside_episodes": 35,
+      "hours_outside_episodes": 490,
+      "following_hours": 12,
+      "alarms_in_following_hours": 5,
+      "chance_episodes": 5.81
+     }
+    }
+   }
+  },
+  "2": {
+   "Supervised RF (labels)": {
+    "min_attainable_p": 0.004,
+    "clean": {
+     "hours": 592,
+     "false_alarms": 41,
+     "fpr": 0.0693,
+     "fpr_ci": [
+      0.0502,
+      0.0928
+     ],
+     "calibration_test": {
+      "false_alarms": 41,
+      "hours": 592,
+      "tail_p": 0.024,
+      "reject_at_or_above": 40,
+      "rejected": true,
+      "fpr_ci": [
+       0.0502,
+       0.0928
+      ]
+     }
+    },
+    "copies": {
+     "A5-S_copy0": {
+      "attack_hours": 97,
+      "tpr": 0.1856,
+      "tpr_ci": [
+       0.1138,
+       0.2773
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 16,
+      "campaign_recall": 0.5333,
+      "campaign_recall_ci": [
+       0.3433,
+       0.7166
+      ],
+      "false_alarms_outside_episodes": 37,
+      "hours_outside_episodes": 473,
+      "following_hours": 22,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 6.2
+     },
+     "A5-S_copy1": {
+      "attack_hours": 102,
+      "tpr": 0.0784,
+      "tpr_ci": [
+       0.0345,
+       0.1487
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 7,
+      "campaign_recall": 0.2333,
+      "campaign_recall_ci": [
+       0.0993,
+       0.4228
+      ],
+      "false_alarms_outside_episodes": 36,
+      "hours_outside_episodes": 470,
+      "following_hours": 20,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 6.48
+     },
+     "A5-S_copy2": {
+      "attack_hours": 100,
+      "tpr": 0.16,
+      "tpr_ci": [
+       0.0943,
+       0.2468
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 11,
+      "campaign_recall": 0.3667,
+      "campaign_recall_ci": [
+       0.1993,
+       0.5614
+      ],
+      "false_alarms_outside_episodes": 32,
+      "hours_outside_episodes": 472,
+      "following_hours": 20,
+      "alarms_in_following_hours": 0,
+      "chance_episodes": 6.37
+     },
+     "A5-R_copy0": {
+      "attack_hours": 90,
+      "tpr": 0.2778,
+      "tpr_ci": [
+       0.1885,
+       0.3822
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 20,
+      "campaign_recall": 0.6667,
+      "campaign_recall_ci": [
+       0.4719,
+       0.8271
+      ],
+      "false_alarms_outside_episodes": 32,
+      "hours_outside_episodes": 476,
+      "following_hours": 26,
+      "alarms_in_following_hours": 3,
+      "chance_episodes": 5.81
+     },
+     "A5-R_copy1": {
+      "attack_hours": 90,
+      "tpr": 0.2,
+      "tpr_ci": [
+       0.1231,
+       0.2975
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 13,
+      "campaign_recall": 0.4333,
+      "campaign_recall_ci": [
+       0.2546,
+       0.6257
+      ],
+      "false_alarms_outside_episodes": 37,
+      "hours_outside_episodes": 482,
+      "following_hours": 20,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 5.81
+     },
+     "A5-R_copy2": {
+      "attack_hours": 90,
+      "tpr": 0.2444,
+      "tpr_ci": [
+       0.16,
+       0.3464
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 18,
+      "campaign_recall": 0.6,
+      "campaign_recall_ci": [
+       0.406,
+       0.7734
+      ],
+      "false_alarms_outside_episodes": 35,
+      "hours_outside_episodes": 479,
+      "following_hours": 23,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 5.81
+     },
+     "A5-P_copy0": {
+      "attack_hours": 90,
+      "tpr": 0.1556,
+      "tpr_ci": [
+       0.0877,
+       0.2472
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 10,
+      "campaign_recall": 0.3333,
+      "campaign_recall_ci": [
+       0.1729,
+       0.5281
+      ],
+      "false_alarms_outside_episodes": 37,
+      "hours_outside_episodes": 488,
+      "following_hours": 14,
+      "alarms_in_following_hours": 2,
+      "chance_episodes": 5.81
+     },
+     "A5-P_copy1": {
+      "attack_hours": 90,
+      "tpr": 0.1444,
+      "tpr_ci": [
+       0.0792,
+       0.2343
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 12,
+      "campaign_recall": 0.4,
+      "campaign_recall_ci": [
+       0.2266,
+       0.594
+      ],
+      "false_alarms_outside_episodes": 37,
+      "hours_outside_episodes": 482,
+      "following_hours": 20,
+      "alarms_in_following_hours": 0,
+      "chance_episodes": 5.81
+     },
+     "A5-P_copy2": {
+      "attack_hours": 90,
+      "tpr": 0.1,
+      "tpr_ci": [
+       0.0468,
+       0.1814
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 8,
+      "campaign_recall": 0.2667,
+      "campaign_recall_ci": [
+       0.1228,
+       0.4589
+      ],
+      "false_alarms_outside_episodes": 33,
+      "hours_outside_episodes": 483,
+      "following_hours": 19,
+      "alarms_in_following_hours": 2,
+      "chance_episodes": 5.81
+     },
+     "A5-M_copy0": {
+      "attack_hours": 90,
+      "tpr": 0.1,
+      "tpr_ci": [
+       0.0468,
+       0.1814
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 7,
+      "campaign_recall": 0.2333,
+      "campaign_recall_ci": [
+       0.0993,
+       0.4228
+      ],
+      "false_alarms_outside_episodes": 37,
+      "hours_outside_episodes": 481,
+      "following_hours": 21,
+      "alarms_in_following_hours": 2,
+      "chance_episodes": 5.81
+     },
+     "A5-M_copy1": {
+      "attack_hours": 90,
+      "tpr": 0.0667,
+      "tpr_ci": [
+       0.0249,
+       0.1395
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 6,
+      "campaign_recall": 0.2,
+      "campaign_recall_ci": [
+       0.0771,
+       0.3857
+      ],
+      "false_alarms_outside_episodes": 33,
+      "hours_outside_episodes": 480,
+      "following_hours": 22,
+      "alarms_in_following_hours": 2,
+      "chance_episodes": 5.81
+     },
+     "A5-M_copy2": {
+      "attack_hours": 90,
+      "tpr": 0.1111,
+      "tpr_ci": [
+       0.0546,
+       0.1949
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 9,
+      "campaign_recall": 0.3,
+      "campaign_recall_ci": [
+       0.1473,
+       0.494
+      ],
+      "false_alarms_outside_episodes": 35,
+      "hours_outside_episodes": 486,
+      "following_hours": 16,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 5.81
+     },
+     "A5-U_copy0": {
+      "attack_hours": 90,
+      "tpr": 0.0444,
+      "tpr_ci": [
+       0.0122,
+       0.1099
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 4,
+      "campaign_recall": 0.1333,
+      "campaign_recall_ci": [
+       0.0376,
+       0.3072
+      ],
+      "false_alarms_outside_episodes": 37,
+      "hours_outside_episodes": 478,
+      "following_hours": 24,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 5.81
+     },
+     "A5-U_copy1": {
+      "attack_hours": 90,
+      "tpr": 0.0667,
+      "tpr_ci": [
+       0.0249,
+       0.1395
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 6,
+      "campaign_recall": 0.2,
+      "campaign_recall_ci": [
+       0.0771,
+       0.3857
+      ],
+      "false_alarms_outside_episodes": 35,
+      "hours_outside_episodes": 481,
+      "following_hours": 21,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 5.81
+     },
+     "A5-U_copy2": {
+      "attack_hours": 90,
+      "tpr": 0.0444,
+      "tpr_ci": [
+       0.0122,
+       0.1099
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 4,
+      "campaign_recall": 0.1333,
+      "campaign_recall_ci": [
+       0.0376,
+       0.3072
+      ],
+      "false_alarms_outside_episodes": 33,
+      "hours_outside_episodes": 486,
+      "following_hours": 16,
+      "alarms_in_following_hours": 1,
+      "chance_episodes": 5.81
+     },
+     "A2_copy0": {
+      "attack_hours": 90,
+      "tpr": 0.9889,
+      "tpr_ci": [
+       0.9396,
+       0.9997
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "false_alarms_outside_episodes": 34,
+      "hours_outside_episodes": 479,
+      "following_hours": 23,
+      "alarms_in_following_hours": 3,
+      "chance_episodes": 5.81
+     },
+     "A2_copy1": {
+      "attack_hours": 90,
+      "tpr": 0.9556,
+      "tpr_ci": [
+       0.8901,
+       0.9878
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "false_alarms_outside_episodes": 34,
+      "hours_outside_episodes": 483,
+      "following_hours": 19,
+      "alarms_in_following_hours": 6,
+      "chance_episodes": 5.81
+     },
+     "A2_copy2": {
+      "attack_hours": 90,
+      "tpr": 0.9667,
+      "tpr_ci": [
+       0.9057,
+       0.9931
+      ],
+      "episodes_covered": 30,
+      "episodes_detected": 30,
+      "campaign_recall": 1.0,
+      "campaign_recall_ci": [
+       0.8843,
+       1.0
+      ],
+      "false_alarms_outside_episodes": 36,
+      "hours_outside_episodes": 490,
+      "following_hours": 12,
+      "alarms_in_following_hours": 6,
+      "chance_episodes": 5.81
+     }
+    }
+   }
+  }
+ }
+}
