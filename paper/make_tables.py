@@ -409,14 +409,23 @@ def main():
     n += macro("SupMimBedSRange", rng(fa_all["MIMIC bed (Zone D)"]["cells_seed0_copy0"]["A5-S"]["all_runs"]))
     n += macro("PilotRepairs", len(p2["steps"]) - 1)
     sw = load("results/audit/steady_sweep.json")
+    rates, rejected = sw["rates_per_hour"], 0
     for key, nm in (("mimic ward", "MimW"), ("mimic bed", "MimB"), ("vitaldb ward", "VdbW"), ("vitaldb bed", "VdbB")):
         t = sw["tables"][key]
-        best = {r: max(t[m]["rates"][str(r)]["detected"] for m in t) for r in sw["rates_per_hour"]}
-        onset = min((r for r, k in best.items() if k >= 24), default=None)
+        rr = [t["Rate threshold"]["rates"][str(r)]["detected"] for r in rates]
+        # onset: lowest rate from which the rate rule stays at 24 or more at every higher rate
+        onset = next((r for i, r in enumerate(rates) if all(x >= 24 for x in rr[i:])), None)
         n += macro(f"SweepOnset{nm}", onset if onset else "none")
-        n += macro(f"SweepEight{nm}", best[8])         # best count at the tested rate, calibration zone
-        rr = t["Rate threshold"]["rates"][str(onset)]["detected"] if onset else 0
-        n += macro(f"SweepRate{nm}", rr)              # the rate rule at the onset rate
+        n += macro(f"SweepRate{nm}", rr[rates.index(onset)] if onset else 0)
+        n += macro(f"SweepEight{nm}", rr[rates.index(8)])
+        others = sorted(SHORT.get(m, m) for m in t if m != "Rate threshold" and onset
+                        and t[m]["rates"][str(onset)]["detected"] >= 24)
+        n += macro(f"SweepOthers{nm}", ", ".join(others) if others else "none")
+        for m in t:
+            fa = t[m]["clean_calibration_zone"]
+            k, h = fa.get("false_alarms", fa.get("ward_alarms")), fa.get("hours", fa.get("ward_hours"))
+            rejected += binom.sf(k - 1, h, 0.05) <= 0.05
+    n += macro("SweepRejected", int(rejected))
     n += macro("VdbBedSteadyMaxAll", max(allc(vb, "A5-S")))
     n += macro("SupVdbBedRRange", rng(fa_all["VitalDB bed (V-C)"]["cells_seed0_copy0"]["A5-R"]["all_runs"]))
     mp = load("results/audit/mimic_power.json")["studies"].values()
