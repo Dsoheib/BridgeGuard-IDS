@@ -30,6 +30,10 @@ attacks only, it detects 0/30 per bed on VitalDB and 4/30 on MIMIC-III (explorat
 Mimic, alerts copied from another real bed, no label-free scorer is above chance (Holm-corrected, primary runs); with 30
 episodes this test has 80% power only for detection rates of about 21–43% (`audit/mimic_power.py`).
 
+In an exploratory sweep on the calibration zones (`audit/steady_sweep.py`, design note
+`protocol/STEADY_SWEEP_DESIGN.md`), the best label-free scorer first reaches 24 of 30 Steady episodes at 16 alerts per
+hour on VitalDB and 32 on MIMIC-III, at both levels; the tested attack adds 8.
+
 The protocol documents call their results "pre-registered" in the sense that each was fixed and committed in the
 authors' own repository before the data it governs were read. They were not registered with a public registry in
 advance; the paper says "fixed before the test zones were read".

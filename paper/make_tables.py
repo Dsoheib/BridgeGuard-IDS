@@ -245,6 +245,7 @@ def main():
     w, b_ = rates["ward_alerts_per_hour"], rates["per_bed_alerts_per_hour"]
     n += macro("WardRateMean", f"{w['mean']:.1f}") + macro("WardRateSD", f"{w['sd']:.1f}")
     n += macro("WardRateP", f"{w['p95']:.0f}") + macro("BedRateMean", f"{b_['mean']:.1f}")
+    n += macro("BedRateDay", f"{24 * b_['mean']:.0f}")   # clean alerts per bed-day, Zone A
     n += macro("BedRateSD", f"{b_['sd']:.1f}") + macro("BedRateP", f"{b_['p95']:.0f}")
     bgd = dev["seeds"]["0"]["BridgeGuard (IF rank)"]
     n += macro("DevFA", bgd["clean"]["false_alarms"]) + macro("DevHours", bgd["clean"]["hours"])
@@ -407,6 +408,15 @@ def main():
     n += macro("SupVdbBedSRange", rng(fa_all["VitalDB bed (V-C)"]["cells_seed0_copy0"]["A5-S"]["all_runs"]))
     n += macro("SupMimBedSRange", rng(fa_all["MIMIC bed (Zone D)"]["cells_seed0_copy0"]["A5-S"]["all_runs"]))
     n += macro("PilotRepairs", len(p2["steps"]) - 1)
+    sw = load("results/audit/steady_sweep.json")
+    for key, nm in (("mimic ward", "MimW"), ("mimic bed", "MimB"), ("vitaldb ward", "VdbW"), ("vitaldb bed", "VdbB")):
+        t = sw["tables"][key]
+        best = {r: max(t[m]["rates"][str(r)]["detected"] for m in t) for r in sw["rates_per_hour"]}
+        onset = min((r for r, k in best.items() if k >= 24), default=None)
+        n += macro(f"SweepOnset{nm}", onset if onset else "none")
+        n += macro(f"SweepEight{nm}", best[8])         # best count at the tested rate, calibration zone
+        rr = t["Rate threshold"]["rates"][str(onset)]["detected"] if onset else 0
+        n += macro(f"SweepRate{nm}", rr)              # the rate rule at the onset rate
     n += macro("VdbBedSteadyMaxAll", max(allc(vb, "A5-S")))
     n += macro("SupVdbBedRRange", rng(fa_all["VitalDB bed (V-C)"]["cells_seed0_copy0"]["A5-R"]["all_runs"]))
     mp = load("results/audit/mimic_power.json")["studies"].values()

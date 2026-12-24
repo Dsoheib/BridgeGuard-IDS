@@ -1,0 +1,1562 @@
+{
+ "design": "protocol/STEADY_SWEEP_DESIGN.md",
+ "status": "exploratory (calibration zones; seed 0)",
+ "rates_per_hour": [
+  2,
+  4,
+  8,
+  16,
+  32,
+  64
+ ],
+ "tables": {
+  "vitaldb ward": {
+   "BridgeGuard (IF rank)": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 489
+    },
+    "rates": {
+     "2": {
+      "detected": 2,
+      "chance": 4.688,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 1,
+      "chance": 4.892,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 2,
+      "chance": 4.607,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 6,
+      "chance": 4.403,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 24,
+      "chance": 4.485,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.444,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "IF (raw, default)": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 489
+    },
+    "rates": {
+     "2": {
+      "detected": 2,
+      "chance": 4.688,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 1,
+      "chance": 4.892,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 2,
+      "chance": 4.607,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 6,
+      "chance": 4.403,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 26,
+      "chance": 4.485,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.444,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "OCSVM": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 489
+    },
+    "rates": {
+     "2": {
+      "detected": 3,
+      "chance": 4.688,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 4,
+      "chance": 4.892,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 7,
+      "chance": 4.607,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 14,
+      "chance": 4.403,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 30,
+      "chance": 4.485,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.444,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "LOF": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 489
+    },
+    "rates": {
+     "2": {
+      "detected": 1,
+      "chance": 4.688,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 2,
+      "chance": 4.892,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 4,
+      "chance": 4.607,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 12,
+      "chance": 4.403,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 30,
+      "chance": 4.485,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.444,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "kNN (k=5)": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 489
+    },
+    "rates": {
+     "2": {
+      "detected": 5,
+      "chance": 4.688,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 4,
+      "chance": 4.892,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 8,
+      "chance": 4.607,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 17,
+      "chance": 4.403,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 30,
+      "chance": 4.485,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.444,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "ECOD": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 489
+    },
+    "rates": {
+     "2": {
+      "detected": 2,
+      "chance": 4.688,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 2,
+      "chance": 4.892,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 5,
+      "chance": 4.607,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 11,
+      "chance": 4.403,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 30,
+      "chance": 4.485,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.444,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "Rate threshold": {
+    "clean_calibration_zone": {
+     "false_alarms": 21,
+     "hours": 489
+    },
+    "rates": {
+     "2": {
+      "detected": 5,
+      "chance": 4.304,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 6,
+      "chance": 4.492,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 14,
+      "chance": 4.228,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 29,
+      "chance": 4.04,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 30,
+      "chance": 4.116,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.078,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "CUSUM (alert rate)": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 489
+    },
+    "rates": {
+     "2": {
+      "detected": 3,
+      "chance": 4.688,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 7,
+      "chance": 4.892,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 18,
+      "chance": 4.607,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 26,
+      "chance": 4.403,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 30,
+      "chance": 4.485,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.444,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "KitNET": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 489
+    },
+    "rates": {
+     "2": {
+      "detected": 4,
+      "chance": 4.688,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 3,
+      "chance": 4.892,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 4,
+      "chance": 4.607,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 9,
+      "chance": 4.403,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 29,
+      "chance": 4.485,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.444,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "LSTM-AE": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 489
+    },
+    "rates": {
+     "2": {
+      "detected": 4,
+      "chance": 4.688,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 2,
+      "chance": 4.892,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 4,
+      "chance": 4.607,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 11,
+      "chance": 4.403,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 30,
+      "chance": 4.485,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.444,
+      "alerts_per_episode": 153
+     }
+    }
+   }
+  },
+  "vitaldb bed": {
+   "BridgeGuard (IF rank)": {
+    "clean_calibration_zone": {
+     "ward_alarms": 8,
+     "ward_hours": 469,
+     "bed_hour_fpr": 0.0077
+    },
+    "rates": {
+     "2": {
+      "detected": 0,
+      "chance": 0.58,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 0,
+      "chance": 0.56,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 1,
+      "chance": 0.6,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 8,
+      "chance": 0.55,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 29,
+      "chance": 0.55,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 0.55,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "IF (raw, default)": {
+    "clean_calibration_zone": {
+     "ward_alarms": 12,
+     "ward_hours": 469,
+     "bed_hour_fpr": 0.0115
+    },
+    "rates": {
+     "2": {
+      "detected": 0,
+      "chance": 0.87,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 1,
+      "chance": 0.83,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 1,
+      "chance": 0.89,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 10,
+      "chance": 0.82,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 29,
+      "chance": 0.82,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 0.82,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "OCSVM": {
+    "clean_calibration_zone": {
+     "ward_alarms": 12,
+     "ward_hours": 469,
+     "bed_hour_fpr": 0.0115
+    },
+    "rates": {
+     "2": {
+      "detected": 0,
+      "chance": 0.87,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 1,
+      "chance": 0.83,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 1,
+      "chance": 0.89,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 6,
+      "chance": 0.82,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 30,
+      "chance": 0.82,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 0.82,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "LOF": {
+    "clean_calibration_zone": {
+     "ward_alarms": 12,
+     "ward_hours": 469,
+     "bed_hour_fpr": 0.0115
+    },
+    "rates": {
+     "2": {
+      "detected": 0,
+      "chance": 0.87,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 0,
+      "chance": 0.83,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 0,
+      "chance": 0.89,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 0,
+      "chance": 0.82,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 0,
+      "chance": 0.82,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 0,
+      "chance": 0.82,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "kNN (k=5)": {
+    "clean_calibration_zone": {
+     "ward_alarms": 12,
+     "ward_hours": 469,
+     "bed_hour_fpr": 0.0115
+    },
+    "rates": {
+     "2": {
+      "detected": 0,
+      "chance": 0.87,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 1,
+      "chance": 0.83,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 1,
+      "chance": 0.89,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 12,
+      "chance": 0.82,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 30,
+      "chance": 0.82,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 0.82,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "ECOD": {
+    "clean_calibration_zone": {
+     "ward_alarms": 12,
+     "ward_hours": 469,
+     "bed_hour_fpr": 0.0115
+    },
+    "rates": {
+     "2": {
+      "detected": 1,
+      "chance": 0.87,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 1,
+      "chance": 0.83,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 3,
+      "chance": 0.89,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 22,
+      "chance": 0.82,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 30,
+      "chance": 0.82,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 0.82,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "Rate threshold": {
+    "clean_calibration_zone": {
+     "ward_alarms": 12,
+     "ward_hours": 469,
+     "bed_hour_fpr": 0.0115
+    },
+    "rates": {
+     "2": {
+      "detected": 0,
+      "chance": 0.87,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 1,
+      "chance": 0.83,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 6,
+      "chance": 0.89,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 30,
+      "chance": 0.82,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 30,
+      "chance": 0.82,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 0.82,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "CUSUM (alert rate)": {
+    "clean_calibration_zone": {
+     "ward_alarms": 12,
+     "ward_hours": 469,
+     "bed_hour_fpr": 0.0115
+    },
+    "rates": {
+     "2": {
+      "detected": 1,
+      "chance": 0.87,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 1,
+      "chance": 0.83,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 10,
+      "chance": 0.89,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 29,
+      "chance": 0.82,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 30,
+      "chance": 0.82,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 0.82,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "KitNET": {
+    "clean_calibration_zone": {
+     "ward_alarms": 12,
+     "ward_hours": 469,
+     "bed_hour_fpr": 0.0115
+    },
+    "rates": {
+     "2": {
+      "detected": 0,
+      "chance": 0.87,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 5,
+      "chance": 0.83,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 2,
+      "chance": 0.89,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 4,
+      "chance": 0.82,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 24,
+      "chance": 0.82,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 0.82,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "LSTM-AE": {
+    "clean_calibration_zone": {
+     "ward_alarms": 12,
+     "ward_hours": 469,
+     "bed_hour_fpr": 0.0115
+    },
+    "rates": {
+     "2": {
+      "detected": 1,
+      "chance": 0.87,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 2,
+      "chance": 0.83,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 1,
+      "chance": 0.89,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 10,
+      "chance": 0.82,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 13,
+      "chance": 0.82,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 14,
+      "chance": 0.82,
+      "alerts_per_episode": 153
+     }
+    }
+   }
+  },
+  "mimic ward": {
+   "BridgeGuard (IF rank)": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 497
+    },
+    "rates": {
+     "2": {
+      "detected": 4,
+      "chance": 4.457,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 2,
+      "chance": 4.698,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 3,
+      "chance": 4.337,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 6,
+      "chance": 4.214,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 20,
+      "chance": 4.375,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.457,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "IF (raw, default)": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 497
+    },
+    "rates": {
+     "2": {
+      "detected": 3,
+      "chance": 4.457,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 2,
+      "chance": 4.698,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 2,
+      "chance": 4.337,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 4,
+      "chance": 4.214,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 20,
+      "chance": 4.375,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.457,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "OCSVM": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 497
+    },
+    "rates": {
+     "2": {
+      "detected": 7,
+      "chance": 4.457,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 3,
+      "chance": 4.698,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 3,
+      "chance": 4.337,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 7,
+      "chance": 4.214,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 24,
+      "chance": 4.375,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.457,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "LOF": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 497
+    },
+    "rates": {
+     "2": {
+      "detected": 9,
+      "chance": 4.457,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 2,
+      "chance": 4.698,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 6,
+      "chance": 4.337,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 6,
+      "chance": 4.214,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 23,
+      "chance": 4.375,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.457,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "kNN (k=5)": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 497
+    },
+    "rates": {
+     "2": {
+      "detected": 9,
+      "chance": 4.457,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 3,
+      "chance": 4.698,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 4,
+      "chance": 4.337,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 3,
+      "chance": 4.214,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 19,
+      "chance": 4.375,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.457,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "ECOD": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 497
+    },
+    "rates": {
+     "2": {
+      "detected": 4,
+      "chance": 4.457,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 7,
+      "chance": 4.698,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 7,
+      "chance": 4.337,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 11,
+      "chance": 4.214,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 24,
+      "chance": 4.375,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.457,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "Rate threshold": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 497
+    },
+    "rates": {
+     "2": {
+      "detected": 2,
+      "chance": 4.457,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 7,
+      "chance": 4.698,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 9,
+      "chance": 4.337,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 13,
+      "chance": 4.214,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 24,
+      "chance": 4.375,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.457,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "CUSUM (alert rate)": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 497
+    },
+    "rates": {
+     "2": {
+      "detected": 2,
+      "chance": 4.457,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 5,
+      "chance": 4.698,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 8,
+      "chance": 4.337,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 11,
+      "chance": 4.214,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 23,
+      "chance": 4.375,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 26,
+      "chance": 4.457,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "KitNET": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 497
+    },
+    "rates": {
+     "2": {
+      "detected": 5,
+      "chance": 4.457,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 3,
+      "chance": 4.698,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 2,
+      "chance": 4.337,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 7,
+      "chance": 4.214,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 18,
+      "chance": 4.375,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.457,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "LSTM-AE": {
+    "clean_calibration_zone": {
+     "false_alarms": 23,
+     "hours": 497
+    },
+    "rates": {
+     "2": {
+      "detected": 2,
+      "chance": 4.457,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 2,
+      "chance": 4.698,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 4,
+      "chance": 4.337,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 1,
+      "chance": 4.214,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 21,
+      "chance": 4.375,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 4.457,
+      "alerts_per_episode": 153
+     }
+    }
+   }
+  },
+  "mimic bed": {
+   "BridgeGuard (IF rank)": {
+    "clean_calibration_zone": {
+     "ward_alarms": 21,
+     "ward_hours": 497,
+     "bed_hour_fpr": 0.0114
+    },
+    "rates": {
+     "2": {
+      "detected": 0,
+      "chance": 1.18,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 1,
+      "chance": 1.17,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 3,
+      "chance": 1.08,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 5,
+      "chance": 1.16,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 29,
+      "chance": 1.12,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 1.09,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "IF (raw, default)": {
+    "clean_calibration_zone": {
+     "ward_alarms": 20,
+     "ward_hours": 497,
+     "bed_hour_fpr": 0.0114
+    },
+    "rates": {
+     "2": {
+      "detected": 0,
+      "chance": 1.18,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 1,
+      "chance": 1.17,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 4,
+      "chance": 1.08,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 6,
+      "chance": 1.16,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 29,
+      "chance": 1.12,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 1.09,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "OCSVM": {
+    "clean_calibration_zone": {
+     "ward_alarms": 20,
+     "ward_hours": 497,
+     "bed_hour_fpr": 0.0114
+    },
+    "rates": {
+     "2": {
+      "detected": 0,
+      "chance": 1.18,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 2,
+      "chance": 1.17,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 2,
+      "chance": 1.08,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 5,
+      "chance": 1.16,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 28,
+      "chance": 1.12,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 1.09,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "LOF": {
+    "clean_calibration_zone": {
+     "ward_alarms": 21,
+     "ward_hours": 497,
+     "bed_hour_fpr": 0.0114
+    },
+    "rates": {
+     "2": {
+      "detected": 1,
+      "chance": 1.18,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 1,
+      "chance": 1.17,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 1,
+      "chance": 1.08,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 0,
+      "chance": 1.16,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 0,
+      "chance": 1.12,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 2,
+      "chance": 1.09,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "kNN (k=5)": {
+    "clean_calibration_zone": {
+     "ward_alarms": 21,
+     "ward_hours": 497,
+     "bed_hour_fpr": 0.0114
+    },
+    "rates": {
+     "2": {
+      "detected": 0,
+      "chance": 1.18,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 3,
+      "chance": 1.17,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 2,
+      "chance": 1.08,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 5,
+      "chance": 1.16,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 28,
+      "chance": 1.12,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 1.09,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "ECOD": {
+    "clean_calibration_zone": {
+     "ward_alarms": 21,
+     "ward_hours": 497,
+     "bed_hour_fpr": 0.0114
+    },
+    "rates": {
+     "2": {
+      "detected": 0,
+      "chance": 1.18,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 1,
+      "chance": 1.17,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 4,
+      "chance": 1.08,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 8,
+      "chance": 1.16,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 28,
+      "chance": 1.12,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 1.09,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "Rate threshold": {
+    "clean_calibration_zone": {
+     "ward_alarms": 19,
+     "ward_hours": 497,
+     "bed_hour_fpr": 0.0103
+    },
+    "rates": {
+     "2": {
+      "detected": 0,
+      "chance": 1.07,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 1,
+      "chance": 1.06,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 5,
+      "chance": 0.98,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 10,
+      "chance": 1.05,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 30,
+      "chance": 1.02,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 0.99,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "CUSUM (alert rate)": {
+    "clean_calibration_zone": {
+     "ward_alarms": 21,
+     "ward_hours": 497,
+     "bed_hour_fpr": 0.0114
+    },
+    "rates": {
+     "2": {
+      "detected": 0,
+      "chance": 1.18,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 0,
+      "chance": 1.17,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 0,
+      "chance": 1.08,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 0,
+      "chance": 1.16,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 1,
+      "chance": 1.12,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 1,
+      "chance": 1.09,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "KitNET": {
+    "clean_calibration_zone": {
+     "ward_alarms": 19,
+     "ward_hours": 497,
+     "bed_hour_fpr": 0.0114
+    },
+    "rates": {
+     "2": {
+      "detected": 0,
+      "chance": 1.18,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 1,
+      "chance": 1.17,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 1,
+      "chance": 1.08,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 5,
+      "chance": 1.16,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 28,
+      "chance": 1.12,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 30,
+      "chance": 1.09,
+      "alerts_per_episode": 153
+     }
+    }
+   },
+   "LSTM-AE": {
+    "clean_calibration_zone": {
+     "ward_alarms": 21,
+     "ward_hours": 497,
+     "bed_hour_fpr": 0.0114
+    },
+    "rates": {
+     "2": {
+      "detected": 2,
+      "chance": 1.18,
+      "alerts_per_episode": 6
+     },
+     "4": {
+      "detected": 3,
+      "chance": 1.17,
+      "alerts_per_episode": 11
+     },
+     "8": {
+      "detected": 0,
+      "chance": 1.08,
+      "alerts_per_episode": 20
+     },
+     "16": {
+      "detected": 2,
+      "chance": 1.16,
+      "alerts_per_episode": 39
+     },
+     "32": {
+      "detected": 10,
+      "chance": 1.12,
+      "alerts_per_episode": 77
+     },
+     "64": {
+      "detected": 29,
+      "chance": 1.09,
+      "alerts_per_episode": 153
+     }
+    }
+   }
+  }
+ }
+}

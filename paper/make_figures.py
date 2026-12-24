@@ -3,8 +3,9 @@
   F2 rates.pdf    clean Zone A ward-hour and bed-hour alert counts, with each attack's ward-hour median marked
   F3 recall.pdf   episodes detected vs chance, every scorer x attack, ward study (Zone C) and bed study (Zone D)
   F4 fpr.pdf      clean false-alarm rate with 95% intervals, every scorer, both studies
+  F5 sweep.pdf    exploratory Steady rate sweep on the calibration zones: best label-free count per rate
 Palette: reference slots 1 (blue) and 2 (orange), validated; marker shape is the secondary encoding.
-Run from the repository root:  ml_env/bin/python paper/make_figures.py
+Run from the repository root:  python paper/make_figures.py
 """
 import json
 import sys
@@ -127,11 +128,41 @@ def fig_fpr():
     fig.savefig(OUT / "fpr.pdf")
 
 
+def fig_sweep():
+    sw = load("results/audit/steady_sweep.json")
+    rates = sw["rates_per_hour"]
+    fig, ax = plt.subplots(figsize=(3.4, 2.3))
+    for key, lab, col, ls, mk in (("mimic ward", "MIMIC-III, ward", C1, "-", "o"),
+                                  ("mimic bed", "MIMIC-III, bed", C1, "--", "s"),
+                                  ("vitaldb ward", "VitalDB, ward", C2, "-", "o"),
+                                  ("vitaldb bed", "VitalDB, bed", C2, "--", "s")):
+        t = sw["tables"][key]
+        best = [max(t[m]["rates"][str(r)]["detected"] for m in t) for r in rates]
+        ax.plot(rates, best, linestyle=ls, marker=mk, color=col, ms=3.5, linewidth=1.2, label=lab)
+    ax.axhline(24, color=MUTED, linewidth=0.8, linestyle=":")
+    ax.text(rates[0], 24.6, "criterion 24/30", color=INK, fontsize=7, va="bottom")
+    ax.axvline(8, color=GRID, linewidth=1.5, zorder=0)
+    ax.set_xscale("log", base=2)
+    ax.set_xticks(rates)
+    ax.set_xticklabels([str(r) for r in rates])
+    ax.set_xlabel("Steady alerts per hour (8 = tested attack)")
+    ax.set_ylabel("Best label-free, of 30")
+    ax.set_ylim(0, 31)
+    ax.grid(axis="x", visible=False)
+    ax.legend(frameon=False, fontsize=6.5, loc="lower right")
+    fig.tight_layout()
+    fig.savefig(OUT / "sweep.pdf")
+
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
+    if sys.argv[1:] == ["sweep"]:
+        fig_sweep()
+        return
     fig_recall()
     fig_fpr()
     fig_rates()
+    fig_sweep()
     print("written:", sorted(p.name for p in OUT.glob("*.pdf")))
 
 
