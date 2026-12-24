@@ -191,8 +191,8 @@ def transfer_table(ft, lo):
         rows.append(f"{lab} & {cell(t['A5-S']['tested']['A5-S'])} & {best[0]} ({best[1]:.1f}, {best[2]}) & "
                     f"{cell(l['A5-S']['tested']['A5-S'])} & {cell(t['A5-M']['tested']['A5-M'])} & "
                     f"{rej(t)}/6, {rej(l)}/6" + r" \\")
-    return ("\\begin{tabular}{l r r r r r}\n\\toprule\n & \\multicolumn{3}{c}{Steady detected when the forest is trained on} & "
-            "Mimic & FA test \\\\\nSource, level & Steady & best single other & the other five & on Mimic & rejected \\\\\n"
+    return ("\\begin{tabular}{l r r r r r}\n\\toprule\n & \\multicolumn{3}{c}{Steady, trained on} & "
+            "Mimic & FA \\\\\nSource, level & Steady & best other & other five & on Mimic & rejected \\\\\n"
             "\\midrule\n" + "\n".join(rows) + "\n\\bottomrule\n\\end{tabular}\n")
 
 
