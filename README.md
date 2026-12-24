@@ -101,7 +101,7 @@ Each protocol document fixes its rules before the data they govern are read:
 | `audit/` | Checks added after the looks: full criterion over every run, above-chance tests with Holm correction, LOF and CUSUM diagnostics, the forest on all six attacks, and the exploratory forest transfer and leave-one-out analyses |
 | `pilot/` | Exploratory pilot of a check of alerts against vital signs (MIMIC Database, 20 patients); see the paper, Section 7 |
 | `run_dev.py` | Development run on the low-background simulated stream |
-| `data/` | Alert times of the simulated development stream used for Replay and Flood timing (`data/DEV_TIMING.md`) |
+| `data/` | Alert times of the authors' own simulated development stream, used for Replay and Flood timing (`data/DEV_TIMING.md`) |
 | `configs/protocol.yaml` | Every parameter of the protocol |
 | `lockbox/` | Zone lists, data manifests and hashes, injection records |
 | `results/` | `testbed/` (ward level), `perbed/` (bed level), `vitaldb/` (both levels), `supervised_mimic/`, `mqtt_check/`, `audit/`, `study3_pilot/`, `dev/` (development run) |
@@ -130,5 +130,9 @@ The step-by-step commands for the testbed, both studies and the development run 
 
 ## License
 
-MIT; see `LICENSE`. The MIMIC-III Waveform Database Matched Subset is distributed by PhysioNet under the Open Database
-License; VitalDB is distributed under CC BY 4.0.
+The MIT licence (`LICENSE`) covers the code only. Files derived from the MIMIC-III Waveform Database Matched Subset
+(zone lists, manifests and measurements in `lockbox/`, `testbed/` and `results/`) remain under the Open Data Commons
+Open Database License v1.0 (https://doi.org/10.13026/c2294b). Files derived from VitalDB are under CC BY 4.0, with
+attribution to VitalDB (https://doi.org/10.13026/czw8-9p62). The pilot results derived from the MIMIC Database
+(https://doi.org/10.13026/C2JS34) remain under the Open Data Commons Attribution License v1.0.
+`data/dev_alert_times.csv.gz` comes from the authors' own simulated development stream and contains no patient data.
