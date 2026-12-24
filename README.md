@@ -97,6 +97,7 @@ Each protocol document fixes its rules before the data they govern are read:
 | `audit/` | Checks added after the looks: full criterion over every run, above-chance tests with Holm correction, LOF and CUSUM diagnostics, the forest on all six attacks, and the exploratory forest transfer and leave-one-out analyses |
 | `pilot/` | Exploratory pilot of a check of alerts against vital signs (MIMIC Database, 20 patients); see the paper, Section 7 |
 | `run_dev.py` | Development run on the low-background simulated stream |
+| `data/` | Alert times of the simulated development stream used for Replay and Flood timing (`data/DEV_TIMING.md`) |
 | `configs/protocol.yaml` | Every parameter of the protocol |
 | `lockbox/` | Zone lists, data manifests and hashes, injection records |
 | `results/` | `testbed/` (ward level), `perbed/` (bed level), `vitaldb/` (both levels), `supervised_mimic/`, `mqtt_check/`, `audit/`, `study3_pilot/`, `dev/` (development run) |

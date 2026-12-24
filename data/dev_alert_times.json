@@ -1,0 +1,25 @@
+{
+ "rows": {
+  "A5-R": 7865,
+  "A2": 2449274
+ },
+ "span": {
+  "A5-R": [
+   "2026-02-24 16:22:32.151152",
+   "2026-04-14 23:42:26.908292"
+  ],
+  "A2": [
+   "2026-02-25 06:22:31.547411",
+   "2026-03-07 09:59:48.774460"
+  ]
+ },
+ "sha256": "7f93e3d847ee5c1b07d0a99df92ac7b3fd67d1b2f1ae487447c7f798ae648e68",
+ "source_files": {
+  "A5-R": "baseline_data/interleaved/attack5_interleaved.csv",
+  "A2": "baseline_data/interleaved/attack2_interleaved.csv"
+ },
+ "timing_identical_on_20_draws": {
+  "A5-R": true,
+  "A2": true
+ }
+}

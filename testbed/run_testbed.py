@@ -22,6 +22,7 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(Path(__file__).parent))
 import run_dev  # noqa: E402
 from bridgeguard import inject  # noqa: E402
+from bridgeguard import dev_timing  # noqa: E402
 from bridgeguard import inject_testbed as T  # noqa: E402
 from bridgeguard import windows as W  # noqa: E402
 from generator import EPOCH  # noqa: E402
@@ -67,10 +68,7 @@ def stage_inject(cfg):
     pool = T.zone_a_alerts(ZONES / "zone_A_events.csv.gz")
 
     def dev_file(path):
-        d = pd.read_csv(path, usecols=["timestamp", "type", "topic", "heart_rate", "emergency_type", "message"])
-        d = d[d["type"] == "emergency"].reset_index(drop=True)
-        d["timestamp"] = pd.to_datetime(d["timestamp"])
-        return d
+        return dev_timing.emergencies(path)
 
     a5, a2 = dev_file(cfg["inject"]["attack5_file"]), dev_file(cfg["inject"]["attack2_file"])
     INJ.mkdir(parents=True, exist_ok=True)

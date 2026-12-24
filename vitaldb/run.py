@@ -25,6 +25,7 @@ import perbed as PBR  # noqa: E402
 import run_testbed as R  # noqa: E402
 import run_dev  # noqa: E402
 from bridgeguard import evaluate as E  # noqa: E402
+from bridgeguard import dev_timing  # noqa: E402
 from bridgeguard import inject  # noqa: E402
 from bridgeguard import inject_testbed as T  # noqa: E402
 from bridgeguard import windows as W  # noqa: E402
@@ -146,10 +147,7 @@ def stage_train(cfg):
 
 
 def dev_emergencies(path):
-    d = pd.read_csv(path, usecols=["timestamp", "type", "topic", "heart_rate", "emergency_type", "message"])
-    d = d[d["type"] == "emergency"].reset_index(drop=True)
-    d["timestamp"] = pd.to_datetime(d["timestamp"])
-    return d
+    return dev_timing.emergencies(path)
 
 
 def predict(cfg, events_gz, hours_csv, n_beds, rate, q, seed=MR.SEED):

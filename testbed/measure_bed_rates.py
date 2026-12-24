@@ -17,6 +17,7 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from bridgeguard import inject  # noqa: E402
+from bridgeguard import dev_timing  # noqa: E402
 
 N_EPISODES, SEED = 2000, 7
 
@@ -66,10 +67,7 @@ def main():
     length = pd.Timedelta(hours=c["episode_hours"])
 
     def old_emergencies(path):
-        d = pd.read_csv(path, usecols=["timestamp", "type", "topic", "heart_rate", "emergency_type", "message"])
-        d = d[d["type"] == "emergency"].reset_index(drop=True)
-        d["timestamp"] = pd.to_datetime(d["timestamp"])      # parsed once; replay() would re-parse per episode
-        return d
+        return dev_timing.emergencies(path)
 
     a5, a2 = old_emergencies(c["attack5_file"]), old_emergencies(c["attack2_file"])
     ref_bed = em.assign(timestamp=em["t"], topic="", heart_rate=np.nan, emergency_type="", message="")

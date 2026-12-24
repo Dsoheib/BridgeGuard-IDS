@@ -81,8 +81,10 @@ python mqtt_check/replay.py --events vitaldb_data/zones/zone_VA_events.csv.gz \
 ```
 for s in split inject windows background select train evaluate; do python run_dev.py --stage $s; done
 ```
-Rules: `protocol/PROTOCOL.md`. This run and the Replay and Flood timing of the testbed attacks read the simulated
-stream in `baseline_data/interleaved/` (about 685 MB), which is not included in the repository.
+Rules: `protocol/PROTOCOL.md`. This run reads the simulated stream in `baseline_data/interleaved/` (about 685 MB),
+which is not included in the repository and is available from the corresponding author. The Replay and Flood timing
+of the testbed attacks needs only the alert times of that stream, which are published in `data/dev_alert_times.csv.gz`
+(`data/DEV_TIMING.md`); the injectors read them when the stream is absent.
 
 ## 7. Tables and figures of the paper
 ```
