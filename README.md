@@ -36,7 +36,9 @@ on VitalDB and from 32 on MIMIC-III, at both levels and every higher rate; the t
 are calibrated on the same zone (seed 0, one placement), so this is Steady only and not a test-zone result.
 
 The protocol documents call their results "pre-registered" in the sense that each was fixed and committed in the
-authors' own repository before the data it governs were read. They were not registered with a public registry in
+authors' own repository before the data it governs were read. This public history does not show that order: each study's protocol documents and
+results arrive in the same commit (MIMIC-III on 18 November 2026, VitalDB on 23 December 2026). The order rests on the
+commit times and tags of the authors' private repository and on their statement. They were not registered with a public registry in
 advance; the paper says "fixed before the test zones were read".
 
 ## Testbed

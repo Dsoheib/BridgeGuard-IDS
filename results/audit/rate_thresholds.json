@@ -1,0 +1,30 @@
+{
+ "status": "added after the looks",
+ "alpha": 0.05,
+ "thresholds": {
+  "MIMIC-III ward": {
+   "alerts_per_hour": 58.0,
+   "p_level": 0.05,
+   "calibration_hours": 497,
+   "calibration_mean": 31.96
+  },
+  "MIMIC-III bed": {
+   "alerts_per_hour": 31.0,
+   "p_level": 0.0125,
+   "calibration_hours": 1836,
+   "calibration_mean": 8.38
+  },
+  "VitalDB ward": {
+   "alerts_per_hour": 17.0,
+   "p_level": 0.05,
+   "calibration_hours": 489,
+   "calibration_mean": 6.34
+  },
+  "VitalDB bed": {
+   "alerts_per_hour": 12.0,
+   "p_level": 0.0125,
+   "calibration_hours": 1041,
+   "calibration_mean": 1.26
+  }
+ }
+}

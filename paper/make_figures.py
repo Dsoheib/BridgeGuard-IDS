@@ -93,7 +93,7 @@ def fig_recall():
         axes[row, 0].set_ylabel(label, color=INK)
     h, lab = axes[0, 0].get_legend_handles_labels()
     fig.legend(h, lab, loc="upper right", ncol=2, frameon=False, fontsize=7)
-    fig.text(0.99, 0.005, "dotted line: gate (24/30)", ha="right", fontsize=7, color=MUTED)
+    fig.text(0.99, 0.005, "dotted line: criterion (24/30)", ha="right", fontsize=7, color=MUTED)
     fig.tight_layout(rect=(0, 0.02, 1, 0.95))
     fig.savefig(OUT / "recall.pdf")
 
@@ -123,7 +123,7 @@ def fig_fpr():
     ax.set_xticklabels([SHORT.get(m, m) for m in SCORERS], rotation=30, ha="right")
     ax.set_ylabel("Clean false-alarm rate (%)")
     ax.grid(axis="x", visible=False)
-    ax.legend(frameon=False, fontsize=7, loc="upper left")
+    ax.legend(frameon=False, fontsize=7, loc="lower center", bbox_to_anchor=(0.5, 1.0), ncol=2)
     fig.tight_layout()
     fig.savefig(OUT / "fpr.pdf")
 
