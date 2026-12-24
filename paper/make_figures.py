@@ -3,7 +3,7 @@
   F2 rates.pdf    clean Zone A ward-hour and bed-hour alert counts, with each attack's ward-hour median marked
   F3 recall.pdf   episodes detected vs chance, every scorer x attack, ward study (Zone C) and bed study (Zone D)
   F4 fpr.pdf      clean false-alarm rate with 95% intervals, every scorer, both studies
-  F5 sweep.pdf    exploratory Steady rate sweep on the calibration zones: rate-rule count per rate
+  F5 sweep.pdf    exploratory Steady rate sweep on the calibration zones: best label-free count per rate (as fixed in the design note)
 Palette: reference slots 1 (blue) and 2 (orange), validated; marker shape is the secondary encoding.
 Run from the repository root:  python paper/make_figures.py
 """
@@ -137,16 +137,16 @@ def fig_sweep():
                                   ("vitaldb ward", "VitalDB, ward", C2, "-", "o"),
                                   ("vitaldb bed", "VitalDB, bed", C2, "--", "s")):
         t = sw["tables"][key]
-        rule = [t["Rate threshold"]["rates"][str(r)]["detected"] for r in rates]
-        ax.plot(rates, rule, linestyle=ls, marker=mk, color=col, ms=3.5, linewidth=1.2, label=lab)
+        best = [max(t[m]["rates"][str(r)]["detected"] for m in t) for r in rates]
+        ax.plot(rates, best, linestyle=ls, marker=mk, color=col, ms=3.5, linewidth=1.2, label=lab)
     ax.axhline(24, color=MUTED, linewidth=0.8, linestyle=":")
-    ax.text(rates[0], 24.6, "criterion 24/30", color=INK, fontsize=7, va="bottom")
+    ax.text(rates[0], 24.6, "24/30 threshold", color=INK, fontsize=7, va="bottom")
     ax.axvline(8, color=GRID, linewidth=1.5, zorder=0)
     ax.set_xscale("log", base=2)
     ax.set_xticks(rates)
     ax.set_xticklabels([str(r) for r in rates])
     ax.set_xlabel("Steady alerts per hour (8 = tested attack)")
-    ax.set_ylabel("Rate rule, episodes of 30")
+    ax.set_ylabel("Best label-free, of 30")
     ax.set_ylim(0, 31)
     ax.grid(axis="x", visible=False)
     ax.legend(frameon=False, fontsize=6.5, loc="lower right")

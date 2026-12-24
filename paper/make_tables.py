@@ -426,6 +426,9 @@ def main():
             k, h = fa.get("false_alarms", fa.get("ward_alarms")), fa.get("hours", fa.get("ward_hours"))
             rejected += binom.sf(k - 1, h, 0.05) <= 0.05
     n += macro("SweepRejected", int(rejected))
+    best_ch = [max(sw["tables"][k].values(), key=lambda v: v["rates"][str(r)]["detected"])["rates"][str(r)]["chance"]
+               for k in sw["tables"] for r in rates]
+    n += macro("SweepChanceMax", f"{max(best_ch):.1f}")      # largest chance level among the plotted best cells
     n += macro("VdbBedSteadyMaxAll", max(allc(vb, "A5-S")))
     n += macro("SupVdbBedRRange", rng(fa_all["VitalDB bed (V-C)"]["cells_seed0_copy0"]["A5-R"]["all_runs"]))
     mp = load("results/audit/mimic_power.json")["studies"].values()
