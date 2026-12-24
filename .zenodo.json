@@ -1,0 +1,13 @@
+{
+  "upload_type": "software",
+  "title": "BridgeGuard-IDS: code, protocols and results for \"Forged clinical alerts at hospital MQTT bridges: what label-free monitoring detects and what it misses\"",
+  "description": "Code, configuration, protocol documents, injection records, lock-box hashes and result files of the study by Cherih, Sabri and Kazar. The testbed is regenerated from the public MIMIC-III Waveform Database Matched Subset and VitalDB records by the included scripts. The protocol documents and lock-box hashes record the order in which the data were read.",
+  "creators": [
+    {"name": "Cherih, Soheib", "affiliation": "Intelligent Systems and Cognitive Computing Laboratory (ISCC), University of Mohamed El Bachir El Ibrahimi, Bordj Bou Arreridj, Algeria", "orcid": "0009-0006-7045-4958"},
+    {"name": "Sabri, Lyazid", "affiliation": "Intelligent Systems and Cognitive Computing Laboratory (ISCC), University of Mohamed El Bachir El Ibrahimi, Bordj Bou Arreridj, Algeria", "orcid": "0000-0002-9266-567X"},
+    {"name": "Kazar, Okba", "affiliation": "College of Arts, Sciences & Information Technology, University of Kalba, Sharjah, United Arab Emirates", "orcid": "0000-0003-0522-4954"}
+  ],
+  "license": "MIT",
+  "keywords": ["MQTT", "healthcare", "intrusion detection", "false data injection", "anomaly detection", "critical infrastructure protection"],
+  "access_right": "open"
+}

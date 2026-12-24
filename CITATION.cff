@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "BridgeGuard-IDS: code, protocols and results for \"Forged clinical alerts at hospital MQTT bridges: what label-free monitoring detects and what it misses\""
+authors:
+  - family-names: Cherih
+    given-names: Soheib
+    orcid: "https://orcid.org/0009-0006-7045-4958"
+  - family-names: Sabri
+    given-names: Lyazid
+    orcid: "https://orcid.org/0000-0002-9266-567X"
+  - family-names: Kazar
+    given-names: Okba
+    orcid: "https://orcid.org/0000-0003-0522-4954"
+license: MIT
+repository-code: "https://github.com/Dsoheib/BridgeGuard-IDS"
